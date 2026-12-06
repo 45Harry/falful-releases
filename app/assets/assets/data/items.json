@@ -1,0 +1,7582 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "banana",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Banana",
+     "roman": "banana",
+     "verified": true
+    },
+    "ne": {
+     "script": "केरा",
+     "roman": "kera",
+     "verified": false
+    },
+    "hi": {
+     "script": "केला",
+     "roman": "kela",
+     "verified": false
+    },
+    "mai": {
+     "script": "केरा",
+     "roman": "kera",
+     "verified": false
+    },
+    "thr": {
+     "script": "केरा",
+     "roman": "kera",
+     "verified": false
+    },
+    "bho": {
+     "script": "केरा",
+     "roman": "kera",
+     "verified": false
+    },
+    "new": {
+     "script": "केरा",
+     "roman": "kera",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Quick energy from natural sugars",
+     "Rich in potassium for heart and muscles",
+     "Easy to digest, good for children and elders"
+    ],
+    "ne": [
+     "प्राकृतिक चिनीबाट छिटो शक्ति",
+     "मुटु र मांसपेशीका लागि पोटासियम",
+     "पचाउन सजिलो, बालबालिका र बुढाबुढीलाई राम्रो"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 120,
+    "max": 180,
+    "unit": "dozen",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "TimothyPilgrim / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bananavarieties.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Bananavarieties.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  },
+  {
+   "id": "mango",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Mango",
+     "roman": "mango",
+     "verified": true
+    },
+    "ne": {
+     "script": "आँप",
+     "roman": "aanp",
+     "verified": false
+    },
+    "hi": {
+     "script": "आम",
+     "roman": "aam",
+     "verified": false
+    },
+    "mai": {
+     "script": "आम",
+     "roman": "aam",
+     "verified": false
+    },
+    "thr": {
+     "script": "आम",
+     "roman": "aam",
+     "verified": false
+    },
+    "bho": {
+     "script": "आम",
+     "roman": "aam",
+     "verified": false
+    },
+    "new": {
+     "script": "आँप",
+     "roman": "aanp",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "High in vitamin C and A",
+     "Supports eye health",
+     "Fibre helps digestion"
+    ],
+    "ne": [
+     "भिटामिन सी र ए धेरै",
+     "आँखाको स्वास्थ्यमा सहयोग",
+     "रेशाले पाचनमा मद्दत"
+    ]
+   },
+   "season": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "price": {
+    "min": 150,
+    "max": 250,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Ivar Leidus / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Mangos_-_single_and_halved.jpg/960px-Mangos_-_single_and_halved.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "apple",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Apple",
+     "roman": "apple",
+     "verified": true
+    },
+    "ne": {
+     "script": "स्याउ",
+     "roman": "syau",
+     "verified": false
+    },
+    "hi": {
+     "script": "सेब",
+     "roman": "seb",
+     "verified": false
+    },
+    "mai": {
+     "script": "सेब",
+     "roman": "seb",
+     "verified": false
+    },
+    "thr": {
+     "script": "सेउ",
+     "roman": "seu",
+     "verified": false
+    },
+    "bho": {
+     "script": "सेब",
+     "roman": "seb",
+     "verified": false
+    },
+    "new": {
+     "script": "स्याउ",
+     "roman": "syau",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Fibre keeps you full longer",
+     "Good for heart health",
+     "Antioxidants in the skin"
+    ],
+    "ne": [
+     "रेशाले धेरै बेर भोक लाग्दैन",
+     "मुटुको स्वास्थ्यका लागि राम्रो",
+     "बोक्रामा एन्टिअक्सिडेन्ट"
+    ]
+   },
+   "season": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 200,
+    "max": 350,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Sigma 150mm f/2.8 / Wikimedia Commons",
+    "license": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Pink_lady_and_cross_section.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pink_lady_and_cross_section.jpg/960px-Pink_lady_and_cross_section.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "orange",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Mandarin Orange",
+     "roman": "mandarin orange",
+     "verified": true
+    },
+    "ne": {
+     "script": "सुन्तला",
+     "roman": "suntala",
+     "verified": false
+    },
+    "hi": {
+     "script": "संतरा",
+     "roman": "santra",
+     "verified": false
+    },
+    "mai": {
+     "script": "संतोला",
+     "roman": "santola",
+     "verified": false
+    },
+    "thr": {
+     "script": "सुन्तला",
+     "roman": "suntala",
+     "verified": false
+    },
+    "bho": {
+     "script": "संतरा",
+     "roman": "santra",
+     "verified": false
+    },
+    "new": {
+     "script": "सन्तला",
+     "roman": "santala",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Very rich in vitamin C",
+     "Boosts immunity in winter",
+     "Keeps skin healthy"
+    ],
+    "ne": [
+     "भिटामिन सी अत्यधिक",
+     "जाडोमा रोगसँग लड्ने क्षमता बढाउँछ",
+     "छाला स्वस्थ राख्छ"
+    ]
+   },
+   "season": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "price": {
+    "min": 100,
+    "max": 180,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "4028mdk09 / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Citrus_reticulata_April_2013_Nordbaden.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Citrus_reticulata_April_2013_Nordbaden.JPG/960px-Citrus_reticulata_April_2013_Nordbaden.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "junar",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Sweet Orange (Junar)",
+     "roman": "sweet orange (junar)",
+     "verified": true
+    },
+    "ne": {
+     "script": "जुनार",
+     "roman": "junar",
+     "verified": false
+    },
+    "hi": {
+     "script": "मौसमी",
+     "roman": "mausami",
+     "verified": false
+    },
+    "mai": {
+     "script": "मौसमी",
+     "roman": "mausami",
+     "verified": false
+    },
+    "thr": {
+     "script": "जुनार",
+     "roman": "junar",
+     "verified": false
+    },
+    "bho": {
+     "script": "मौसमी",
+     "roman": "mausami",
+     "verified": false
+    },
+    "new": {
+     "script": "जुनार",
+     "roman": "junar",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Juicy source of vitamin C",
+     "Helps hydration",
+     "Famous Sindhuli fruit"
+    ],
+    "ne": [
+     "रसिलो भिटामिन सीको स्रोत",
+     "शरीरमा पानीको मात्रा मिलाउँछ",
+     "सिन्धुलीको प्रख्यात फल"
+    ]
+   },
+   "season": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "price": {
+    "min": 150,
+    "max": 250,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Ivar Leidus / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Oranges_-_whole-halved-segment.jpg/960px-Oranges_-_whole-halved-segment.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "lemon",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Lemon",
+     "roman": "lemon",
+     "verified": true
+    },
+    "ne": {
+     "script": "कागती",
+     "roman": "kagati",
+     "verified": false
+    },
+    "hi": {
+     "script": "नींबू",
+     "roman": "nimbu",
+     "verified": false
+    },
+    "mai": {
+     "script": "कागजी नेबो",
+     "roman": "kagaji nebo",
+     "verified": false
+    },
+    "thr": {
+     "script": "नेबुवा",
+     "roman": "nebuwa",
+     "verified": false
+    },
+    "bho": {
+     "script": "निमुआ",
+     "roman": "nimua",
+     "verified": false
+    },
+    "new": {
+     "script": "कागती",
+     "roman": "kagati",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Vitamin C for immunity",
+     "Aids digestion",
+     "Adds flavour without salt"
+    ],
+    "ne": [
+     "रोग प्रतिरोधका लागि भिटामिन सी",
+     "पाचनमा सहयोग",
+     "नुन बिना स्वाद थप्छ"
+    ]
+   },
+   "season": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "price": {
+    "min": 10,
+    "max": 20,
+    "unit": "piece",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Elena Chochkova / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:P1030323.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/P1030323.JPG/960px-P1030323.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "papaya",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Papaya",
+     "roman": "papaya",
+     "verified": true
+    },
+    "ne": {
+     "script": "मेवा",
+     "roman": "mewa",
+     "verified": false
+    },
+    "hi": {
+     "script": "पपीता",
+     "roman": "papita",
+     "verified": false
+    },
+    "mai": {
+     "script": "पपीता",
+     "roman": "papita",
+     "verified": false
+    },
+    "thr": {
+     "script": "मेवा",
+     "roman": "mewa",
+     "verified": false
+    },
+    "bho": {
+     "script": "पपीता",
+     "roman": "papita",
+     "verified": false
+    },
+    "new": {
+     "script": "मेवा",
+     "roman": "mewa",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Enzyme papain helps digestion",
+     "Rich in vitamin A",
+     "Low in calories"
+    ],
+    "ne": [
+     "पपेन इन्जाइमले पाचनमा मद्दत",
+     "भिटामिन ए धेरै",
+     "क्यालोरी कम"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 80,
+    "max": 140,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen / Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Carica_papaya_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-029.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Carica_papaya_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-029.jpg/960px-Carica_papaya_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-029.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "guava",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Guava",
+     "roman": "guava",
+     "verified": true
+    },
+    "ne": {
+     "script": "अम्बा",
+     "roman": "amba",
+     "verified": false
+    },
+    "hi": {
+     "script": "अमरूद",
+     "roman": "amrud",
+     "verified": false
+    },
+    "mai": {
+     "script": "लताम",
+     "roman": "latam",
+     "verified": false
+    },
+    "thr": {
+     "script": "अमरूद",
+     "roman": "amrud",
+     "verified": false
+    },
+    "bho": {
+     "script": "अमरूद",
+     "roman": "amrud",
+     "verified": false
+    },
+    "new": {
+     "script": "अम्बा",
+     "roman": "amba",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "More vitamin C than orange",
+     "High fibre",
+     "Helps control blood sugar"
+    ],
+    "ne": [
+     "सुन्तलाभन्दा बढी भिटामिन सी",
+     "रेशा धेरै",
+     "रगतको चिनी नियन्त्रणमा सहयोग"
+    ]
+   },
+   "season": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 80,
+    "max": 150,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Ivar Leidus / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Guava_pink_fruit.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Guava_pink_fruit.jpg/960px-Guava_pink_fruit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "pineapple",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Pineapple",
+     "roman": "pineapple",
+     "verified": true
+    },
+    "ne": {
+     "script": "भुइँकटहर",
+     "roman": "bhuinkatahar",
+     "verified": false
+    },
+    "hi": {
+     "script": "अनानास",
+     "roman": "ananas",
+     "verified": false
+    },
+    "mai": {
+     "script": "अनानास",
+     "roman": "ananas",
+     "verified": false
+    },
+    "thr": {
+     "script": "अनानास",
+     "roman": "ananas",
+     "verified": false
+    },
+    "bho": {
+     "script": "अनानास",
+     "roman": "ananas",
+     "verified": false
+    },
+    "new": {
+     "script": "भुइँकटहर",
+     "roman": "bhuinkatahar",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Bromelain helps digest protein",
+     "Vitamin C and manganese",
+     "Reduces swelling"
+    ],
+    "ne": [
+     "ब्रोमेलेनले प्रोटिन पचाउन मद्दत",
+     "भिटामिन सी र म्यांगानिज",
+     "सुन्निएको कम गर्छ"
+    ]
+   },
+   "season": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "price": {
+    "min": 100,
+    "max": 180,
+    "unit": "piece",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Suniltg at Malayalam Wikipedia / Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg/960px-%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "pomegranate",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Pomegranate",
+     "roman": "pomegranate",
+     "verified": true
+    },
+    "ne": {
+     "script": "अनार",
+     "roman": "anar",
+     "verified": false
+    },
+    "hi": {
+     "script": "अनार",
+     "roman": "anar",
+     "verified": false
+    },
+    "mai": {
+     "script": "अनार",
+     "roman": "anar",
+     "verified": false
+    },
+    "thr": {
+     "script": "अनार",
+     "roman": "anar",
+     "verified": false
+    },
+    "bho": {
+     "script": "अनार",
+     "roman": "anar",
+     "verified": false
+    },
+    "new": {
+     "script": "अनार",
+     "roman": "anar",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Antioxidants protect the heart",
+     "Helps make blood",
+     "Good for memory"
+    ],
+    "ne": [
+     "एन्टिअक्सिडेन्टले मुटुको रक्षा",
+     "रगत बनाउन सहयोग",
+     "स्मरणशक्तिका लागि राम्रो"
+    ]
+   },
+   "season": [
+    9,
+    10,
+    11,
+    12,
+    1,
+    2
+   ],
+   "price": {
+    "min": 250,
+    "max": 400,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Augustus Binu : flickr / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pomegranate_Juice_%282019%29.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Pomegranate_Juice_%282019%29.jpg/960px-Pomegranate_Juice_%282019%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "grapes",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Grapes",
+     "roman": "grapes",
+     "verified": true
+    },
+    "ne": {
+     "script": "अंगुर",
+     "roman": "angur",
+     "verified": false
+    },
+    "hi": {
+     "script": "अंगूर",
+     "roman": "angur",
+     "verified": false
+    },
+    "mai": {
+     "script": "अंगूर",
+     "roman": "angur",
+     "verified": false
+    },
+    "thr": {
+     "script": "अंगूर",
+     "roman": "angur",
+     "verified": false
+    },
+    "bho": {
+     "script": "अंगूर",
+     "roman": "angur",
+     "verified": false
+    },
+    "new": {
+     "script": "अंगुर",
+     "roman": "angur",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Resveratrol for heart health",
+     "Hydrating",
+     "Natural quick energy"
+    ],
+    "ne": [
+     "मुटुका लागि रेसभेराट्रोल",
+     "शरीरमा पानी दिन्छ",
+     "छिटो प्राकृतिक शक्ति"
+    ]
+   },
+   "season": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "price": {
+    "min": 200,
+    "max": 350,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Vyacheslav Argenberg / Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grapes%2C_Rostov-on-Don%2C_Russia.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Grapes%2C_Rostov-on-Don%2C_Russia.jpg/960px-Grapes%2C_Rostov-on-Don%2C_Russia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "watermelon",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Watermelon",
+     "roman": "watermelon",
+     "verified": true
+    },
+    "ne": {
+     "script": "तरबुजा",
+     "roman": "tarbuja",
+     "verified": false
+    },
+    "hi": {
+     "script": "तरबूज",
+     "roman": "tarbuj",
+     "verified": false
+    },
+    "mai": {
+     "script": "तरबूजा",
+     "roman": "tarbuja",
+     "verified": false
+    },
+    "thr": {
+     "script": "तरबूज",
+     "roman": "tarbuj",
+     "verified": false
+    },
+    "bho": {
+     "script": "तरबूज",
+     "roman": "tarbuj",
+     "verified": false
+    },
+    "new": {
+     "script": "तरबुजा",
+     "roman": "tarbuja",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "About 92 percent water",
+     "Cools the body in summer",
+     "Lycopene for skin"
+    ],
+    "ne": [
+     "करिब ९२ प्रतिशत पानी",
+     "गर्मीमा शरीर चिसो राख्छ",
+     "छालाका लागि लाइकोपिन"
+    ]
+   },
+   "season": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "price": {
+    "min": 40,
+    "max": 80,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Fred Hsu (Wikipedia:User:Fred Hsu on en.wikipedia) / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg/960px-Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "muskmelon",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Muskmelon",
+     "roman": "muskmelon",
+     "verified": true
+    },
+    "ne": {
+     "script": "खरबुजा (पहेँलो)",
+     "roman": "kharbuja pahenlo",
+     "verified": false
+    },
+    "hi": {
+     "script": "खरबूजा",
+     "roman": "kharbuja",
+     "verified": false
+    },
+    "mai": {
+     "script": "खरबूजा",
+     "roman": "kharbuja",
+     "verified": false
+    },
+    "thr": {
+     "script": "खरबूजा",
+     "roman": "kharbuja",
+     "verified": false
+    },
+    "bho": {
+     "script": "खरबूजा",
+     "roman": "kharbuja",
+     "verified": false
+    },
+    "new": {
+     "script": "खरबुजा",
+     "roman": "kharbuja",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Rich in vitamin A",
+     "Hydrating summer fruit",
+     "Good for eyes"
+    ],
+    "ne": [
+     "भिटामिन ए धेरै",
+     "गर्मीमा पानी दिने फल",
+     "आँखाका लागि राम्रो"
+    ]
+   },
+   "season": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "price": {
+    "min": 80,
+    "max": 150,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Cantaloupe_and_canary_melon.jpg/960px-Cantaloupe_and_canary_melon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Atomicbre at English Wikipedia / Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cantaloupe_and_canary_melon.jpg"
+   }
+  },
+  {
+   "id": "litchi",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Lychee",
+     "roman": "lychee",
+     "verified": true
+    },
+    "ne": {
+     "script": "लिची",
+     "roman": "lichi",
+     "verified": false
+    },
+    "hi": {
+     "script": "लीची",
+     "roman": "lichi",
+     "verified": false
+    },
+    "mai": {
+     "script": "लीची",
+     "roman": "lichi",
+     "verified": false
+    },
+    "thr": {
+     "script": "लीची",
+     "roman": "lichi",
+     "verified": false
+    },
+    "bho": {
+     "script": "लीची",
+     "roman": "lichi",
+     "verified": false
+    },
+    "new": {
+     "script": "लिची",
+     "roman": "lichi",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Vitamin C for immunity",
+     "Hydrating",
+     "Copper helps make blood"
+    ],
+    "ne": [
+     "रोग प्रतिरोधका लागि भिटामिन सी",
+     "शरीरमा पानी दिन्छ",
+     "तामाले रगत बनाउन सहयोग"
+    ]
+   },
+   "season": [
+    5,
+    6,
+    7
+   ],
+   "price": {
+    "min": 200,
+    "max": 350,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "B.navez / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Litchi_chinensis_fruits.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Litchi_chinensis_fruits.JPG/960px-Litchi_chinensis_fruits.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "jackfruit",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Jackfruit",
+     "roman": "jackfruit",
+     "verified": true
+    },
+    "ne": {
+     "script": "कटहर",
+     "roman": "katahar",
+     "verified": false
+    },
+    "hi": {
+     "script": "कटहल",
+     "roman": "kathal",
+     "verified": false
+    },
+    "mai": {
+     "script": "कटहर",
+     "roman": "katahar",
+     "verified": false
+    },
+    "thr": {
+     "script": "कटहर",
+     "roman": "katahar",
+     "verified": false
+    },
+    "bho": {
+     "script": "कटहर",
+     "roman": "katahar",
+     "verified": false
+    },
+    "new": {
+     "script": "कटहर",
+     "roman": "katahar",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Raw fruit is a meat substitute",
+     "Rich in fibre",
+     "Good source of potassium"
+    ],
+    "ne": [
+     "काँचो कटहर मासुको विकल्प",
+     "रेशा धेरै",
+     "पोटासियमको राम्रो स्रोत"
+    ]
+   },
+   "season": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "price": {
+    "min": 60,
+    "max": 120,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "This work was made by Tushar Hossain and released under the license(s) stated be / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_jackfruit_is_holding_on_to_the_tree.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/The_jackfruit_is_holding_on_to_the_tree.jpg/960px-The_jackfruit_is_holding_on_to_the_tree.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "pear",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Pear",
+     "roman": "pear",
+     "verified": true
+    },
+    "ne": {
+     "script": "नास्पाती",
+     "roman": "naspati",
+     "verified": false
+    },
+    "hi": {
+     "script": "नाशपाती",
+     "roman": "nashpati",
+     "verified": false
+    },
+    "mai": {
+     "script": "नाशपाती",
+     "roman": "nashpati",
+     "verified": false
+    },
+    "thr": {
+     "script": "नास्पाती",
+     "roman": "naspati",
+     "verified": false
+    },
+    "bho": {
+     "script": "नाशपाती",
+     "roman": "nashpati",
+     "verified": false
+    },
+    "new": {
+     "script": "नास्पाती",
+     "roman": "naspati",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "High in fibre",
+     "Gentle on the stomach",
+     "Keeps you hydrated"
+    ],
+    "ne": [
+     "रेशा धेरै",
+     "पेटलाई नरम",
+     "शरीरमा पानी राख्छ"
+    ]
+   },
+   "season": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "price": {
+    "min": 120,
+    "max": 200,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Keith Weller / Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pears.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Pears.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  },
+  {
+   "id": "peach",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Peach",
+     "roman": "peach",
+     "verified": true
+    },
+    "ne": {
+     "script": "आरु",
+     "roman": "aaru",
+     "verified": false
+    },
+    "hi": {
+     "script": "आड़ू",
+     "roman": "aadu",
+     "verified": false
+    },
+    "mai": {
+     "script": "आड़ू",
+     "roman": "aadu",
+     "verified": false
+    },
+    "thr": {
+     "script": "आरु",
+     "roman": "aaru",
+     "verified": false
+    },
+    "bho": {
+     "script": "आड़ू",
+     "roman": "aadu",
+     "verified": false
+    },
+    "new": {
+     "script": "आरु",
+     "roman": "aaru",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Vitamin A and C",
+     "Good for skin",
+     "Low calorie snack"
+    ],
+    "ne": [
+     "भिटामिन ए र सी",
+     "छालाका लागि राम्रो",
+     "कम क्यालोरीको खाजा"
+    ]
+   },
+   "season": [
+    5,
+    6,
+    7
+   ],
+   "price": {
+    "min": 150,
+    "max": 250,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "File:Illustration Prunus persica0.jpg: PLEASE COMPLETE AUTHOR INFORMATION deriva / Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Illustration_Prunus_persica_clean_no_descr.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Illustration_Prunus_persica_clean_no_descr.jpg/960px-Illustration_Prunus_persica_clean_no_descr.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "plum",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Plum",
+     "roman": "plum",
+     "verified": true
+    },
+    "ne": {
+     "script": "आरुबखडा",
+     "roman": "aarubakhada",
+     "verified": false
+    },
+    "hi": {
+     "script": "आलूबुखारा",
+     "roman": "aalubukhara",
+     "verified": false
+    },
+    "mai": {
+     "script": "आलूबुखारा",
+     "roman": "aalubukhara",
+     "verified": false
+    },
+    "thr": {
+     "script": "आरुबखडा",
+     "roman": "aarubakhada",
+     "verified": false
+    },
+    "bho": {
+     "script": "आलूबुखारा",
+     "roman": "aalubukhara",
+     "verified": false
+    },
+    "new": {
+     "script": "आरुबखडा",
+     "roman": "aarubakhada",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Helps relieve constipation",
+     "Antioxidants",
+     "Vitamin K for bones"
+    ],
+    "ne": [
+     "कब्जियत कम गर्छ",
+     "एन्टिअक्सिडेन्ट",
+     "हड्डीका लागि भिटामिन के"
+    ]
+   },
+   "season": [
+    5,
+    6,
+    7
+   ],
+   "price": {
+    "min": 150,
+    "max": 250,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Ivar Leidus / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Plums_African_Rose_-_whole%2C_halved_and_slice.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Plums_African_Rose_-_whole%2C_halved_and_slice.jpg/960px-Plums_African_Rose_-_whole%2C_halved_and_slice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "apricot",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Apricot",
+     "roman": "apricot",
+     "verified": true
+    },
+    "ne": {
+     "script": "खुर्पानी",
+     "roman": "khurpani",
+     "verified": false
+    },
+    "hi": {
+     "script": "खुबानी",
+     "roman": "khubani",
+     "verified": false
+    },
+    "mai": {
+     "script": "खुबानी",
+     "roman": "khubani",
+     "verified": false
+    },
+    "thr": {
+     "script": "खुर्पानी",
+     "roman": "khurpani",
+     "verified": false
+    },
+    "bho": {
+     "script": "खुबानी",
+     "roman": "khubani",
+     "verified": false
+    },
+    "new": {
+     "script": "खुर्पानी",
+     "roman": "khurpani",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Beta carotene for eyes",
+     "Iron when dried",
+     "Good for skin"
+    ],
+    "ne": [
+     "आँखाका लागि बिटा क्यारोटिन",
+     "सुकाएपछि फलाम",
+     "छालाका लागि राम्रो"
+    ]
+   },
+   "season": [
+    5,
+    6,
+    7
+   ],
+   "price": {
+    "min": 200,
+    "max": 350,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Fir0002 / Wikimedia Commons",
+    "license": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Apricot_and_cross_section.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Apricot_and_cross_section.jpg/960px-Apricot_and_cross_section.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "strawberry",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Strawberry",
+     "roman": "strawberry",
+     "verified": true
+    },
+    "ne": {
+     "script": "भुइँऐँसेलु",
+     "roman": "bhuinaiselu",
+     "verified": false
+    },
+    "hi": {
+     "script": "स्ट्रॉबेरी",
+     "roman": "strawberry",
+     "verified": false
+    },
+    "mai": {
+     "script": "स्ट्रॉबेरी",
+     "roman": "strawberry",
+     "verified": false
+    },
+    "thr": {
+     "script": "स्ट्रबेरी",
+     "roman": "strawberry",
+     "verified": false
+    },
+    "bho": {
+     "script": "स्ट्रॉबेरी",
+     "roman": "strawberry",
+     "verified": false
+    },
+    "new": {
+     "script": "स्ट्रबेरी",
+     "roman": "strawberry",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Very high vitamin C",
+     "Antioxidants for heart",
+     "Low in sugar"
+    ],
+    "ne": [
+     "भिटामिन सी अत्यधिक",
+     "मुटुका लागि एन्टिअक्सिडेन्ट",
+     "चिनी कम"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "price": {
+    "min": 300,
+    "max": 500,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Ivar Leidus / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Garden_strawberry_%28Fragaria_%C3%97_ananassa%29_single2.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Garden_strawberry_%28Fragaria_%C3%97_ananassa%29_single2.jpg/960px-Garden_strawberry_%28Fragaria_%C3%97_ananassa%29_single2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "kiwi",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Kiwi",
+     "roman": "kiwi",
+     "verified": true
+    },
+    "ne": {
+     "script": "किवी",
+     "roman": "kiwi",
+     "verified": false
+    },
+    "hi": {
+     "script": "कीवी",
+     "roman": "kiwi",
+     "verified": false
+    },
+    "mai": {
+     "script": "कीवी",
+     "roman": "kiwi",
+     "verified": false
+    },
+    "thr": {
+     "script": "किवी",
+     "roman": "kiwi",
+     "verified": false
+    },
+    "bho": {
+     "script": "कीवी",
+     "roman": "kiwi",
+     "verified": false
+    },
+    "new": {
+     "script": "किवी",
+     "roman": "kiwi",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "More vitamin C than orange",
+     "Helps sleep",
+     "Aids digestion"
+    ],
+    "ne": [
+     "सुन्तलाभन्दा बढी भिटामिन सी",
+     "निद्रामा सहयोग",
+     "पाचनमा मद्दत"
+    ]
+   },
+   "season": [
+    10,
+    11,
+    12,
+    1
+   ],
+   "price": {
+    "min": 300,
+    "max": 500,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Crowhurst et al. / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Actinidia_fruits.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Actinidia_fruits.jpg/960px-Actinidia_fruits.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "coconut",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Coconut",
+     "roman": "coconut",
+     "verified": true
+    },
+    "ne": {
+     "script": "नरिवल",
+     "roman": "nariwal",
+     "verified": false
+    },
+    "hi": {
+     "script": "नारियल",
+     "roman": "nariyal",
+     "verified": false
+    },
+    "mai": {
+     "script": "नारियर",
+     "roman": "nariyar",
+     "verified": false
+    },
+    "thr": {
+     "script": "नरियर",
+     "roman": "nariyar",
+     "verified": false
+    },
+    "bho": {
+     "script": "नरियर",
+     "roman": "nariyar",
+     "verified": false
+    },
+    "new": {
+     "script": "नरिवल",
+     "roman": "nariwal",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Coconut water rehydrates",
+     "Healthy fats for energy",
+     "Used in worship and cooking"
+    ],
+    "ne": [
+     "नरिवलको पानीले शरीरमा पानी भर्छ",
+     "शक्तिका लागि बोसो",
+     "पूजा र खानामा प्रयोग"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 120,
+    "max": 200,
+    "unit": "piece",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen / Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Cocos_nucifera_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-187.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Cocos_nucifera_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-187.jpg/960px-Cocos_nucifera_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-187.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "lapsi",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Nepali Hog Plum (Lapsi)",
+     "roman": "nepali hog plum (lapsi)",
+     "verified": true
+    },
+    "ne": {
+     "script": "लप्सी",
+     "roman": "lapsi",
+     "verified": false
+    },
+    "hi": {
+     "script": "लप्सी",
+     "roman": "lapsi",
+     "verified": false
+    },
+    "mai": {
+     "script": "लप्सी",
+     "roman": "lapsi",
+     "verified": false
+    },
+    "thr": {
+     "script": "लप्सी",
+     "roman": "lapsi",
+     "verified": false
+    },
+    "bho": {
+     "script": "लप्सी",
+     "roman": "lapsi",
+     "verified": false
+    },
+    "new": {
+     "script": "लप्सी",
+     "roman": "lapsi",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Very high vitamin C",
+     "Made into tasty pickle and candy",
+     "Helps digestion"
+    ],
+    "ne": [
+     "भिटामिन सी अत्यधिक",
+     "अचार र मरमरे बनाइन्छ",
+     "पाचनमा सहयोग"
+    ]
+   },
+   "season": [
+    10,
+    11,
+    12,
+    1
+   ],
+   "price": {
+    "min": 80,
+    "max": 150,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Zhangzhugang / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Choerospondias_axillaris%2C_Hangzhou_Botanical_Garden_2018.06.03_15-22-57.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Choerospondias_axillaris%2C_Hangzhou_Botanical_Garden_2018.06.03_15-22-57.jpg/960px-Choerospondias_axillaris%2C_Hangzhou_Botanical_Garden_2018.06.03_15-22-57.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "amla",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Indian Gooseberry",
+     "roman": "indian gooseberry",
+     "verified": true
+    },
+    "ne": {
+     "script": "अमला",
+     "roman": "amala",
+     "verified": false
+    },
+    "hi": {
+     "script": "आंवला",
+     "roman": "aanwala",
+     "verified": false
+    },
+    "mai": {
+     "script": "अमरा",
+     "roman": "amara",
+     "verified": false
+    },
+    "thr": {
+     "script": "अमला",
+     "roman": "amala",
+     "verified": false
+    },
+    "bho": {
+     "script": "आंवर",
+     "roman": "aanwar",
+     "verified": false
+    },
+    "new": {
+     "script": "अमला",
+     "roman": "amala",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Among the richest vitamin C sources",
+     "Good for hair",
+     "Boosts immunity"
+    ],
+    "ne": [
+     "भिटामिन सीको सबैभन्दा धनी स्रोतमध्ये एक",
+     "कपालका लागि राम्रो",
+     "रोग प्रतिरोध बढाउँछ"
+    ]
+   },
+   "season": [
+    10,
+    11,
+    12,
+    1,
+    2
+   ],
+   "price": {
+    "min": 100,
+    "max": 200,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "L. Shyamal / Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Phyllanthus_officinalis.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Phyllanthus_officinalis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  },
+  {
+   "id": "bel",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Wood Apple (Bael)",
+     "roman": "wood apple (bael)",
+     "verified": true
+    },
+    "ne": {
+     "script": "बेल",
+     "roman": "bel",
+     "verified": false
+    },
+    "hi": {
+     "script": "बेल",
+     "roman": "bel",
+     "verified": false
+    },
+    "mai": {
+     "script": "बेल",
+     "roman": "bel",
+     "verified": false
+    },
+    "thr": {
+     "script": "बेल",
+     "roman": "bel",
+     "verified": false
+    },
+    "bho": {
+     "script": "बेल",
+     "roman": "bel",
+     "verified": false
+    },
+    "new": {
+     "script": "बेल",
+     "roman": "bel",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Cooling summer drink",
+     "Soothes the stomach",
+     "Sacred fruit in Hindu worship"
+    ],
+    "ne": [
+     "गर्मीमा चिसो पेय",
+     "पेटलाई आराम",
+     "पूजामा पवित्र फल"
+    ]
+   },
+   "season": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "price": {
+    "min": 50,
+    "max": 100,
+    "unit": "piece",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "J.M.Garg / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bael_%28Aegle_marmelos%29_tree_at_Narendrapur_W_IMG_4116.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Bael_%28Aegle_marmelos%29_tree_at_Narendrapur_W_IMG_4116.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  },
+  {
+   "id": "jamun",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Java Plum (Jamun)",
+     "roman": "java plum (jamun)",
+     "verified": true
+    },
+    "ne": {
+     "script": "जामुन",
+     "roman": "jamun",
+     "verified": false
+    },
+    "hi": {
+     "script": "जामुन",
+     "roman": "jamun",
+     "verified": false
+    },
+    "mai": {
+     "script": "जामुन",
+     "roman": "jamun",
+     "verified": false
+    },
+    "thr": {
+     "script": "जामुन",
+     "roman": "jamun",
+     "verified": false
+    },
+    "bho": {
+     "script": "जामुन",
+     "roman": "jamun",
+     "verified": false
+    },
+    "new": {
+     "script": "जामुन",
+     "roman": "jamun",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Traditionally used for blood sugar",
+     "Iron rich",
+     "Antioxidants"
+    ],
+    "ne": [
+     "रगतको चिनीका लागि परम्परागत प्रयोग",
+     "फलाम धेरै",
+     "एन्टिअक्सिडेन्ट"
+    ]
+   },
+   "season": [
+    6,
+    7
+   ],
+   "price": {
+    "min": 200,
+    "max": 300,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Unknown / Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Syzygium_cumini_Bra30.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Syzygium_cumini_Bra30.png/960px-Syzygium_cumini_Bra30.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "custard_apple",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Custard Apple",
+     "roman": "custard apple",
+     "verified": true
+    },
+    "ne": {
+     "script": "सरिफा",
+     "roman": "sarifa",
+     "verified": false
+    },
+    "hi": {
+     "script": "शरीफा",
+     "roman": "sharifa",
+     "verified": false
+    },
+    "mai": {
+     "script": "शरीफा",
+     "roman": "sharifa",
+     "verified": false
+    },
+    "thr": {
+     "script": "सरिफा",
+     "roman": "sarifa",
+     "verified": false
+    },
+    "bho": {
+     "script": "शरीफा",
+     "roman": "sharifa",
+     "verified": false
+    },
+    "new": {
+     "script": "सरिफा",
+     "roman": "sarifa",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Creamy energy rich fruit",
+     "Vitamin B6 for mood",
+     "Magnesium for heart"
+    ],
+    "ne": [
+     "क्रिमजस्तो शक्तिशाली फल",
+     "मुडका लागि भिटामिन बी६",
+     "मुटुका लागि म्याग्नेसियम"
+    ]
+   },
+   "season": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "price": {
+    "min": 150,
+    "max": 300,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Muhammad Mahdi Karim / Wikimedia Commons",
+    "license": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Sugar_apple_on_tree.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sugar_apple_on_tree.jpg/960px-Sugar_apple_on_tree.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "sapota",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Sapodilla (Chiku)",
+     "roman": "sapodilla (chiku)",
+     "verified": true
+    },
+    "ne": {
+     "script": "सपोटा",
+     "roman": "sapota",
+     "verified": false
+    },
+    "hi": {
+     "script": "चीकू",
+     "roman": "chiku",
+     "verified": false
+    },
+    "mai": {
+     "script": "चीकू",
+     "roman": "chiku",
+     "verified": false
+    },
+    "thr": {
+     "script": "सपोटा",
+     "roman": "sapota",
+     "verified": false
+    },
+    "bho": {
+     "script": "चीकू",
+     "roman": "chiku",
+     "verified": false
+    },
+    "new": {
+     "script": "सपोटा",
+     "roman": "sapota",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Natural sugar energy",
+     "Fibre for digestion",
+     "Vitamin A"
+    ],
+    "ne": [
+     "प्राकृतिक चिनीबाट शक्ति",
+     "पाचनका लागि रेशा",
+     "भिटामिन ए"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 150,
+    "max": 250,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Sugeesh at Malayalam Wikipedia / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%E0%B4%B8%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B5%8B%E0%B4%9F%E0%B5%8D%E0%B4%9F.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/%E0%B4%B8%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B5%8B%E0%B4%9F%E0%B5%8D%E0%B4%9F.jpg/960px-%E0%B4%B8%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B5%8B%E0%B4%9F%E0%B5%8D%E0%B4%9F.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "persimmon",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Persimmon",
+     "roman": "persimmon",
+     "verified": true
+    },
+    "ne": {
+     "script": "हलुवाबेद",
+     "roman": "haluwabed",
+     "verified": false
+    },
+    "hi": {
+     "script": "तेंदू",
+     "roman": "tendu",
+     "verified": false
+    },
+    "mai": {
+     "script": "तेंदू",
+     "roman": "tendu",
+     "verified": false
+    },
+    "thr": {
+     "script": "हलुवाबेद",
+     "roman": "haluwabed",
+     "verified": false
+    },
+    "bho": {
+     "script": "तेंदू",
+     "roman": "tendu",
+     "verified": false
+    },
+    "new": {
+     "script": "हलुवाबेद",
+     "roman": "haluwabed",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Rich in vitamin A",
+     "Fibre for digestion",
+     "Sweet autumn fruit of the hills"
+    ],
+    "ne": [
+     "भिटामिन ए धेरै",
+     "पाचनका लागि रेशा",
+     "पहाडको मीठो शरद फल"
+    ]
+   },
+   "season": [
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 150,
+    "max": 250,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Sphl / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kaki_20041002.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Kaki_20041002.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  },
+  {
+   "id": "dragon_fruit",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Dragon Fruit",
+     "roman": "dragon fruit",
+     "verified": true
+    },
+    "ne": {
+     "script": "ड्रागन फ्रुट",
+     "roman": "dragon fruit",
+     "verified": false
+    },
+    "hi": {
+     "script": "ड्रैगन फ्रूट",
+     "roman": "dragon fruit",
+     "verified": false
+    },
+    "mai": {
+     "script": "ड्रैगन फ्रूट",
+     "roman": "dragon fruit",
+     "verified": false
+    },
+    "thr": {
+     "script": "ड्रागन फ्रुट",
+     "roman": "dragon fruit",
+     "verified": false
+    },
+    "bho": {
+     "script": "ड्रैगन फ्रूट",
+     "roman": "dragon fruit",
+     "verified": false
+    },
+    "new": {
+     "script": "ड्रागन फ्रुट",
+     "roman": "dragon fruit",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Fibre and prebiotics for gut",
+     "Iron and magnesium",
+     "Low calorie"
+    ],
+    "ne": [
+     "पेटका लागि रेशा र प्रिबायोटिक",
+     "फलाम र म्याग्नेसियम",
+     "कम क्यालोरी"
+    ]
+   },
+   "season": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "price": {
+    "min": 400,
+    "max": 700,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "SMasters / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pitaya_cross_section_ed2.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Pitaya_cross_section_ed2.jpg/960px-Pitaya_cross_section_ed2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "avocado",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Avocado",
+     "roman": "avocado",
+     "verified": true
+    },
+    "ne": {
+     "script": "घिउ फल",
+     "roman": "ghiu phal",
+     "verified": false
+    },
+    "hi": {
+     "script": "एवोकाडो",
+     "roman": "avocado",
+     "verified": false
+    },
+    "mai": {
+     "script": "एवोकाडो",
+     "roman": "avocado",
+     "verified": false
+    },
+    "thr": {
+     "script": "एभोकाडो",
+     "roman": "avocado",
+     "verified": false
+    },
+    "bho": {
+     "script": "एवोकाडो",
+     "roman": "avocado",
+     "verified": false
+    },
+    "new": {
+     "script": "एभोकाडो",
+     "roman": "avocado",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Healthy fats for heart",
+     "Potassium",
+     "Keeps you full"
+    ],
+    "ne": [
+     "मुटुका लागि स्वस्थ बोसो",
+     "पोटासियम",
+     "धेरै बेर भोक लाग्दैन"
+    ]
+   },
+   "season": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "price": {
+    "min": 300,
+    "max": 500,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "B.navez / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Persea_americana_fruit_2.JPG/960px-Persea_americana_fruit_2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "cherry",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Cherry",
+     "roman": "cherry",
+     "verified": true
+    },
+    "ne": {
+     "script": "चेरी",
+     "roman": "cheri",
+     "verified": false
+    },
+    "hi": {
+     "script": "चेरी",
+     "roman": "cheri",
+     "verified": false
+    },
+    "mai": {
+     "script": "चेरी",
+     "roman": "cheri",
+     "verified": false
+    },
+    "thr": {
+     "script": "चेरी",
+     "roman": "cheri",
+     "verified": false
+    },
+    "bho": {
+     "script": "चेरी",
+     "roman": "cheri",
+     "verified": false
+    },
+    "new": {
+     "script": "चेरी",
+     "roman": "cheri",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Melatonin helps sleep",
+     "Reduces muscle pain",
+     "Antioxidants"
+    ],
+    "ne": [
+     "मेलाटोनिनले निद्रामा सहयोग",
+     "मांसपेशीको दुखाइ कम",
+     "एन्टिअक्सिडेन्ट"
+    ]
+   },
+   "season": [
+    5,
+    6
+   ],
+   "price": {
+    "min": 600,
+    "max": 900,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "spurekar / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cherry_season_%2848216568227%29.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Cherry_season_%2848216568227%29.jpg/960px-Cherry_season_%2848216568227%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "jujube",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Indian Jujube",
+     "roman": "indian jujube",
+     "verified": true
+    },
+    "ne": {
+     "script": "बयर",
+     "roman": "bayar",
+     "verified": false
+    },
+    "hi": {
+     "script": "बेर",
+     "roman": "ber",
+     "verified": false
+    },
+    "mai": {
+     "script": "बैर",
+     "roman": "bair",
+     "verified": false
+    },
+    "thr": {
+     "script": "बयर",
+     "roman": "bayar",
+     "verified": false
+    },
+    "bho": {
+     "script": "बैर",
+     "roman": "bair",
+     "verified": false
+    },
+    "new": {
+     "script": "बयर",
+     "roman": "bayar",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Vitamin C",
+     "Calms and helps sleep",
+     "Made into pickle and candy"
+    ],
+    "ne": [
+     "भिटामिन सी",
+     "मन शान्त र निद्रामा सहयोग",
+     "अचार र मरमरे बनाइन्छ"
+    ]
+   },
+   "season": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "price": {
+    "min": 80,
+    "max": 150,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Lokeswaran Kaliyappan / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ziziphus_mauritiana_-_Jujube.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Ziziphus_mauritiana_-_Jujube.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  },
+  {
+   "id": "kafal",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Bayberry (Kafal)",
+     "roman": "bayberry (kafal)",
+     "verified": true
+    },
+    "ne": {
+     "script": "काफल",
+     "roman": "kafal",
+     "verified": false
+    },
+    "hi": {
+     "script": "काफल",
+     "roman": "kafal",
+     "verified": false
+    },
+    "mai": {
+     "script": "काफल",
+     "roman": "kafal",
+     "verified": false
+    },
+    "thr": {
+     "script": "काफल",
+     "roman": "kafal",
+     "verified": false
+    },
+    "bho": {
+     "script": "काफल",
+     "roman": "kafal",
+     "verified": false
+    },
+    "new": {
+     "script": "काफल",
+     "roman": "kafal",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Wild hill fruit of spring",
+     "Antioxidants",
+     "Traditionally used for stomach upset"
+    ],
+    "ne": [
+     "वसन्तको जंगली पहाडी फल",
+     "एन्टिअक्सिडेन्ट",
+     "पेट खराबीमा परम्परागत प्रयोग"
+    ]
+   },
+   "season": [
+    4,
+    5,
+    6
+   ],
+   "price": {
+    "min": 200,
+    "max": 400,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "L. Shyamal / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kaphal.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Kaphal.jpg/960px-Kaphal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "starfruit",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Star Fruit",
+     "roman": "star fruit",
+     "verified": true
+    },
+    "ne": {
+     "script": "कमरख",
+     "roman": "kamarakh",
+     "verified": false
+    },
+    "hi": {
+     "script": "कमरख",
+     "roman": "kamrakh",
+     "verified": false
+    },
+    "mai": {
+     "script": "कमरख",
+     "roman": "kamrakh",
+     "verified": false
+    },
+    "thr": {
+     "script": "कमरख",
+     "roman": "kamrakh",
+     "verified": false
+    },
+    "bho": {
+     "script": "कमरख",
+     "roman": "kamrakh",
+     "verified": false
+    },
+    "new": {
+     "script": "कमरख",
+     "roman": "kamarakh",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Vitamin C",
+     "Very low calorie",
+     "Avoid if you have kidney disease"
+    ],
+    "ne": [
+     "भिटामिन सी",
+     "धेरै कम क्यालोरी",
+     "मृगौला रोग भएमा नखानुहोस्"
+    ]
+   },
+   "season": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 150,
+    "max": 250,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Unknown / Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Averrhoa_carambola_ARS_k5735-7.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Averrhoa_carambola_ARS_k5735-7.jpg/960px-Averrhoa_carambola_ARS_k5735-7.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "mulberry",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Mulberry",
+     "roman": "mulberry",
+     "verified": true
+    },
+    "ne": {
+     "script": "किम्बु",
+     "roman": "kimbu",
+     "verified": false
+    },
+    "hi": {
+     "script": "शहतूत",
+     "roman": "shahtut",
+     "verified": false
+    },
+    "mai": {
+     "script": "तूत",
+     "roman": "tut",
+     "verified": false
+    },
+    "thr": {
+     "script": "किम्बु",
+     "roman": "kimbu",
+     "verified": false
+    },
+    "bho": {
+     "script": "शहतूत",
+     "roman": "shahtut",
+     "verified": false
+    },
+    "new": {
+     "script": "किम्बु",
+     "roman": "kimbu",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Iron and vitamin C",
+     "Antioxidants",
+     "Leaves feed silkworms"
+    ],
+    "ne": [
+     "फलाम र भिटामिन सी",
+     "एन्टिअक्सिडेन्ट",
+     "पातले रेशम कीरा पालिन्छ"
+    ]
+   },
+   "season": [
+    4,
+    5
+   ],
+   "price": {
+    "min": 200,
+    "max": 400,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "malenki / Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mulberries_on_tree_1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Mulberries_on_tree_1.jpg/960px-Mulberries_on_tree_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "citron",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Citron",
+     "roman": "citron",
+     "verified": true
+    },
+    "ne": {
+     "script": "बिमिरो",
+     "roman": "bimiro",
+     "verified": false
+    },
+    "hi": {
+     "script": "बिजौरा",
+     "roman": "bijaura",
+     "verified": false
+    },
+    "mai": {
+     "script": "बिजौरा",
+     "roman": "bijaura",
+     "verified": false
+    },
+    "thr": {
+     "script": "बिमिरो",
+     "roman": "bimiro",
+     "verified": false
+    },
+    "bho": {
+     "script": "बिजौरा",
+     "roman": "bijaura",
+     "verified": false
+    },
+    "new": {
+     "script": "बिमिरो",
+     "roman": "bimiro",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Vitamin C",
+     "Used in Tihar and Mha Puja",
+     "Made into pickle"
+    ],
+    "ne": [
+     "भिटामिन सी",
+     "तिहार र म्हपूजामा प्रयोग",
+     "अचार बनाइन्छ"
+    ]
+   },
+   "season": [
+    10,
+    11,
+    12,
+    1
+   ],
+   "price": {
+    "min": 40,
+    "max": 80,
+    "unit": "piece",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Johann Werfring / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinesische_Zedrat_Zitrone.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Chinesische_Zedrat_Zitrone.jpg/960px-Chinesische_Zedrat_Zitrone.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "pomelo",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Pomelo",
+     "roman": "pomelo",
+     "verified": true
+    },
+    "ne": {
+     "script": "भोगटे",
+     "roman": "bhogate",
+     "verified": false
+    },
+    "hi": {
+     "script": "चकोतरा",
+     "roman": "chakotra",
+     "verified": false
+    },
+    "mai": {
+     "script": "मधुरा",
+     "roman": "madhura",
+     "verified": false
+    },
+    "thr": {
+     "script": "भोगटे",
+     "roman": "bhogate",
+     "verified": false
+    },
+    "bho": {
+     "script": "चकोतरा",
+     "roman": "chakotra",
+     "verified": false
+    },
+    "new": {
+     "script": "भोगटे",
+     "roman": "bhogate",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Vitamin C for winter colds",
+     "Famous mixed with chili and salt",
+     "High fibre"
+    ],
+    "ne": [
+     "जाडोमा रुघाका लागि भिटामिन सी",
+     "खुर्सानी र नुनसँग साँधेर प्रख्यात",
+     "रेशा धेरै"
+    ]
+   },
+   "season": [
+    10,
+    11,
+    12,
+    1
+   ],
+   "price": {
+    "min": 80,
+    "max": 150,
+    "unit": "piece",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Ivar Leidus / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pomelo_fruit.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Pomelo_fruit.jpg/960px-Pomelo_fruit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "ainselu",
+   "category": "fruit",
+   "names": {
+    "en": {
+     "script": "Yellow Himalayan Raspberry",
+     "roman": "yellow himalayan raspberry",
+     "verified": true
+    },
+    "ne": {
+     "script": "ऐँसेलु",
+     "roman": "ainselu",
+     "verified": false
+    },
+    "hi": {
+     "script": "हिसालू",
+     "roman": "hisalu",
+     "verified": false
+    },
+    "mai": {
+     "script": "ऐंसेलु",
+     "roman": "ainselu",
+     "verified": false
+    },
+    "thr": {
+     "script": "ऐँसेलु",
+     "roman": "ainselu",
+     "verified": false
+    },
+    "bho": {
+     "script": "हिसालू",
+     "roman": "hisalu",
+     "verified": false
+    },
+    "new": {
+     "script": "ऐँसेलु",
+     "roman": "ainselu",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Wild berry of the hills",
+     "Vitamin C",
+     "Antioxidants"
+    ],
+    "ne": [
+     "पहाडको जंगली फल",
+     "भिटामिन सी",
+     "एन्टिअक्सिडेन्ट"
+    ]
+   },
+   "season": [
+    4,
+    5,
+    6
+   ],
+   "price": null,
+   "image": {
+    "credit": "pratap baniya / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shivapuri_-_Ainselu_-_Raspberry_Yellow.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Shivapuri_-_Ainselu_-_Raspberry_Yellow.jpg/960px-Shivapuri_-_Ainselu_-_Raspberry_Yellow.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "potato",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Potato",
+     "roman": "potato",
+     "verified": true
+    },
+    "ne": {
+     "script": "आलु",
+     "roman": "aalu",
+     "verified": false
+    },
+    "hi": {
+     "script": "आलू",
+     "roman": "aalu",
+     "verified": false
+    },
+    "mai": {
+     "script": "अल्लू",
+     "roman": "allu",
+     "verified": false
+    },
+    "thr": {
+     "script": "आलु",
+     "roman": "aalu",
+     "verified": false
+    },
+    "bho": {
+     "script": "आलू",
+     "roman": "aalu",
+     "verified": false
+    },
+    "new": {
+     "script": "आलु",
+     "roman": "aalu",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Energy from starch",
+     "Vitamin C and potassium",
+     "Fits almost every curry"
+    ],
+    "ne": [
+     "स्टार्चबाट शक्ति",
+     "भिटामिन सी र पोटासियम",
+     "लगभग सबै तरकारीमा मिल्छ"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 50,
+    "max": 80,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Scott Bauer, USDA ARS / Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Patates.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Patates.jpg/960px-Patates.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "onion",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Onion",
+     "roman": "onion",
+     "verified": true
+    },
+    "ne": {
+     "script": "प्याज",
+     "roman": "pyaj",
+     "verified": false
+    },
+    "hi": {
+     "script": "प्याज",
+     "roman": "pyaj",
+     "verified": false
+    },
+    "mai": {
+     "script": "पियाउज",
+     "roman": "piyauj",
+     "verified": false
+    },
+    "thr": {
+     "script": "पियाज",
+     "roman": "piyaj",
+     "verified": false
+    },
+    "bho": {
+     "script": "पियाज",
+     "roman": "piyaj",
+     "verified": false
+    },
+    "new": {
+     "script": "प्याज",
+     "roman": "pyaj",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Base of most curries",
+     "Good for heart",
+     "Antibacterial"
+    ],
+    "ne": [
+     "धेरैजसो तरकारीको आधार",
+     "मुटुका लागि राम्रो",
+     "ब्याक्टेरिया विरोधी"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 60,
+    "max": 120,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Colin / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mixed_onions.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Mixed_onions.jpg/960px-Mixed_onions.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "tomato",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Tomato",
+     "roman": "tomato",
+     "verified": true
+    },
+    "ne": {
+     "script": "गोलभेडा",
+     "roman": "golbheda",
+     "verified": false
+    },
+    "hi": {
+     "script": "टमाटर",
+     "roman": "tamatar",
+     "verified": false
+    },
+    "mai": {
+     "script": "टमाटर",
+     "roman": "tamatar",
+     "verified": false
+    },
+    "thr": {
+     "script": "टमाटर",
+     "roman": "tamatar",
+     "verified": false
+    },
+    "bho": {
+     "script": "टमाटर",
+     "roman": "tamatar",
+     "verified": false
+    },
+    "new": {
+     "script": "गोलभेडा",
+     "roman": "golbheda",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Lycopene for heart",
+     "Vitamin C",
+     "Makes the best achar"
+    ],
+    "ne": [
+     "मुटुका लागि लाइकोपिन",
+     "भिटामिन सी",
+     "सबैभन्दा मीठो अचार बन्छ"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 40,
+    "max": 120,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Softeis / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tomato_je.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Tomato_je.jpg/960px-Tomato_je.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "cauliflower",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Cauliflower",
+     "roman": "cauliflower",
+     "verified": true
+    },
+    "ne": {
+     "script": "काउली",
+     "roman": "kauli",
+     "verified": false
+    },
+    "hi": {
+     "script": "फूलगोभी",
+     "roman": "phoolgobhi",
+     "verified": false
+    },
+    "mai": {
+     "script": "फूलकोबी",
+     "roman": "phoolkobi",
+     "verified": false
+    },
+    "thr": {
+     "script": "फूलगोभी",
+     "roman": "phoolgobhi",
+     "verified": false
+    },
+    "bho": {
+     "script": "फूलगोभी",
+     "roman": "phoolgobhi",
+     "verified": false
+    },
+    "new": {
+     "script": "काउली",
+     "roman": "kauli",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Vitamin C and K",
+     "Low calorie",
+     "Fibre for digestion"
+    ],
+    "ne": [
+     "भिटामिन सी र के",
+     "कम क्यालोरी",
+     "पाचनका लागि रेशा"
+    ]
+   },
+   "season": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "price": {
+    "min": 60,
+    "max": 120,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Coyau / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chou-fleur_02.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Chou-fleur_02.jpg/960px-Chou-fleur_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "cabbage",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Cabbage",
+     "roman": "cabbage",
+     "verified": true
+    },
+    "ne": {
+     "script": "बन्दा",
+     "roman": "banda",
+     "verified": false
+    },
+    "hi": {
+     "script": "पत्तागोभी",
+     "roman": "pattagobhi",
+     "verified": false
+    },
+    "mai": {
+     "script": "बंधाकोबी",
+     "roman": "bandhakobi",
+     "verified": false
+    },
+    "thr": {
+     "script": "बन्दा",
+     "roman": "banda",
+     "verified": false
+    },
+    "bho": {
+     "script": "बंधागोभी",
+     "roman": "bandhagobhi",
+     "verified": false
+    },
+    "new": {
+     "script": "बन्दा",
+     "roman": "banda",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Vitamin K for bones",
+     "Good for gut",
+     "Cheap and filling"
+    ],
+    "ne": [
+     "हड्डीका लागि भिटामिन के",
+     "आन्द्राका लागि राम्रो",
+     "सस्तो र पेट भरिने"
+    ]
+   },
+   "season": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "price": {
+    "min": 40,
+    "max": 80,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Sigma 150mm f/2.8 / Wikimedia Commons",
+    "license": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Cabbage_and_cross_section_on_white.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Cabbage_and_cross_section_on_white.jpg/960px-Cabbage_and_cross_section_on_white.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "carrot",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Carrot",
+     "roman": "carrot",
+     "verified": true
+    },
+    "ne": {
+     "script": "गाजर",
+     "roman": "gajar",
+     "verified": false
+    },
+    "hi": {
+     "script": "गाजर",
+     "roman": "gajar",
+     "verified": false
+    },
+    "mai": {
+     "script": "गाजर",
+     "roman": "gajar",
+     "verified": false
+    },
+    "thr": {
+     "script": "गाजर",
+     "roman": "gajar",
+     "verified": false
+    },
+    "bho": {
+     "script": "गाजर",
+     "roman": "gajar",
+     "verified": false
+    },
+    "new": {
+     "script": "गाजर",
+     "roman": "gajar",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Beta carotene for eyes",
+     "Good for skin",
+     "Tasty raw or cooked"
+    ],
+    "ne": [
+     "आँखाका लागि बिटा क्यारोटिन",
+     "छालाका लागि राम्रो",
+     "काँचै वा पकाएर मीठो"
+    ]
+   },
+   "season": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "price": {
+    "min": 60,
+    "max": 100,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Evan-Amos / Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Vegetable-Carrot-Bundle-wStalks.jpg/960px-Vegetable-Carrot-Bundle-wStalks.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "radish",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Radish",
+     "roman": "radish",
+     "verified": true
+    },
+    "ne": {
+     "script": "मूला",
+     "roman": "mula",
+     "verified": false
+    },
+    "hi": {
+     "script": "मूली",
+     "roman": "mooli",
+     "verified": false
+    },
+    "mai": {
+     "script": "मुरै",
+     "roman": "murai",
+     "verified": false
+    },
+    "thr": {
+     "script": "मुरई",
+     "roman": "murai",
+     "verified": false
+    },
+    "bho": {
+     "script": "मुरई",
+     "roman": "murai",
+     "verified": false
+    },
+    "new": {
+     "script": "लाबा",
+     "roman": "laba",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Aids digestion",
+     "Main ingredient of sinki",
+     "Vitamin C"
+    ],
+    "ne": [
+     "पाचनमा मद्दत",
+     "सिन्कीको मुख्य सामग्री",
+     "भिटामिन सी"
+    ]
+   },
+   "season": [
+    10,
+    11,
+    12,
+    1,
+    2
+   ],
+   "price": {
+    "min": 30,
+    "max": 60,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Self, en:User:Jengod / Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Radish_3371103037_4ab07db0bf_o.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Radish_3371103037_4ab07db0bf_o.jpg/960px-Radish_3371103037_4ab07db0bf_o.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "eggplant",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Eggplant (Brinjal)",
+     "roman": "eggplant (brinjal)",
+     "verified": true
+    },
+    "ne": {
+     "script": "भन्टा",
+     "roman": "bhanta",
+     "verified": false
+    },
+    "hi": {
+     "script": "बैंगन",
+     "roman": "baingan",
+     "verified": false
+    },
+    "mai": {
+     "script": "भाँटा",
+     "roman": "bhanta",
+     "verified": false
+    },
+    "thr": {
+     "script": "भन्टा",
+     "roman": "bhanta",
+     "verified": false
+    },
+    "bho": {
+     "script": "भंटा",
+     "roman": "bhanta",
+     "verified": false
+    },
+    "new": {
+     "script": "भन्टा",
+     "roman": "bhanta",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Fibre for heart health",
+     "Low calorie",
+     "Antioxidants in purple skin"
+    ],
+    "ne": [
+     "मुटुका लागि रेशा",
+     "कम क्यालोरी",
+     "बैजनी बोक्रामा एन्टिअक्सिडेन्ट"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 60,
+    "max": 100,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Joydeep / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Solanum_melongena_24_08_2012_%281%29.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Solanum_melongena_24_08_2012_%281%29.JPG/960px-Solanum_melongena_24_08_2012_%281%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "okra",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Okra (Lady Finger)",
+     "roman": "okra (lady finger)",
+     "verified": true
+    },
+    "ne": {
+     "script": "भिन्डी",
+     "roman": "bhindi",
+     "verified": false
+    },
+    "hi": {
+     "script": "भिंडी",
+     "roman": "bhindi",
+     "verified": false
+    },
+    "mai": {
+     "script": "भिंडी",
+     "roman": "bhindi",
+     "verified": false
+    },
+    "thr": {
+     "script": "रामतोरियाँ",
+     "roman": "ramtoriya",
+     "verified": false
+    },
+    "bho": {
+     "script": "भिंडी",
+     "roman": "bhindi",
+     "verified": false
+    },
+    "new": {
+     "script": "भिन्डी",
+     "roman": "bhindi",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Fibre helps blood sugar",
+     "Folate",
+     "Good for digestion"
+    ],
+    "ne": [
+     "रेशाले रगतको चिनी नियन्त्रण",
+     "फोलेट",
+     "पाचनका लागि राम्रो"
+    ]
+   },
+   "season": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "price": {
+    "min": 80,
+    "max": 140,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Earth100 / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Okra_Aug_25_2012.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Hong_Kong_Okra_Aug_25_2012.JPG/960px-Hong_Kong_Okra_Aug_25_2012.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "pumpkin",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Pumpkin",
+     "roman": "pumpkin",
+     "verified": true
+    },
+    "ne": {
+     "script": "फर्सी",
+     "roman": "pharsi",
+     "verified": false
+    },
+    "hi": {
+     "script": "कद्दू",
+     "roman": "kaddu",
+     "verified": false
+    },
+    "mai": {
+     "script": "कदीमा",
+     "roman": "kadima",
+     "verified": false
+    },
+    "thr": {
+     "script": "कोंहड़ा",
+     "roman": "konhda",
+     "verified": false
+    },
+    "bho": {
+     "script": "कोंहड़ा",
+     "roman": "konhda",
+     "verified": false
+    },
+    "new": {
+     "script": "फर्सी",
+     "roman": "pharsi",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Vitamin A for eyes",
+     "Seeds rich in zinc",
+     "Long shelf life"
+    ],
+    "ne": [
+     "आँखाका लागि भिटामिन ए",
+     "बियाँमा जिंक",
+     "धेरै दिन टिक्छ"
+    ]
+   },
+   "season": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 40,
+    "max": 70,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Infrogmation of New Orleans / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:FrenchMarketPumpkinsB.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/FrenchMarketPumpkinsB.jpg/960px-FrenchMarketPumpkinsB.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "bottle_gourd",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Bottle Gourd",
+     "roman": "bottle gourd",
+     "verified": true
+    },
+    "ne": {
+     "script": "लौका",
+     "roman": "lauka",
+     "verified": false
+    },
+    "hi": {
+     "script": "लौकी",
+     "roman": "lauki",
+     "verified": false
+    },
+    "mai": {
+     "script": "कद्दू",
+     "roman": "kaddu",
+     "verified": false
+    },
+    "thr": {
+     "script": "लौका",
+     "roman": "lauka",
+     "verified": false
+    },
+    "bho": {
+     "script": "लउका",
+     "roman": "lauka",
+     "verified": false
+    },
+    "new": {
+     "script": "लौका",
+     "roman": "lauka",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Very light and cooling",
+     "Good for digestion",
+     "Low calorie"
+    ],
+    "ne": [
+     "धेरै हल्का र चिसो",
+     "पाचनका लागि राम्रो",
+     "कम क्यालोरी"
+    ]
+   },
+   "season": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "price": {
+    "min": 40,
+    "max": 70,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "撮影者はカールおじさんです。 / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Courge_encore_verte.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Courge_encore_verte.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  },
+  {
+   "id": "bitter_gourd",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Bitter Gourd",
+     "roman": "bitter gourd",
+     "verified": true
+    },
+    "ne": {
+     "script": "करेला",
+     "roman": "karela",
+     "verified": false
+    },
+    "hi": {
+     "script": "करेला",
+     "roman": "karela",
+     "verified": false
+    },
+    "mai": {
+     "script": "करैला",
+     "roman": "karaila",
+     "verified": false
+    },
+    "thr": {
+     "script": "करेला",
+     "roman": "karela",
+     "verified": false
+    },
+    "bho": {
+     "script": "करइला",
+     "roman": "karaila",
+     "verified": false
+    },
+    "new": {
+     "script": "करेला",
+     "roman": "karela",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Traditionally used for blood sugar",
+     "Vitamin C",
+     "Cleans the blood"
+    ],
+    "ne": [
+     "रगतको चिनीका लागि परम्परागत प्रयोग",
+     "भिटामिन सी",
+     "रगत सफा गर्छ"
+    ]
+   },
+   "season": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "price": {
+    "min": 80,
+    "max": 140,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "amantedarmanin / Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Momordica_charantia_charantia_-_amantedarmanin_-_133139850.jpeg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Momordica_charantia_charantia_-_amantedarmanin_-_133139850.jpeg/960px-Momordica_charantia_charantia_-_amantedarmanin_-_133139850.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "sponge_gourd",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Sponge Gourd",
+     "roman": "sponge gourd",
+     "verified": true
+    },
+    "ne": {
+     "script": "घिरौंला",
+     "roman": "ghiraunla",
+     "verified": false
+    },
+    "hi": {
+     "script": "तोरई",
+     "roman": "torai",
+     "verified": false
+    },
+    "mai": {
+     "script": "झिमनी",
+     "roman": "jhimni",
+     "verified": false
+    },
+    "thr": {
+     "script": "घिउरा",
+     "roman": "ghiura",
+     "verified": false
+    },
+    "bho": {
+     "script": "नेनुआ",
+     "roman": "nenua",
+     "verified": false
+    },
+    "new": {
+     "script": "घिरौंला",
+     "roman": "ghiraunla",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Light and easy to digest",
+     "Hydrating",
+     "Low calorie"
+    ],
+    "ne": [
+     "हल्का र पचाउन सजिलो",
+     "शरीरमा पानी दिन्छ",
+     "कम क्यालोरी"
+    ]
+   },
+   "season": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "price": {
+    "min": 60,
+    "max": 100,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Uploaded by User:Tomas nevado (right photo), Jerry Crimson Mann (upper left phot / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Luffa_aegyptiaca_compose.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Luffa_aegyptiaca_compose.jpg/960px-Luffa_aegyptiaca_compose.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "snake_gourd",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Snake Gourd",
+     "roman": "snake gourd",
+     "verified": true
+    },
+    "ne": {
+     "script": "चिचिन्डो",
+     "roman": "chichindo",
+     "verified": false
+    },
+    "hi": {
+     "script": "चिचिंडा",
+     "roman": "chichinda",
+     "verified": false
+    },
+    "mai": {
+     "script": "चिचिंडा",
+     "roman": "chichinda",
+     "verified": false
+    },
+    "thr": {
+     "script": "चिचिन्डा",
+     "roman": "chichinda",
+     "verified": false
+    },
+    "bho": {
+     "script": "चिचिंडा",
+     "roman": "chichinda",
+     "verified": false
+    },
+    "new": {
+     "script": "चिचिन्डो",
+     "roman": "chichindo",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Cooling and light",
+     "Fibre",
+     "Low calorie"
+    ],
+    "ne": [
+     "चिसो र हल्का",
+     "रेशा",
+     "कम क्यालोरी"
+    ]
+   },
+   "season": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "price": {
+    "min": 60,
+    "max": 100,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Aruna (top left), Leslie Seaton (bottom left), Naseer Ommer from Kerala, India ( / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trichosanthes_cucumerina_var._anguina_compose.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Trichosanthes_cucumerina_var._anguina_compose.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  },
+  {
+   "id": "cucumber",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Cucumber",
+     "roman": "cucumber",
+     "verified": true
+    },
+    "ne": {
+     "script": "काँक्रो",
+     "roman": "kankro",
+     "verified": false
+    },
+    "hi": {
+     "script": "खीरा",
+     "roman": "kheera",
+     "verified": false
+    },
+    "mai": {
+     "script": "खीरा",
+     "roman": "kheera",
+     "verified": false
+    },
+    "thr": {
+     "script": "खीरा",
+     "roman": "kheera",
+     "verified": false
+    },
+    "bho": {
+     "script": "खीरा",
+     "roman": "kheera",
+     "verified": false
+    },
+    "new": {
+     "script": "काँक्रो",
+     "roman": "kankro",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "About 95 percent water",
+     "Cools in summer",
+     "Famous in achar"
+    ],
+    "ne": [
+     "करिब ९५ प्रतिशत पानी",
+     "गर्मीमा चिसो",
+     "अचारमा प्रख्यात"
+    ]
+   },
+   "season": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "price": {
+    "min": 50,
+    "max": 90,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Stephen Ausmus, USDA ARS / Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:ARS_cucumber.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/ARS_cucumber.jpg/960px-ARS_cucumber.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "chayote",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Chayote (Iskus)",
+     "roman": "chayote (iskus)",
+     "verified": true
+    },
+    "ne": {
+     "script": "इस्कुस",
+     "roman": "iskus",
+     "verified": false
+    },
+    "hi": {
+     "script": "चाऊ चाऊ",
+     "roman": "chau chau",
+     "verified": false
+    },
+    "mai": {
+     "script": "इस्कुस",
+     "roman": "iskus",
+     "verified": false
+    },
+    "thr": {
+     "script": "इस्कुस",
+     "roman": "iskus",
+     "verified": false
+    },
+    "bho": {
+     "script": "चाऊ चाऊ",
+     "roman": "chau chau",
+     "verified": false
+    },
+    "new": {
+     "script": "इस्कुस",
+     "roman": "iskus",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Low calorie and filling",
+     "Shoots eaten as greens too",
+     "Folate"
+    ],
+    "ne": [
+     "कम क्यालोरी र पेट भरिने",
+     "मुन्टा पनि साग बनाइन्छ",
+     "फोलेट"
+    ]
+   },
+   "season": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 30,
+    "max": 60,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Prathyush Thomas / Wikimedia Commons",
+    "license": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Chayote_BNC.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Chayote_BNC.jpg/960px-Chayote_BNC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "green_beans",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Green Beans",
+     "roman": "green beans",
+     "verified": true
+    },
+    "ne": {
+     "script": "सिमी",
+     "roman": "simi",
+     "verified": false
+    },
+    "hi": {
+     "script": "फली",
+     "roman": "phali",
+     "verified": false
+    },
+    "mai": {
+     "script": "सीम",
+     "roman": "seem",
+     "verified": false
+    },
+    "thr": {
+     "script": "सिमी",
+     "roman": "simi",
+     "verified": false
+    },
+    "bho": {
+     "script": "सेम",
+     "roman": "sem",
+     "verified": false
+    },
+    "new": {
+     "script": "सिमी",
+     "roman": "simi",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Plant protein and fibre",
+     "Vitamin K",
+     "Good for heart"
+    ],
+    "ne": [
+     "वनस्पति प्रोटिन र रेशा",
+     "भिटामिन के",
+     "मुटुका लागि राम्रो"
+    ]
+   },
+   "season": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "price": {
+    "min": 80,
+    "max": 140,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Unknown / Wikimedia Commons",
+    "license": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Heaps_of_beans.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Heaps_of_beans.jpg/960px-Heaps_of_beans.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "peas",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Green Peas",
+     "roman": "green peas",
+     "verified": true
+    },
+    "ne": {
+     "script": "केराउ",
+     "roman": "kerau",
+     "verified": false
+    },
+    "hi": {
+     "script": "मटर",
+     "roman": "matar",
+     "verified": false
+    },
+    "mai": {
+     "script": "मटर",
+     "roman": "matar",
+     "verified": false
+    },
+    "thr": {
+     "script": "केराउ",
+     "roman": "kerau",
+     "verified": false
+    },
+    "bho": {
+     "script": "मटर",
+     "roman": "matar",
+     "verified": false
+    },
+    "new": {
+     "script": "केराउ",
+     "roman": "kerau",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Plant protein",
+     "Fibre keeps you full",
+     "Vitamin K and C"
+    ],
+    "ne": [
+     "वनस्पति प्रोटिन",
+     "रेशाले पेट भरिन्छ",
+     "भिटामिन के र सी"
+    ]
+   },
+   "season": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "price": {
+    "min": 100,
+    "max": 160,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Rasbak / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Doperwt_rijserwt_peulen_Pisum_sativum.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Doperwt_rijserwt_peulen_Pisum_sativum.jpg/960px-Doperwt_rijserwt_peulen_Pisum_sativum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "capsicum",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Bell Pepper (Capsicum)",
+     "roman": "bell pepper (capsicum)",
+     "verified": true
+    },
+    "ne": {
+     "script": "भेडे खुर्सानी",
+     "roman": "bhede khursani",
+     "verified": false
+    },
+    "hi": {
+     "script": "शिमला मिर्च",
+     "roman": "shimla mirch",
+     "verified": false
+    },
+    "mai": {
+     "script": "शिमला मिर्चाइ",
+     "roman": "shimla mirchai",
+     "verified": false
+    },
+    "thr": {
+     "script": "भेडे खुर्सानी",
+     "roman": "bhede khursani",
+     "verified": false
+    },
+    "bho": {
+     "script": "शिमला मिरिचा",
+     "roman": "shimla mircha",
+     "verified": false
+    },
+    "new": {
+     "script": "भेडे खुर्सानी",
+     "roman": "bhede khursani",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Very high vitamin C",
+     "Antioxidants",
+     "Adds colour to food"
+    ],
+    "ne": [
+     "भिटामिन सी अत्यधिक",
+     "एन्टिअक्सिडेन्ट",
+     "खानालाई रंगीन बनाउँछ"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 100,
+    "max": 200,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Kham Tran - www.khamtran.com / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Green-Yellow-Red-Pepper-2009.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Green-Yellow-Red-Pepper-2009.jpg/960px-Green-Yellow-Red-Pepper-2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "green_chili",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Green Chili",
+     "roman": "green chili",
+     "verified": true
+    },
+    "ne": {
+     "script": "हरियो खुर्सानी",
+     "roman": "hariyo khursani",
+     "verified": false
+    },
+    "hi": {
+     "script": "हरी मिर्च",
+     "roman": "hari mirch",
+     "verified": false
+    },
+    "mai": {
+     "script": "हरियर मिरचाइ",
+     "roman": "hariyar mirchai",
+     "verified": false
+    },
+    "thr": {
+     "script": "हरियर मर्चा",
+     "roman": "hariyar marcha",
+     "verified": false
+    },
+    "bho": {
+     "script": "हरियर मरिचा",
+     "roman": "hariyar maricha",
+     "verified": false
+    },
+    "new": {
+     "script": "खुर्सानी",
+     "roman": "khursani",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Capsaicin boosts metabolism",
+     "Vitamin C",
+     "Adds heat to every dish"
+    ],
+    "ne": [
+     "क्याप्सेसिनले चयापचय बढाउँछ",
+     "भिटामिन सी",
+     "हरेक परिकारमा पिरो"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 100,
+    "max": 200,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Takeaway / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Madame_Jeanette_and_other_chillies.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Madame_Jeanette_and_other_chillies.jpg/960px-Madame_Jeanette_and_other_chillies.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "dalle_khursani",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Akabare Chili (Dalle)",
+     "roman": "akabare chili (dalle)",
+     "verified": true
+    },
+    "ne": {
+     "script": "डल्ले खुर्सानी",
+     "roman": "dalle khursani",
+     "verified": false
+    },
+    "hi": {
+     "script": "डल्ले मिर्च",
+     "roman": "dalle mirch",
+     "verified": false
+    },
+    "mai": {
+     "script": "डल्ले मिरचाइ",
+     "roman": "dalle mirchai",
+     "verified": false
+    },
+    "thr": {
+     "script": "डल्ले खुर्सानी",
+     "roman": "dalle khursani",
+     "verified": false
+    },
+    "bho": {
+     "script": "डल्ले मरिचा",
+     "roman": "dalle maricha",
+     "verified": false
+    },
+    "new": {
+     "script": "डल्ले खुर्सानी",
+     "roman": "dalle khursani",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Famous round hot chili of eastern Nepal",
+     "Very high capsaicin",
+     "Prized in achar"
+    ],
+    "ne": [
+     "पूर्वी नेपालको प्रख्यात गोलो पिरो खुर्सानी",
+     "क्याप्सेसिन अत्यधिक",
+     "अचारमा मन पराइने"
+    ]
+   },
+   "season": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "price": {
+    "min": 400,
+    "max": 800,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Gaurav Dhwaj Khadka / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dalle_Khursani_1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Dalle_Khursani_1.jpg/960px-Dalle_Khursani_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "taro",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Taro",
+     "roman": "taro",
+     "verified": true
+    },
+    "ne": {
+     "script": "पिँडालु",
+     "roman": "pindalu",
+     "verified": false
+    },
+    "hi": {
+     "script": "अरबी",
+     "roman": "arbi",
+     "verified": false
+    },
+    "mai": {
+     "script": "अड़िकंचन",
+     "roman": "adikanchan",
+     "verified": false
+    },
+    "thr": {
+     "script": "पिँडालु",
+     "roman": "pindalu",
+     "verified": false
+    },
+    "bho": {
+     "script": "अरुई",
+     "roman": "arui",
+     "verified": false
+    },
+    "new": {
+     "script": "पिँडालु",
+     "roman": "pindalu",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Fibre and slow energy",
+     "Leaves also eaten",
+     "Potassium"
+    ],
+    "ne": [
+     "रेशा र बिस्तारै शक्ति",
+     "पात पनि खाइन्छ",
+     "पोटासियम"
+    ]
+   },
+   "season": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 80,
+    "max": 140,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "amantedarmanin / Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Colocasia_esculenta_-_amantedarmanin_-_32648831.jpeg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Colocasia_esculenta_-_amantedarmanin_-_32648831.jpeg/960px-Colocasia_esculenta_-_amantedarmanin_-_32648831.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "yam",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Yam",
+     "roman": "yam",
+     "verified": true
+    },
+    "ne": {
+     "script": "तरुल",
+     "roman": "tarul",
+     "verified": false
+    },
+    "hi": {
+     "script": "रतालू",
+     "roman": "ratalu",
+     "verified": false
+    },
+    "mai": {
+     "script": "खम्हारु",
+     "roman": "khamharu",
+     "verified": false
+    },
+    "thr": {
+     "script": "तरुल",
+     "roman": "tarul",
+     "verified": false
+    },
+    "bho": {
+     "script": "खमहारु",
+     "roman": "khamharu",
+     "verified": false
+    },
+    "new": {
+     "script": "तरुल",
+     "roman": "tarul",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Eaten on Maghe Sankranti",
+     "Slow release energy",
+     "Fibre"
+    ],
+    "ne": [
+     "माघे संक्रान्तिमा खाइन्छ",
+     "बिस्तारै शक्ति दिन्छ",
+     "रेशा"
+    ]
+   },
+   "season": [
+    12,
+    1
+   ],
+   "price": {
+    "min": 100,
+    "max": 180,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Remi Tournebize / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kambar_wh.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Kambar_wh.jpg/960px-Kambar_wh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "sweet_potato",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Sweet Potato",
+     "roman": "sweet potato",
+     "verified": true
+    },
+    "ne": {
+     "script": "सखरखण्ड",
+     "roman": "sakharkhanda",
+     "verified": false
+    },
+    "hi": {
+     "script": "शकरकंद",
+     "roman": "shakarkand",
+     "verified": false
+    },
+    "mai": {
+     "script": "सकरकंद",
+     "roman": "sakarkand",
+     "verified": false
+    },
+    "thr": {
+     "script": "सखरखण्ड",
+     "roman": "sakharkhanda",
+     "verified": false
+    },
+    "bho": {
+     "script": "सकरकंद",
+     "roman": "sakarkand",
+     "verified": false
+    },
+    "new": {
+     "script": "सखरखण्ड",
+     "roman": "sakharkhanda",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Beta carotene",
+     "Fibre",
+     "Eaten on Maghe Sankranti"
+    ],
+    "ne": [
+     "बिटा क्यारोटिन",
+     "रेशा",
+     "माघे संक्रान्तिमा खाइन्छ"
+    ]
+   },
+   "season": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "price": {
+    "min": 80,
+    "max": 140,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Llez / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ipomoea_batatas_006.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Ipomoea_batatas_006.JPG/960px-Ipomoea_batatas_006.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "bamboo_shoot",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Bamboo Shoot",
+     "roman": "bamboo shoot",
+     "verified": true
+    },
+    "ne": {
+     "script": "तामा",
+     "roman": "tama",
+     "verified": false
+    },
+    "hi": {
+     "script": "बांस की कोपल",
+     "roman": "baans ki kopal",
+     "verified": false
+    },
+    "mai": {
+     "script": "बाँसक करील",
+     "roman": "baansak karil",
+     "verified": false
+    },
+    "thr": {
+     "script": "तामा",
+     "roman": "tama",
+     "verified": false
+    },
+    "bho": {
+     "script": "बाँस के करील",
+     "roman": "baans ke karil",
+     "verified": false
+    },
+    "new": {
+     "script": "तामा",
+     "roman": "tama",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Key to aloo tama curry",
+     "Low calorie",
+     "Fibre"
+    ],
+    "ne": [
+     "आलु तामाको मुख्य सामग्री",
+     "कम क्यालोरी",
+     "रेशा"
+    ]
+   },
+   "season": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "price": {
+    "min": 150,
+    "max": 300,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Haragayato / Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Bamboo_sprout2.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Bamboo_sprout2.JPG/960px-Bamboo_sprout2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "fiddlehead",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Fiddlehead Fern",
+     "roman": "fiddlehead fern",
+     "verified": true
+    },
+    "ne": {
+     "script": "निउरो",
+     "roman": "niuro",
+     "verified": false
+    },
+    "hi": {
+     "script": "लिंगुड़ा",
+     "roman": "lingura",
+     "verified": false
+    },
+    "mai": {
+     "script": "निउरो",
+     "roman": "niuro",
+     "verified": false
+    },
+    "thr": {
+     "script": "निउरो",
+     "roman": "niuro",
+     "verified": false
+    },
+    "bho": {
+     "script": "लिंगुड़ा",
+     "roman": "lingura",
+     "verified": false
+    },
+    "new": {
+     "script": "निउरो",
+     "roman": "niuro",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Wild monsoon green",
+     "Iron and antioxidants",
+     "Tasty fried or in achar"
+    ],
+    "ne": [
+     "बर्खाको जंगली साग",
+     "फलाम र एन्टिअक्सिडेन्ट",
+     "भुटेर वा अचारमा मीठो"
+    ]
+   },
+   "season": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "price": {
+    "min": 100,
+    "max": 200,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Forest &amp; Kim Starr / Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Starr_030807-8009_Diplazium_esculentum.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Starr_030807-8009_Diplazium_esculentum.jpg/960px-Starr_030807-8009_Diplazium_esculentum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "mushroom",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Mushroom",
+     "roman": "mushroom",
+     "verified": true
+    },
+    "ne": {
+     "script": "च्याउ",
+     "roman": "chyau",
+     "verified": false
+    },
+    "hi": {
+     "script": "मशरूम",
+     "roman": "mashroom",
+     "verified": false
+    },
+    "mai": {
+     "script": "छाता",
+     "roman": "chhata",
+     "verified": false
+    },
+    "thr": {
+     "script": "च्याउ",
+     "roman": "chyau",
+     "verified": false
+    },
+    "bho": {
+     "script": "कुकुरमुत्ता",
+     "roman": "kukurmutta",
+     "verified": false
+    },
+    "new": {
+     "script": "च्याउ",
+     "roman": "chyau",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Vitamin D and B",
+     "Low calorie protein",
+     "Good meat substitute"
+    ],
+    "ne": [
+     "भिटामिन डी र बी",
+     "कम क्यालोरीमा प्रोटिन",
+     "मासुको राम्रो विकल्प"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 250,
+    "max": 400,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Photograph by Aaron Sherman / Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Oyster_mushoom_fells.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Oyster_mushoom_fells.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  },
+  {
+   "id": "broccoli",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Broccoli",
+     "roman": "broccoli",
+     "verified": true
+    },
+    "ne": {
+     "script": "ब्रोकाउली",
+     "roman": "brokauli",
+     "verified": false
+    },
+    "hi": {
+     "script": "ब्रोकली",
+     "roman": "brokli",
+     "verified": false
+    },
+    "mai": {
+     "script": "ब्रोकली",
+     "roman": "brokli",
+     "verified": false
+    },
+    "thr": {
+     "script": "ब्रोकाउली",
+     "roman": "brokauli",
+     "verified": false
+    },
+    "bho": {
+     "script": "ब्रोकली",
+     "roman": "brokli",
+     "verified": false
+    },
+    "new": {
+     "script": "ब्रोकाउली",
+     "roman": "brokauli",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Vitamin C and K",
+     "Fibre",
+     "Antioxidants"
+    ],
+    "ne": [
+     "भिटामिन सी र के",
+     "रेशा",
+     "एन्टिअक्सिडेन्ट"
+    ]
+   },
+   "season": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "price": {
+    "min": 150,
+    "max": 250,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Fir0002 / Wikimedia Commons",
+    "license": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Broccoli_and_cross_section_edit.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Broccoli_and_cross_section_edit.jpg/960px-Broccoli_and_cross_section_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "beetroot",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Beetroot",
+     "roman": "beetroot",
+     "verified": true
+    },
+    "ne": {
+     "script": "चुकन्दर",
+     "roman": "chukandar",
+     "verified": false
+    },
+    "hi": {
+     "script": "चुकंदर",
+     "roman": "chukandar",
+     "verified": false
+    },
+    "mai": {
+     "script": "चुकंदर",
+     "roman": "chukandar",
+     "verified": false
+    },
+    "thr": {
+     "script": "चुकन्दर",
+     "roman": "chukandar",
+     "verified": false
+    },
+    "bho": {
+     "script": "चुकंदर",
+     "roman": "chukandar",
+     "verified": false
+    },
+    "new": {
+     "script": "चुकन्दर",
+     "roman": "chukandar",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Nitrates support blood pressure",
+     "Folate",
+     "Good for stamina"
+    ],
+    "ne": [
+     "नाइट्रेटले रक्तचापमा सहयोग",
+     "फोलेट",
+     "शक्तिका लागि राम्रो"
+    ]
+   },
+   "season": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "price": {
+    "min": 80,
+    "max": 140,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "BriannaWalther / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Detroitdarkredbeets.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Detroitdarkredbeets.png/960px-Detroitdarkredbeets.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "turnip",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Turnip",
+     "roman": "turnip",
+     "verified": true
+    },
+    "ne": {
+     "script": "सलगम",
+     "roman": "salgam",
+     "verified": false
+    },
+    "hi": {
+     "script": "शलगम",
+     "roman": "shalgam",
+     "verified": false
+    },
+    "mai": {
+     "script": "सलगम",
+     "roman": "salgam",
+     "verified": false
+    },
+    "thr": {
+     "script": "सलगम",
+     "roman": "salgam",
+     "verified": false
+    },
+    "bho": {
+     "script": "सलगम",
+     "roman": "salgam",
+     "verified": false
+    },
+    "new": {
+     "script": "सलगम",
+     "roman": "salgam",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Low calorie",
+     "Vitamin C",
+     "Leaves are also eaten"
+    ],
+    "ne": [
+     "कम क्यालोरी",
+     "भिटामिन सी",
+     "पात पनि खाइन्छ"
+    ]
+   },
+   "season": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "price": {
+    "min": 40,
+    "max": 80,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "thebittenword.com / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Turnip_2622027.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Turnip_2622027.jpg/960px-Turnip_2622027.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "corn",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Corn (Maize)",
+     "roman": "corn (maize)",
+     "verified": true
+    },
+    "ne": {
+     "script": "मकै",
+     "roman": "makai",
+     "verified": false
+    },
+    "hi": {
+     "script": "मक्का",
+     "roman": "makka",
+     "verified": false
+    },
+    "mai": {
+     "script": "मकइ",
+     "roman": "makai",
+     "verified": false
+    },
+    "thr": {
+     "script": "मकई",
+     "roman": "makai",
+     "verified": false
+    },
+    "bho": {
+     "script": "मकई",
+     "roman": "makai",
+     "verified": false
+    },
+    "new": {
+     "script": "मकै",
+     "roman": "makai",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Roasted corn is a monsoon favourite",
+     "Fibre",
+     "Energy from starch"
+    ],
+    "ne": [
+     "पोलेको मकै बर्खाको मनपर्ने",
+     "रेशा",
+     "स्टार्चबाट शक्ति"
+    ]
+   },
+   "season": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "price": {
+    "min": 30,
+    "max": 60,
+    "unit": "piece",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen / Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Zea_mays_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-283.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Zea_mays_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-283.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  },
+  {
+   "id": "pointed_gourd",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Pointed Gourd",
+     "roman": "pointed gourd",
+     "verified": true
+    },
+    "ne": {
+     "script": "परवल",
+     "roman": "parwal",
+     "verified": false
+    },
+    "hi": {
+     "script": "परवल",
+     "roman": "parwal",
+     "verified": false
+    },
+    "mai": {
+     "script": "परोर",
+     "roman": "paror",
+     "verified": false
+    },
+    "thr": {
+     "script": "परवल",
+     "roman": "parwal",
+     "verified": false
+    },
+    "bho": {
+     "script": "परोरा",
+     "roman": "parora",
+     "verified": false
+    },
+    "new": {
+     "script": "परवल",
+     "roman": "parwal",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Easy to digest",
+     "Vitamin A and C",
+     "Popular in the Terai"
+    ],
+    "ne": [
+     "पचाउन सजिलो",
+     "भिटामिन ए र सी",
+     "तराईमा लोकप्रिय"
+    ]
+   },
+   "season": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "price": {
+    "min": 80,
+    "max": 140,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Ferdous / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pointed_gourd.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Pointed_gourd.jpg/960px-Pointed_gourd.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "drumstick",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Drumstick (Moringa)",
+     "roman": "drumstick (moringa)",
+     "verified": true
+    },
+    "ne": {
+     "script": "सजिवन",
+     "roman": "sajiwan",
+     "verified": false
+    },
+    "hi": {
+     "script": "सहजन",
+     "roman": "sahjan",
+     "verified": false
+    },
+    "mai": {
+     "script": "सजमनि",
+     "roman": "sajmani",
+     "verified": false
+    },
+    "thr": {
+     "script": "सहिजन",
+     "roman": "sahijan",
+     "verified": false
+    },
+    "bho": {
+     "script": "सहिजन",
+     "roman": "sahijan",
+     "verified": false
+    },
+    "new": {
+     "script": "सजिवन",
+     "roman": "sajiwan",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Leaves and pods are very nutritious",
+     "Calcium and iron",
+     "Vitamin C"
+    ],
+    "ne": [
+     "पात र कोसा धेरै पोषिलो",
+     "क्याल्सियम र फलाम",
+     "भिटामिन सी"
+    ]
+   },
+   "season": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "price": {
+    "min": 150,
+    "max": 250,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Venkatx5 / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DrumstickFlower.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/DrumstickFlower.jpg/960px-DrumstickFlower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "ash_gourd",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Ash Gourd",
+     "roman": "ash gourd",
+     "verified": true
+    },
+    "ne": {
+     "script": "कुभिण्डो",
+     "roman": "kubhindo",
+     "verified": false
+    },
+    "hi": {
+     "script": "पेठा",
+     "roman": "petha",
+     "verified": false
+    },
+    "mai": {
+     "script": "भतुआ",
+     "roman": "bhatua",
+     "verified": false
+    },
+    "thr": {
+     "script": "कुभिण्डा",
+     "roman": "kubhinda",
+     "verified": false
+    },
+    "bho": {
+     "script": "भतुआ",
+     "roman": "bhatua",
+     "verified": false
+    },
+    "new": {
+     "script": "कुभिण्डो",
+     "roman": "kubhindo",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Very cooling",
+     "Used to make petha sweet",
+     "Low calorie"
+    ],
+    "ne": [
+     "धेरै चिसो",
+     "पेठा मिठाई बनाइन्छ",
+     "कम क्यालोरी"
+    ]
+   },
+   "season": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 40,
+    "max": 70,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Akshay.paramatmuni1987 (left photo), মৌচুমী (bottom right photo), Zhangzhugang ( / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Benincasa_hispida_compose.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Benincasa_hispida_compose.jpg/960px-Benincasa_hispida_compose.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "elephant_yam",
+   "category": "vegetable",
+   "names": {
+    "en": {
+     "script": "Elephant Foot Yam",
+     "roman": "elephant foot yam",
+     "verified": true
+    },
+    "ne": {
+     "script": "ओल",
+     "roman": "ol",
+     "verified": false
+    },
+    "hi": {
+     "script": "जिमीकंद",
+     "roman": "jimikand",
+     "verified": false
+    },
+    "mai": {
+     "script": "ओल",
+     "roman": "ol",
+     "verified": false
+    },
+    "thr": {
+     "script": "ओल",
+     "roman": "ol",
+     "verified": false
+    },
+    "bho": {
+     "script": "ओल",
+     "roman": "ol",
+     "verified": false
+    },
+    "new": {
+     "script": "ओल",
+     "roman": "ol",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Fibre for digestion",
+     "Slow energy",
+     "Popular in Mithila cooking"
+    ],
+    "ne": [
+     "पाचनका लागि रेशा",
+     "बिस्तारै शक्ति",
+     "मिथिलाको खानामा लोकप्रिय"
+    ]
+   },
+   "season": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 80,
+    "max": 140,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "J A Forbes / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Amorphophallus_Paeoniifolius_g.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Amorphophallus_Paeoniifolius_g.jpg/960px-Amorphophallus_Paeoniifolius_g.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "mustard_greens",
+   "category": "saag",
+   "names": {
+    "en": {
+     "script": "Mustard Greens",
+     "roman": "mustard greens",
+     "verified": true
+    },
+    "ne": {
+     "script": "रायो साग",
+     "roman": "rayo saag",
+     "verified": false
+    },
+    "hi": {
+     "script": "सरसों का साग",
+     "roman": "sarson ka saag",
+     "verified": false
+    },
+    "mai": {
+     "script": "सरसोंक साग",
+     "roman": "sarsonk saag",
+     "verified": false
+    },
+    "thr": {
+     "script": "रायो साग",
+     "roman": "rayo saag",
+     "verified": false
+    },
+    "bho": {
+     "script": "सरसों के साग",
+     "roman": "sarson ke saag",
+     "verified": false
+    },
+    "new": {
+     "script": "रायो",
+     "roman": "rayo",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Iron and calcium",
+     "Vitamin K",
+     "Classic saag with rice"
+    ],
+    "ne": [
+     "फलाम र क्याल्सियम",
+     "भिटामिन के",
+     "भातसँग खाइने साग"
+    ]
+   },
+   "season": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "price": {
+    "min": 40,
+    "max": 80,
+    "unit": "bundle",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Walther Otto Müller / Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Brassica_juncea_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-168.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Brassica_juncea_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-168.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  },
+  {
+   "id": "spinach",
+   "category": "saag",
+   "names": {
+    "en": {
+     "script": "Spinach",
+     "roman": "spinach",
+     "verified": true
+    },
+    "ne": {
+     "script": "पालुङ्गो",
+     "roman": "palungo",
+     "verified": false
+    },
+    "hi": {
+     "script": "पालक",
+     "roman": "palak",
+     "verified": false
+    },
+    "mai": {
+     "script": "पालक",
+     "roman": "palak",
+     "verified": false
+    },
+    "thr": {
+     "script": "पालक",
+     "roman": "palak",
+     "verified": false
+    },
+    "bho": {
+     "script": "पालक",
+     "roman": "palak",
+     "verified": false
+    },
+    "new": {
+     "script": "पालुङ्गो",
+     "roman": "palungo",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Iron for blood",
+     "Vitamin A and K",
+     "Folate"
+    ],
+    "ne": [
+     "रगतका लागि फलाम",
+     "भिटामिन ए र के",
+     "फोलेट"
+    ]
+   },
+   "season": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "price": {
+    "min": 40,
+    "max": 80,
+    "unit": "bundle",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Rasbak / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Spinacia_oleracea_Spinazie_bloeiend.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Spinacia_oleracea_Spinazie_bloeiend.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  },
+  {
+   "id": "fenugreek_leaves",
+   "category": "saag",
+   "names": {
+    "en": {
+     "script": "Fenugreek Leaves",
+     "roman": "fenugreek leaves",
+     "verified": true
+    },
+    "ne": {
+     "script": "मेथीको साग",
+     "roman": "methi ko saag",
+     "verified": false
+    },
+    "hi": {
+     "script": "मेथी",
+     "roman": "methi",
+     "verified": false
+    },
+    "mai": {
+     "script": "मेथी",
+     "roman": "methi",
+     "verified": false
+    },
+    "thr": {
+     "script": "मेथी",
+     "roman": "methi",
+     "verified": false
+    },
+    "bho": {
+     "script": "मेथी",
+     "roman": "methi",
+     "verified": false
+    },
+    "new": {
+     "script": "मेथी",
+     "roman": "methi",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Helps blood sugar",
+     "Iron",
+     "Good for new mothers"
+    ],
+    "ne": [
+     "रगतको चिनीमा सहयोग",
+     "फलाम",
+     "सुत्केरीलाई राम्रो"
+    ]
+   },
+   "season": [
+    10,
+    11,
+    12,
+    1,
+    2
+   ],
+   "price": {
+    "min": 30,
+    "max": 60,
+    "unit": "bundle",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Prof. Dr. Otto Wilhelm Thomé derivative work: Ninjatacoshell (talk) / Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Illustration_Trigonella_foenum-graecum0_clean.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Illustration_Trigonella_foenum-graecum0_clean.jpg/960px-Illustration_Trigonella_foenum-graecum0_clean.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "nettle",
+   "category": "saag",
+   "names": {
+    "en": {
+     "script": "Stinging Nettle",
+     "roman": "stinging nettle",
+     "verified": true
+    },
+    "ne": {
+     "script": "सिस्नु",
+     "roman": "sisnu",
+     "verified": false
+    },
+    "hi": {
+     "script": "बिच्छू बूटी",
+     "roman": "bichhu buti",
+     "verified": false
+    },
+    "mai": {
+     "script": "सिस्नु",
+     "roman": "sisnu",
+     "verified": false
+    },
+    "thr": {
+     "script": "सिस्नु",
+     "roman": "sisnu",
+     "verified": false
+    },
+    "bho": {
+     "script": "बिच्छू घास",
+     "roman": "bichhu ghaas",
+     "verified": false
+    },
+    "new": {
+     "script": "सिस्नु",
+     "roman": "sisnu",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Very high iron and calcium",
+     "Wild and free in the hills",
+     "Famous sisnu soup"
+    ],
+    "ne": [
+     "फलाम र क्याल्सियम अत्यधिक",
+     "पहाडमा सित्तैमा पाइने",
+     "प्रख्यात सिस्नुको झोल"
+    ]
+   },
+   "season": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "price": null,
+   "image": {
+    "credit": "Evelyn Simak / Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fen_nettle_%28Urtica_dioica_ssp._galeopsifolia%29_-_geograph.org.uk_-_5423125.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Fen_nettle_%28Urtica_dioica_ssp._galeopsifolia%29_-_geograph.org.uk_-_5423125.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  },
+  {
+   "id": "gundruk",
+   "category": "saag",
+   "names": {
+    "en": {
+     "script": "Gundruk (Fermented Greens)",
+     "roman": "gundruk (fermented greens)",
+     "verified": true
+    },
+    "ne": {
+     "script": "गुन्द्रुक",
+     "roman": "gundruk",
+     "verified": false
+    },
+    "hi": {
+     "script": "गुन्द्रुक",
+     "roman": "gundruk",
+     "verified": false
+    },
+    "mai": {
+     "script": "गुन्द्रुक",
+     "roman": "gundruk",
+     "verified": false
+    },
+    "thr": {
+     "script": "गुन्द्रुक",
+     "roman": "gundruk",
+     "verified": false
+    },
+    "bho": {
+     "script": "गुन्द्रुक",
+     "roman": "gundruk",
+     "verified": false
+    },
+    "new": {
+     "script": "गुन्द्रुक",
+     "roman": "gundruk",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Fermented, good for gut",
+     "Nepal's national dish style food",
+     "Lasts all year"
+    ],
+    "ne": [
+     "किण्वित, आन्द्राका लागि राम्रो",
+     "नेपालको राष्ट्रिय परिकारजस्तै",
+     "बर्षभरि टिक्छ"
+    ]
+   },
+   "season": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "price": {
+    "min": 400,
+    "max": 700,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Krish Dulal / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gundruk_NP.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Gundruk_NP.jpg/960px-Gundruk_NP.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "garden_cress",
+   "category": "saag",
+   "names": {
+    "en": {
+     "script": "Garden Cress",
+     "roman": "garden cress",
+     "verified": true
+    },
+    "ne": {
+     "script": "चम्सुर",
+     "roman": "chamsur",
+     "verified": false
+    },
+    "hi": {
+     "script": "हालिम",
+     "roman": "haalim",
+     "verified": false
+    },
+    "mai": {
+     "script": "चमसुर",
+     "roman": "chamsur",
+     "verified": false
+    },
+    "thr": {
+     "script": "चम्सुर",
+     "roman": "chamsur",
+     "verified": false
+    },
+    "bho": {
+     "script": "हालिम",
+     "roman": "haalim",
+     "verified": false
+    },
+    "new": {
+     "script": "चम्सुर",
+     "roman": "chamsur",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Iron and folate",
+     "Peppery taste",
+     "Seeds given to new mothers"
+    ],
+    "ne": [
+     "फलाम र फोलेट",
+     "पिरो स्वाद",
+     "बियाँ सुत्केरीलाई दिइन्छ"
+    ]
+   },
+   "season": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "price": {
+    "min": 30,
+    "max": 60,
+    "unit": "bundle",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Salicyna / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lepidium_sativum_2019-05-04_2820.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Lepidium_sativum_2019-05-04_2820.jpg/960px-Lepidium_sativum_2019-05-04_2820.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "lettuce",
+   "category": "saag",
+   "names": {
+    "en": {
+     "script": "Lettuce",
+     "roman": "lettuce",
+     "verified": true
+    },
+    "ne": {
+     "script": "जिरीको साग",
+     "roman": "jiri ko saag",
+     "verified": false
+    },
+    "hi": {
+     "script": "सलाद पत्ता",
+     "roman": "salad patta",
+     "verified": false
+    },
+    "mai": {
+     "script": "सलाद",
+     "roman": "salad",
+     "verified": false
+    },
+    "thr": {
+     "script": "जिरी",
+     "roman": "jiri",
+     "verified": false
+    },
+    "bho": {
+     "script": "सलाद",
+     "roman": "salad",
+     "verified": false
+    },
+    "new": {
+     "script": "जिरी",
+     "roman": "jiri",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Very low calorie",
+     "Hydrating",
+     "Vitamin K"
+    ],
+    "ne": [
+     "धेरै कम क्यालोरी",
+     "शरीरमा पानी दिन्छ",
+     "भिटामिन के"
+    ]
+   },
+   "season": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "price": {
+    "min": 40,
+    "max": 80,
+    "unit": "bundle",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "en:User:Geographer / Wikimedia Commons",
+    "license": "CC BY 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iceberg_lettuce_in_SB.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Iceberg_lettuce_in_SB.jpg/960px-Iceberg_lettuce_in_SB.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "pumpkin_shoots",
+   "category": "saag",
+   "names": {
+    "en": {
+     "script": "Pumpkin Shoots",
+     "roman": "pumpkin shoots",
+     "verified": true
+    },
+    "ne": {
+     "script": "फर्सीको मुन्टा",
+     "roman": "pharsi ko munta",
+     "verified": false
+    },
+    "hi": {
+     "script": "कद्दू के पत्ते",
+     "roman": "kaddu ke patte",
+     "verified": false
+    },
+    "mai": {
+     "script": "कदीमाक पात",
+     "roman": "kadimak paat",
+     "verified": false
+    },
+    "thr": {
+     "script": "फर्सीको मुन्टा",
+     "roman": "pharsi ko munta",
+     "verified": false
+    },
+    "bho": {
+     "script": "कोंहड़ा के पत्ता",
+     "roman": "konhda ke patta",
+     "verified": false
+    },
+    "new": {
+     "script": "फर्सीको मुन्टा",
+     "roman": "pharsi ko munta",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Monsoon favourite",
+     "Vitamin A",
+     "Iron"
+    ],
+    "ne": [
+     "बर्खाको मनपर्ने",
+     "भिटामिन ए",
+     "फलाम"
+    ]
+   },
+   "season": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "price": {
+    "min": 40,
+    "max": 80,
+    "unit": "bundle",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": null
+  },
+  {
+   "id": "lambsquarters",
+   "category": "saag",
+   "names": {
+    "en": {
+     "script": "Lamb's Quarters",
+     "roman": "lamb's quarters",
+     "verified": true
+    },
+    "ne": {
+     "script": "बेथे",
+     "roman": "bethe",
+     "verified": false
+    },
+    "hi": {
+     "script": "बथुआ",
+     "roman": "bathua",
+     "verified": false
+    },
+    "mai": {
+     "script": "बथुआ",
+     "roman": "bathua",
+     "verified": false
+    },
+    "thr": {
+     "script": "बथुआ",
+     "roman": "bathua",
+     "verified": false
+    },
+    "bho": {
+     "script": "बथुआ",
+     "roman": "bathua",
+     "verified": false
+    },
+    "new": {
+     "script": "बेथे",
+     "roman": "bethe",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Grows wild in winter fields",
+     "Iron and calcium",
+     "Good for digestion"
+    ],
+    "ne": [
+     "जाडोमा खेतमा आफैं उम्रिन्छ",
+     "फलाम र क्याल्सियम",
+     "पाचनका लागि राम्रो"
+    ]
+   },
+   "season": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "price": {
+    "min": 30,
+    "max": 60,
+    "unit": "bundle",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Rasbak / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Melganzenvoet_bloeiwijze_Chenopodium_album.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Melganzenvoet_bloeiwijze_Chenopodium_album.jpg/960px-Melganzenvoet_bloeiwijze_Chenopodium_album.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "amaranth_leaves",
+   "category": "saag",
+   "names": {
+    "en": {
+     "script": "Amaranth Leaves",
+     "roman": "amaranth leaves",
+     "verified": true
+    },
+    "ne": {
+     "script": "लुँडे साग",
+     "roman": "lunde saag",
+     "verified": false
+    },
+    "hi": {
+     "script": "चौलाई",
+     "roman": "chaulai",
+     "verified": false
+    },
+    "mai": {
+     "script": "लालसाग",
+     "roman": "laalsaag",
+     "verified": false
+    },
+    "thr": {
+     "script": "लुँडे",
+     "roman": "lunde",
+     "verified": false
+    },
+    "bho": {
+     "script": "चौराई",
+     "roman": "chaurai",
+     "verified": false
+    },
+    "new": {
+     "script": "लुँडे",
+     "roman": "lunde",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Iron and calcium",
+     "Vitamin C",
+     "Easy to grow in summer"
+    ],
+    "ne": [
+     "फलाम र क्याल्सियम",
+     "भिटामिन सी",
+     "गर्मीमा उमार्न सजिलो"
+    ]
+   },
+   "season": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "price": {
+    "min": 30,
+    "max": 60,
+    "unit": "bundle",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Kurt Stüber [1] / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Amaranthus_tricolor0.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Amaranthus_tricolor0.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  },
+  {
+   "id": "turmeric",
+   "category": "masala",
+   "names": {
+    "en": {
+     "script": "Turmeric",
+     "roman": "turmeric",
+     "verified": true
+    },
+    "ne": {
+     "script": "बेसार",
+     "roman": "besar",
+     "verified": false
+    },
+    "hi": {
+     "script": "हल्दी",
+     "roman": "haldi",
+     "verified": false
+    },
+    "mai": {
+     "script": "हरदि",
+     "roman": "hardi",
+     "verified": false
+    },
+    "thr": {
+     "script": "हरदी",
+     "roman": "hardi",
+     "verified": false
+    },
+    "bho": {
+     "script": "हरदी",
+     "roman": "hardi",
+     "verified": false
+    },
+    "new": {
+     "script": "हलु",
+     "roman": "halu",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Curcumin reduces inflammation",
+     "Gives curry its yellow colour",
+     "Used on wounds traditionally"
+    ],
+    "ne": [
+     "कर्क्युमिनले सुन्निएको कम",
+     "तरकारीलाई पहेँलो रंग",
+     "घाउमा परम्परागत प्रयोग"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 300,
+    "max": 500,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "SKsiddhartthan / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Turmeric_inflorescence.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Turmeric_inflorescence.jpg/960px-Turmeric_inflorescence.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "ginger",
+   "category": "masala",
+   "names": {
+    "en": {
+     "script": "Ginger",
+     "roman": "ginger",
+     "verified": true
+    },
+    "ne": {
+     "script": "अदुवा",
+     "roman": "aduwa",
+     "verified": false
+    },
+    "hi": {
+     "script": "अदरक",
+     "roman": "adrak",
+     "verified": false
+    },
+    "mai": {
+     "script": "आदी",
+     "roman": "aadi",
+     "verified": false
+    },
+    "thr": {
+     "script": "अदुवा",
+     "roman": "aduwa",
+     "verified": false
+    },
+    "bho": {
+     "script": "अदरख",
+     "roman": "adrakh",
+     "verified": false
+    },
+    "new": {
+     "script": "पालु",
+     "roman": "palu",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Eases nausea",
+     "Warms in cold weather",
+     "Helps digestion"
+    ],
+    "ne": [
+     "वाकवाकी कम",
+     "जाडोमा शरीर तताउँछ",
+     "पाचनमा मद्दत"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 150,
+    "max": 300,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen / Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Koeh-146-no_text.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Koeh-146-no_text.jpg/960px-Koeh-146-no_text.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "garlic",
+   "category": "masala",
+   "names": {
+    "en": {
+     "script": "Garlic",
+     "roman": "garlic",
+     "verified": true
+    },
+    "ne": {
+     "script": "लसुन",
+     "roman": "lasun",
+     "verified": false
+    },
+    "hi": {
+     "script": "लहसुन",
+     "roman": "lahsun",
+     "verified": false
+    },
+    "mai": {
+     "script": "लहसुन",
+     "roman": "lahsun",
+     "verified": false
+    },
+    "thr": {
+     "script": "लहसुन",
+     "roman": "lahsun",
+     "verified": false
+    },
+    "bho": {
+     "script": "लहसुन",
+     "roman": "lahsun",
+     "verified": false
+    },
+    "new": {
+     "script": "लाभा",
+     "roman": "labha",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Good for heart and blood pressure",
+     "Antibacterial",
+     "Flavour base of Nepali cooking"
+    ],
+    "ne": [
+     "मुटु र रक्तचापका लागि राम्रो",
+     "ब्याक्टेरिया विरोधी",
+     "नेपाली खानाको स्वादको आधार"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 250,
+    "max": 450,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Unknown / Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Allium_sativum_Woodwill_1793.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Allium_sativum_Woodwill_1793.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  },
+  {
+   "id": "cumin",
+   "category": "masala",
+   "names": {
+    "en": {
+     "script": "Cumin",
+     "roman": "cumin",
+     "verified": true
+    },
+    "ne": {
+     "script": "जीरा",
+     "roman": "jira",
+     "verified": false
+    },
+    "hi": {
+     "script": "जीरा",
+     "roman": "jeera",
+     "verified": false
+    },
+    "mai": {
+     "script": "जीर",
+     "roman": "jir",
+     "verified": false
+    },
+    "thr": {
+     "script": "जीरा",
+     "roman": "jira",
+     "verified": false
+    },
+    "bho": {
+     "script": "जीरा",
+     "roman": "jeera",
+     "verified": false
+    },
+    "new": {
+     "script": "जीरा",
+     "roman": "jira",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Aids digestion",
+     "Iron",
+     "Used in tadka and achar"
+    ],
+    "ne": [
+     "पाचनमा मद्दत",
+     "फलाम",
+     "झानेर र अचारमा प्रयोग"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 800,
+    "max": 1200,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen / Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Cuminum_cyminum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-198.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Cuminum_cyminum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-198.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  },
+  {
+   "id": "coriander",
+   "category": "masala",
+   "names": {
+    "en": {
+     "script": "Coriander",
+     "roman": "coriander",
+     "verified": true
+    },
+    "ne": {
+     "script": "धनियाँ",
+     "roman": "dhaniya",
+     "verified": false
+    },
+    "hi": {
+     "script": "धनिया",
+     "roman": "dhaniya",
+     "verified": false
+    },
+    "mai": {
+     "script": "धनिया",
+     "roman": "dhaniya",
+     "verified": false
+    },
+    "thr": {
+     "script": "धनिया",
+     "roman": "dhaniya",
+     "verified": false
+    },
+    "bho": {
+     "script": "धनिया",
+     "roman": "dhaniya",
+     "verified": false
+    },
+    "new": {
+     "script": "धनियाँ",
+     "roman": "dhaniya",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Fresh leaves garnish every curry",
+     "Seeds aid digestion",
+     "Vitamin K"
+    ],
+    "ne": [
+     "ताजा पात हरेक तरकारीमा",
+     "बियाँले पाचनमा मद्दत",
+     "भिटामिन के"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 30,
+    "max": 60,
+    "unit": "bundle",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen / Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Coriandrum_sativum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-193.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Coriandrum_sativum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-193.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  },
+  {
+   "id": "timur",
+   "category": "masala",
+   "names": {
+    "en": {
+     "script": "Timur (Nepali Pepper)",
+     "roman": "timur (nepali pepper)",
+     "verified": true
+    },
+    "ne": {
+     "script": "टिमुर",
+     "roman": "timur",
+     "verified": false
+    },
+    "hi": {
+     "script": "तिमुर",
+     "roman": "timur",
+     "verified": false
+    },
+    "mai": {
+     "script": "टिमुर",
+     "roman": "timur",
+     "verified": false
+    },
+    "thr": {
+     "script": "टिमुर",
+     "roman": "timur",
+     "verified": false
+    },
+    "bho": {
+     "script": "तिमुर",
+     "roman": "timur",
+     "verified": false
+    },
+    "new": {
+     "script": "टिमुर",
+     "roman": "timur",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Tingling citrus spice of the hills",
+     "Key in achar and chutney",
+     "Traditionally used for toothache"
+    ],
+    "ne": [
+     "पहाडको झनझन गर्ने मसला",
+     "अचार र चटनीमा मुख्य",
+     "दाँत दुखाइमा परम्परागत प्रयोग"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 1500,
+    "max": 3000,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Daderot / Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Zanthoxylum_planispinum_-_Villa_Taranto_%28Verbania%29_-_DSC03807.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Zanthoxylum_planispinum_-_Villa_Taranto_%28Verbania%29_-_DSC03807.JPG/960px-Zanthoxylum_planispinum_-_Villa_Taranto_%28Verbania%29_-_DSC03807.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "jimbu",
+   "category": "masala",
+   "names": {
+    "en": {
+     "script": "Jimbu (Himalayan Herb)",
+     "roman": "jimbu (himalayan herb)",
+     "verified": true
+    },
+    "ne": {
+     "script": "जिम्बु",
+     "roman": "jimbu",
+     "verified": false
+    },
+    "hi": {
+     "script": "जिम्बू",
+     "roman": "jimbu",
+     "verified": false
+    },
+    "mai": {
+     "script": "जिम्बु",
+     "roman": "jimbu",
+     "verified": false
+    },
+    "thr": {
+     "script": "जिम्बु",
+     "roman": "jimbu",
+     "verified": false
+    },
+    "bho": {
+     "script": "जिम्बू",
+     "roman": "jimbu",
+     "verified": false
+    },
+    "new": {
+     "script": "जिम्बु",
+     "roman": "jimbu",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Dried Himalayan herb from Mustang",
+     "Onion garlic flavour for dal",
+     "Rare and prized"
+    ],
+    "ne": [
+     "मुस्ताङको सुकाइएको हिमाली जडीबुटी",
+     "दालमा प्याज लसुनजस्तो स्वाद",
+     "दुर्लभ र महँगो"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 3000,
+    "max": 6000,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Jimbu.webp/960px-Jimbu.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "CJoshi0 / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jimbu.webp"
+   }
+  },
+  {
+   "id": "black_pepper",
+   "category": "masala",
+   "names": {
+    "en": {
+     "script": "Black Pepper",
+     "roman": "black pepper",
+     "verified": true
+    },
+    "ne": {
+     "script": "मरिच",
+     "roman": "marich",
+     "verified": false
+    },
+    "hi": {
+     "script": "काली मिर्च",
+     "roman": "kali mirch",
+     "verified": false
+    },
+    "mai": {
+     "script": "गोलमरिच",
+     "roman": "golmarich",
+     "verified": false
+    },
+    "thr": {
+     "script": "मरिच",
+     "roman": "marich",
+     "verified": false
+    },
+    "bho": {
+     "script": "गोलमरिच",
+     "roman": "golmarich",
+     "verified": false
+    },
+    "new": {
+     "script": "मरिच",
+     "roman": "marich",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Helps absorb turmeric",
+     "Relieves cough and cold",
+     "Aids digestion"
+    ],
+    "ne": [
+     "बेसार सोस्न मद्दत",
+     "रुघाखोकीमा राहत",
+     "पाचनमा सहयोग"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 1200,
+    "max": 1800,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen / Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Piper_nigrum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-107.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Piper_nigrum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-107.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  },
+  {
+   "id": "large_cardamom",
+   "category": "masala",
+   "names": {
+    "en": {
+     "script": "Black Cardamom",
+     "roman": "black cardamom",
+     "verified": true
+    },
+    "ne": {
+     "script": "अलैंची",
+     "roman": "alainchi",
+     "verified": false
+    },
+    "hi": {
+     "script": "बड़ी इलायची",
+     "roman": "badi ilaichi",
+     "verified": false
+    },
+    "mai": {
+     "script": "बड़का इलायची",
+     "roman": "badka ilaichi",
+     "verified": false
+    },
+    "thr": {
+     "script": "अलैंची",
+     "roman": "alainchi",
+     "verified": false
+    },
+    "bho": {
+     "script": "बड़की इलायची",
+     "roman": "badki ilaichi",
+     "verified": false
+    },
+    "new": {
+     "script": "अलैंची",
+     "roman": "alainchi",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Nepal is a top world producer",
+     "Smoky flavour for meat and rice",
+     "Helps digestion"
+    ],
+    "ne": [
+     "नेपाल विश्वका ठूला उत्पादकमध्ये",
+     "मासु र भातमा धुवाँजस्तो स्वाद",
+     "पाचनमा सहयोग"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 1500,
+    "max": 2500,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Brian Arthur / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:BlackCardamom.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/BlackCardamom.jpg/960px-BlackCardamom.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "cinnamon",
+   "category": "masala",
+   "names": {
+    "en": {
+     "script": "Cinnamon",
+     "roman": "cinnamon",
+     "verified": true
+    },
+    "ne": {
+     "script": "दालचिनी",
+     "roman": "dalchini",
+     "verified": false
+    },
+    "hi": {
+     "script": "दालचीनी",
+     "roman": "dalchini",
+     "verified": false
+    },
+    "mai": {
+     "script": "दालचीनी",
+     "roman": "dalchini",
+     "verified": false
+    },
+    "thr": {
+     "script": "दालचिनी",
+     "roman": "dalchini",
+     "verified": false
+    },
+    "bho": {
+     "script": "दालचीनी",
+     "roman": "dalchini",
+     "verified": false
+    },
+    "new": {
+     "script": "दालचिनी",
+     "roman": "dalchini",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Helps blood sugar",
+     "Warm sweet flavour",
+     "Antioxidants"
+    ],
+    "ne": [
+     "रगतको चिनीमा सहयोग",
+     "न्यानो मीठो स्वाद",
+     "एन्टिअक्सिडेन्ट"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 800,
+    "max": 1500,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Simon A. Eugster / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cinnamomum_verum_spices.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Cinnamomum_verum_spices.jpg/960px-Cinnamomum_verum_spices.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "clove",
+   "category": "masala",
+   "names": {
+    "en": {
+     "script": "Clove",
+     "roman": "clove",
+     "verified": true
+    },
+    "ne": {
+     "script": "ल्वाङ",
+     "roman": "lwang",
+     "verified": false
+    },
+    "hi": {
+     "script": "लौंग",
+     "roman": "laung",
+     "verified": false
+    },
+    "mai": {
+     "script": "लौंग",
+     "roman": "laung",
+     "verified": false
+    },
+    "thr": {
+     "script": "लौंग",
+     "roman": "laung",
+     "verified": false
+    },
+    "bho": {
+     "script": "लौंग",
+     "roman": "laung",
+     "verified": false
+    },
+    "new": {
+     "script": "ल्वाङ",
+     "roman": "lwang",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Eases toothache",
+     "Antibacterial",
+     "Flavour for tea and rice"
+    ],
+    "ne": [
+     "दाँत दुखाइ कम",
+     "ब्याक्टेरिया विरोधी",
+     "चिया र भातमा स्वाद"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 1500,
+    "max": 2500,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen / Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Syzygium_aromaticum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-030.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Syzygium_aromaticum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-030.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  },
+  {
+   "id": "tamarind",
+   "category": "masala",
+   "names": {
+    "en": {
+     "script": "Tamarind",
+     "roman": "tamarind",
+     "verified": true
+    },
+    "ne": {
+     "script": "इमली",
+     "roman": "imili",
+     "verified": false
+    },
+    "hi": {
+     "script": "इमली",
+     "roman": "imli",
+     "verified": false
+    },
+    "mai": {
+     "script": "इमली",
+     "roman": "imli",
+     "verified": false
+    },
+    "thr": {
+     "script": "इमली",
+     "roman": "imli",
+     "verified": false
+    },
+    "bho": {
+     "script": "इमली",
+     "roman": "imli",
+     "verified": false
+    },
+    "new": {
+     "script": "इमली",
+     "roman": "imili",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Sour base for chutney and pani puri",
+     "Aids digestion",
+     "Iron and magnesium"
+    ],
+    "ne": [
+     "चटनी र पानीपुरीको अमिलो आधार",
+     "पाचनमा मद्दत",
+     "फलाम र म्याग्नेसियम"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "price": {
+    "min": 200,
+    "max": 400,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "B.navez / Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Tamarindus_indica_pods.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Tamarindus_indica_pods.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  },
+  {
+   "id": "almond",
+   "category": "dry_fruit",
+   "names": {
+    "en": {
+     "script": "Almond",
+     "roman": "almond",
+     "verified": true
+    },
+    "ne": {
+     "script": "बदाम (काठे)",
+     "roman": "badam kathe",
+     "verified": false
+    },
+    "hi": {
+     "script": "बादाम",
+     "roman": "badam",
+     "verified": false
+    },
+    "mai": {
+     "script": "बदाम",
+     "roman": "badam",
+     "verified": false
+    },
+    "thr": {
+     "script": "बदाम",
+     "roman": "badam",
+     "verified": false
+    },
+    "bho": {
+     "script": "बदाम",
+     "roman": "badam",
+     "verified": false
+    },
+    "new": {
+     "script": "बदाम",
+     "roman": "badam",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Vitamin E for skin",
+     "Good fats for heart",
+     "Good for brain"
+    ],
+    "ne": [
+     "छालाका लागि भिटामिन ई",
+     "मुटुका लागि राम्रो बोसो",
+     "दिमागका लागि राम्रो"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 1200,
+    "max": 1600,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Ivar Leidus / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Almonds_-_in_shell%2C_shell_cracked_open%2C_shelled%2C_blanched.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Almonds_-_in_shell%2C_shell_cracked_open%2C_shelled%2C_blanched.jpg/960px-Almonds_-_in_shell%2C_shell_cracked_open%2C_shelled%2C_blanched.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "cashew",
+   "category": "dry_fruit",
+   "names": {
+    "en": {
+     "script": "Cashew",
+     "roman": "cashew",
+     "verified": true
+    },
+    "ne": {
+     "script": "काजु",
+     "roman": "kaju",
+     "verified": false
+    },
+    "hi": {
+     "script": "काजू",
+     "roman": "kaju",
+     "verified": false
+    },
+    "mai": {
+     "script": "काजू",
+     "roman": "kaju",
+     "verified": false
+    },
+    "thr": {
+     "script": "काजु",
+     "roman": "kaju",
+     "verified": false
+    },
+    "bho": {
+     "script": "काजू",
+     "roman": "kaju",
+     "verified": false
+    },
+    "new": {
+     "script": "काजु",
+     "roman": "kaju",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Magnesium and zinc",
+     "Energy rich snack",
+     "Used in sweets and curries"
+    ],
+    "ne": [
+     "म्याग्नेसियम र जिंक",
+     "शक्तिशाली खाजा",
+     "मिठाई र तरकारीमा प्रयोग"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 1400,
+    "max": 1900,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Abhishek Jacob / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cashew_apples.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Cashew_apples.jpg/960px-Cashew_apples.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "walnut",
+   "category": "dry_fruit",
+   "names": {
+    "en": {
+     "script": "Walnut",
+     "roman": "walnut",
+     "verified": true
+    },
+    "ne": {
+     "script": "ओखर",
+     "roman": "okhar",
+     "verified": false
+    },
+    "hi": {
+     "script": "अखरोट",
+     "roman": "akhrot",
+     "verified": false
+    },
+    "mai": {
+     "script": "अखरोट",
+     "roman": "akhrot",
+     "verified": false
+    },
+    "thr": {
+     "script": "ओखर",
+     "roman": "okhar",
+     "verified": false
+    },
+    "bho": {
+     "script": "अखरोट",
+     "roman": "akhrot",
+     "verified": false
+    },
+    "new": {
+     "script": "ओखर",
+     "roman": "okhar",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Omega 3 for brain",
+     "Good for heart",
+     "Grown in Nepal's hills"
+    ],
+    "ne": [
+     "दिमागका लागि ओमेगा ३",
+     "मुटुका लागि राम्रो",
+     "नेपालको पहाडमा फल्छ"
+    ]
+   },
+   "season": [
+    9,
+    10,
+    11
+   ],
+   "price": {
+    "min": 800,
+    "max": 1400,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Ivar Leidus / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Walnuts_-_whole_and_open_with_halved_kernel.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Walnuts_-_whole_and_open_with_halved_kernel.jpg/960px-Walnuts_-_whole_and_open_with_halved_kernel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "raisin",
+   "category": "dry_fruit",
+   "names": {
+    "en": {
+     "script": "Raisin",
+     "roman": "raisin",
+     "verified": true
+    },
+    "ne": {
+     "script": "किसमिस",
+     "roman": "kismis",
+     "verified": false
+    },
+    "hi": {
+     "script": "किशमिश",
+     "roman": "kishmish",
+     "verified": false
+    },
+    "mai": {
+     "script": "किसमिस",
+     "roman": "kismis",
+     "verified": false
+    },
+    "thr": {
+     "script": "किसमिस",
+     "roman": "kismis",
+     "verified": false
+    },
+    "bho": {
+     "script": "किसमिस",
+     "roman": "kismis",
+     "verified": false
+    },
+    "new": {
+     "script": "किसमिस",
+     "roman": "kismis",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Iron for blood",
+     "Quick energy",
+     "Used in sel roti and kheer"
+    ],
+    "ne": [
+     "रगतका लागि फलाम",
+     "छिटो शक्ति",
+     "सेलरोटी र खीरमा प्रयोग"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 600,
+    "max": 1000,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Paweł Kuźniar (Jojo_1, Jojo) / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Raisins_01.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Raisins_01.jpg/960px-Raisins_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "dates",
+   "category": "dry_fruit",
+   "names": {
+    "en": {
+     "script": "Dates",
+     "roman": "dates",
+     "verified": true
+    },
+    "ne": {
+     "script": "खजुर",
+     "roman": "khajur",
+     "verified": false
+    },
+    "hi": {
+     "script": "खजूर",
+     "roman": "khajur",
+     "verified": false
+    },
+    "mai": {
+     "script": "खजूर",
+     "roman": "khajur",
+     "verified": false
+    },
+    "thr": {
+     "script": "खजुर",
+     "roman": "khajur",
+     "verified": false
+    },
+    "bho": {
+     "script": "खजूर",
+     "roman": "khajur",
+     "verified": false
+    },
+    "new": {
+     "script": "खजुर",
+     "roman": "khajur",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Natural sugar energy",
+     "Fibre",
+     "Potassium and iron"
+    ],
+    "ne": [
+     "प्राकृतिक चिनीबाट शक्ति",
+     "रेशा",
+     "पोटासियम र फलाम"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 400,
+    "max": 900,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Nepenthes / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dates005.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Dates005.jpg/960px-Dates005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  },
+  {
+   "id": "fig",
+   "category": "dry_fruit",
+   "names": {
+    "en": {
+     "script": "Fig",
+     "roman": "fig",
+     "verified": true
+    },
+    "ne": {
+     "script": "अन्जिर",
+     "roman": "anjir",
+     "verified": false
+    },
+    "hi": {
+     "script": "अंजीर",
+     "roman": "anjeer",
+     "verified": false
+    },
+    "mai": {
+     "script": "अंजीर",
+     "roman": "anjeer",
+     "verified": false
+    },
+    "thr": {
+     "script": "अन्जिर",
+     "roman": "anjir",
+     "verified": false
+    },
+    "bho": {
+     "script": "अंजीर",
+     "roman": "anjeer",
+     "verified": false
+    },
+    "new": {
+     "script": "अन्जिर",
+     "roman": "anjir",
+     "verified": false
+    }
+   },
+   "benefits": {
+    "en": [
+     "Fibre relieves constipation",
+     "Calcium for bones",
+     "Natural sweetness"
+    ],
+    "ne": [
+     "रेशाले कब्जियत कम",
+     "हड्डीका लागि क्याल्सियम",
+     "प्राकृतिक मिठास"
+    ]
+   },
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "price": {
+    "min": 1500,
+    "max": 2500,
+    "unit": "kg",
+    "source": "Approx. Kathmandu retail",
+    "year": 2026
+   },
+   "image": {
+    "credit": "Trew, C.J / Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Ficus_carica_L%2C_1771.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Ficus_carica_L%2C_1771.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  }
+ ]
+}
