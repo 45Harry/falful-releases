@@ -1,0 +1,5 @@
+{
+ "version": "0.7.0",
+ "apk": "https://github.com/45Harry/falful-releases/releases/download/v0.7.0/falful.apk",
+ "notes": "Names in 121 languages. The app itself in 32 languages (with right to left layout for Arabic, Urdu and Persian). First launch asks app language, main language and second language. Dark mode in Settings. Show or hide any language on the detail page."
+}
