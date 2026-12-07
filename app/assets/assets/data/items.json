@@ -7708,6 +7708,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 173944,
+    "vitaminA": 3.0,
+    "kcal": 89.0,
+    "vitaminC": 8.7,
+    "fiber": 2.6,
+    "iron": 0.26,
+    "protein": 1.09,
+    "calcium": 5.0,
+    "potassium": 358.0
+   },
    "image": {
     "credit": "TimothyPilgrim / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -8243,6 +8254,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 169910,
+    "calcium": 11.0,
+    "potassium": 168.0,
+    "vitaminA": 54.0,
+    "protein": 0.82,
+    "vitaminC": 36.4,
+    "fiber": 1.6,
+    "iron": 0.16,
+    "kcal": 60.0
+   },
    "image": {
     "credit": "Ivar Leidus / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -8854,6 +8876,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 171688,
+    "kcal": 52.0,
+    "calcium": 6.0,
+    "potassium": 107.0,
+    "vitaminA": 3.0,
+    "fiber": 2.4,
+    "iron": 0.12,
+    "protein": 0.26,
+    "vitaminC": 4.6
+   },
    "image": {
     "credit": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Sigma 150mm f/2.8 / Wikimedia Commons",
     "license": "GFDL 1.2",
@@ -9244,6 +9277,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 169105,
+    "vitaminA": 34.0,
+    "kcal": 53.0,
+    "calcium": 37.0,
+    "potassium": 166.0,
+    "vitaminC": 26.7,
+    "protein": 0.81,
+    "fiber": 1.8,
+    "iron": 0.15
+   },
    "image": {
     "credit": "4028mdk09 / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -9827,6 +9871,17 @@
     "US",
     "ZA"
    ],
+   "nutrition": {
+    "fdc": 169097,
+    "vitaminA": 11.0,
+    "calcium": 40.0,
+    "potassium": 181.0,
+    "kcal": 47.0,
+    "vitaminC": 53.2,
+    "fiber": 2.4,
+    "iron": 0.1,
+    "protein": 0.94
+   },
    "image": {
     "credit": "Ivar Leidus / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -10408,6 +10463,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 167746,
+    "vitaminA": 1.0,
+    "protein": 1.1,
+    "vitaminC": 53.0,
+    "fiber": 2.8,
+    "iron": 0.6,
+    "kcal": 29.0,
+    "calcium": 26.0,
+    "potassium": 138.0
+   },
    "image": {
     "credit": "Elena Chochkova / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -10926,6 +10992,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 169926,
+    "protein": 0.47,
+    "fiber": 1.7,
+    "iron": 0.25,
+    "vitaminC": 60.9,
+    "vitaminA": 47.0,
+    "calcium": 20.0,
+    "potassium": 182.0,
+    "kcal": 43.0
+   },
    "image": {
     "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen / Wikimedia Commons",
     "license": "Public domain",
@@ -11325,6 +11402,17 @@
     "VC",
     "VN"
    ],
+   "nutrition": {
+    "fdc": 173044,
+    "kcal": 68.0,
+    "vitaminA": 31.0,
+    "fiber": 5.4,
+    "vitaminC": 228.3,
+    "iron": 0.26,
+    "protein": 2.55,
+    "calcium": 18.0,
+    "potassium": 417.0
+   },
    "image": {
     "credit": "Ivar Leidus / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -11821,6 +11909,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 169124,
+    "vitaminC": 47.8,
+    "vitaminA": 3.0,
+    "protein": 0.54,
+    "iron": 0.29,
+    "calcium": 13.0,
+    "potassium": 109.0,
+    "fiber": 1.4,
+    "kcal": 50.0
+   },
    "image": {
     "credit": "Suniltg at Malayalam Wikipedia / Wikimedia Commons",
     "license": "CC BY 3.0",
@@ -12328,6 +12427,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 169134,
+    "protein": 1.67,
+    "fiber": 4.0,
+    "iron": 0.3,
+    "vitaminC": 10.2,
+    "calcium": 10.0,
+    "potassium": 236.0,
+    "vitaminA": 0.0,
+    "kcal": 83.0
+   },
    "image": {
     "credit": "Augustus Binu : flickr / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -12884,6 +12994,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 174683,
+    "calcium": 10.0,
+    "potassium": 191.0,
+    "protein": 0.72,
+    "vitaminA": 3.0,
+    "fiber": 0.9,
+    "iron": 0.36,
+    "kcal": 69.0,
+    "vitaminC": 3.2
+   },
    "image": {
     "credit": "Vyacheslav Argenberg / Wikimedia Commons",
     "license": "CC BY 4.0",
@@ -13385,6 +13506,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 167765,
+    "protein": 0.61,
+    "fiber": 0.4,
+    "iron": 0.24,
+    "vitaminA": 28.0,
+    "vitaminC": 8.1,
+    "calcium": 7.0,
+    "kcal": 30.0,
+    "potassium": 112.0
+   },
    "image": {
     "credit": "Fred Hsu (Wikipedia:User:Fred Hsu on en.wikipedia) / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -13670,6 +13802,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 169092,
+    "potassium": 267.0,
+    "kcal": 34.0,
+    "vitaminC": 36.7,
+    "fiber": 0.9,
+    "iron": 0.21,
+    "vitaminA": 169.0,
+    "protein": 0.84,
+    "calcium": 9.0
+   },
    "image": {
     "credit": "Atomicbre at English Wikipedia / Wikimedia Commons",
     "license": "CC BY 3.0",
@@ -14079,6 +14222,17 @@
     "VN",
     "ZA"
    ],
+   "nutrition": {
+    "fdc": 169086,
+    "vitaminA": 0.0,
+    "kcal": 66.0,
+    "calcium": 5.0,
+    "potassium": 171.0,
+    "vitaminC": 71.5,
+    "protein": 0.83,
+    "fiber": 1.3,
+    "iron": 0.31
+   },
    "image": {
     "credit": "B.navez / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -14507,6 +14661,17 @@
     "VC",
     "VN"
    ],
+   "nutrition": {
+    "fdc": 174687,
+    "calcium": 24.0,
+    "potassium": 448.0,
+    "fiber": 1.5,
+    "iron": 0.23,
+    "protein": 1.72,
+    "vitaminA": 5.0,
+    "vitaminC": 13.7,
+    "kcal": 95.0
+   },
    "image": {
     "credit": "This work was made by Tushar Hossain and released under the license(s) stated be / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -15002,6 +15167,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 169118,
+    "vitaminA": 1.0,
+    "calcium": 9.0,
+    "kcal": 57.0,
+    "potassium": 116.0,
+    "vitaminC": 4.3,
+    "protein": 0.36,
+    "iron": 0.18,
+    "fiber": 3.1
+   },
    "image": {
     "credit": "Keith Weller / Wikimedia Commons",
     "license": "Public domain",
@@ -15491,6 +15667,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 169928,
+    "kcal": 39.0,
+    "potassium": 190.0,
+    "vitaminC": 6.6,
+    "fiber": 1.5,
+    "iron": 0.25,
+    "vitaminA": 16.0,
+    "protein": 0.91,
+    "calcium": 6.0
+   },
    "image": {
     "credit": "File:Illustration Prunus persica0.jpg: PLEASE COMPLETE AUTHOR INFORMATION deriva / Wikimedia Commons",
     "license": "Public domain",
@@ -15875,6 +16062,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 169949,
+    "kcal": 46.0,
+    "potassium": 157.0,
+    "vitaminC": 9.5,
+    "protein": 0.7,
+    "fiber": 1.4,
+    "iron": 0.17,
+    "vitaminA": 17.0,
+    "calcium": 6.0
+   },
    "image": {
     "credit": "Ivar Leidus / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -16368,6 +16566,17 @@
     "US",
     "UZ"
    ],
+   "nutrition": {
+    "fdc": 171697,
+    "fiber": 2.0,
+    "iron": 0.39,
+    "vitaminA": 96.0,
+    "calcium": 13.0,
+    "potassium": 259.0,
+    "vitaminC": 10.0,
+    "protein": 1.4,
+    "kcal": 48.0
+   },
    "image": {
     "credit": "Fir0002 / Wikimedia Commons",
     "license": "GFDL 1.2",
@@ -16853,6 +17062,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 167762,
+    "fiber": 2.0,
+    "protein": 0.67,
+    "vitaminC": 58.8,
+    "potassium": 153.0,
+    "calcium": 16.0,
+    "kcal": 32.0,
+    "iron": 0.41,
+    "vitaminA": 1.0
+   },
    "image": {
     "credit": "Ivar Leidus / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -17293,6 +17513,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 168153,
+    "protein": 1.14,
+    "fiber": 3.0,
+    "iron": 0.31,
+    "vitaminA": 4.0,
+    "vitaminC": 92.7,
+    "calcium": 34.0,
+    "potassium": 312.0,
+    "kcal": 61.0
+   },
    "image": {
     "credit": "Crowhurst et al. / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -17656,6 +17887,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 170169,
+    "fiber": 9.0,
+    "iron": 2.43,
+    "protein": 3.33,
+    "vitaminC": 3.3,
+    "kcal": 354.0,
+    "calcium": 14.0,
+    "potassium": 356.0,
+    "vitaminA": 0.0
+   },
    "image": {
     "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen / Wikimedia Commons",
     "license": "Public domain",
@@ -18686,6 +18928,16 @@
     "NP",
     "PK"
    ],
+   "nutrition": {
+    "fdc": 168150,
+    "vitaminA": 0.0,
+    "protein": 0.72,
+    "iron": 0.19,
+    "vitaminC": 14.3,
+    "kcal": 60.0,
+    "calcium": 19.0,
+    "potassium": 79.0
+   },
    "image": {
     "credit": "Unknown / Wikimedia Commons",
     "license": "Public domain",
@@ -18998,6 +19250,17 @@
     "PK",
     "TH"
    ],
+   "nutrition": {
+    "fdc": 171725,
+    "fiber": 2.4,
+    "vitaminA": 2.0,
+    "kcal": 101.0,
+    "calcium": 30.0,
+    "potassium": 382.0,
+    "protein": 1.7,
+    "vitaminC": 19.2,
+    "iron": 0.71
+   },
    "image": {
     "credit": "Muhammad Mahdi Karim / Wikimedia Commons",
     "license": "GFDL 1.2",
@@ -19327,6 +19590,17 @@
     "PK",
     "TH"
    ],
+   "nutrition": {
+    "fdc": 167759,
+    "vitaminA": 3.0,
+    "kcal": 83.0,
+    "calcium": 21.0,
+    "potassium": 193.0,
+    "vitaminC": 14.7,
+    "fiber": 5.3,
+    "iron": 0.8,
+    "protein": 0.44
+   },
    "image": {
     "credit": "Sugeesh at Malayalam Wikipedia / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -19670,6 +19944,17 @@
     "NP",
     "UZ"
    ],
+   "nutrition": {
+    "fdc": 169941,
+    "vitaminA": 81.0,
+    "protein": 0.58,
+    "fiber": 3.6,
+    "iron": 0.15,
+    "vitaminC": 7.5,
+    "kcal": 70.0,
+    "calcium": 8.0,
+    "potassium": 161.0
+   },
    "image": {
     "credit": "Sphl / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -20561,6 +20846,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 171705,
+    "vitaminC": 10.0,
+    "vitaminA": 7.0,
+    "protein": 2.0,
+    "fiber": 6.7,
+    "iron": 0.55,
+    "calcium": 12.0,
+    "potassium": 485.0,
+    "kcal": 160.0
+   },
    "image": {
     "credit": "B.navez / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -21054,6 +21350,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 171719,
+    "vitaminA": 3.0,
+    "kcal": 63.0,
+    "calcium": 13.0,
+    "potassium": 222.0,
+    "vitaminC": 7.0,
+    "protein": 1.06,
+    "fiber": 2.1,
+    "iron": 0.36
+   },
    "image": {
     "credit": "spurekar / Wikimedia Commons",
     "license": "CC BY 2.0",
@@ -21258,6 +21565,16 @@
     "NP",
     "PK"
    ],
+   "nutrition": {
+    "fdc": 168151,
+    "vitaminA": 2.0,
+    "kcal": 79.0,
+    "calcium": 21.0,
+    "potassium": 250.0,
+    "protein": 1.2,
+    "vitaminC": 69.0,
+    "iron": 0.48
+   },
    "image": {
     "credit": "Lokeswaran Kaliyappan / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -21655,6 +21972,17 @@
     "PH",
     "TH"
    ],
+   "nutrition": {
+    "fdc": 171715,
+    "vitaminA": 3.0,
+    "kcal": 31.0,
+    "calcium": 3.0,
+    "potassium": 133.0,
+    "vitaminC": 34.4,
+    "fiber": 2.8,
+    "iron": 0.08,
+    "protein": 1.04
+   },
    "image": {
     "credit": "Unknown / Wikimedia Commons",
     "license": "Public domain",
@@ -22130,6 +22458,17 @@
     "PK",
     "TR"
    ],
+   "nutrition": {
+    "fdc": 169913,
+    "vitaminA": 1.0,
+    "calcium": 39.0,
+    "potassium": 194.0,
+    "kcal": 43.0,
+    "protein": 1.44,
+    "vitaminC": 36.4,
+    "fiber": 1.7,
+    "iron": 1.85
+   },
    "image": {
     "credit": "malenki / Wikimedia Commons",
     "license": "CC BY 3.0",
@@ -22866,6 +23205,17 @@
     "TH",
     "VN"
    ],
+   "nutrition": {
+    "fdc": 167754,
+    "vitaminA": 0.0,
+    "kcal": 38.0,
+    "calcium": 4.0,
+    "potassium": 216.0,
+    "vitaminC": 61.0,
+    "fiber": 1.0,
+    "iron": 0.11,
+    "protein": 0.76
+   },
    "image": {
     "credit": "Ivar Leidus / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -23564,6 +23914,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 170026,
+    "calcium": 12.0,
+    "kcal": 77.0,
+    "vitaminA": 0.0,
+    "vitaminC": 19.7,
+    "protein": 2.05,
+    "fiber": 2.1,
+    "iron": 0.81,
+    "potassium": 425.0
+   },
    "image": {
     "credit": "Scott Bauer, USDA ARS / Wikimedia Commons",
     "license": "Public domain",
@@ -24142,6 +24503,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 170000,
+    "calcium": 23.0,
+    "potassium": 146.0,
+    "kcal": 40.0,
+    "vitaminC": 7.4,
+    "protein": 1.1,
+    "fiber": 1.7,
+    "iron": 0.21,
+    "vitaminA": 0.0
+   },
    "image": {
     "credit": "Colin / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -24720,6 +25092,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 170457,
+    "vitaminC": 13.7,
+    "kcal": 18.0,
+    "vitaminA": 42.0,
+    "calcium": 10.0,
+    "potassium": 237.0,
+    "fiber": 1.2,
+    "iron": 0.27,
+    "protein": 0.88
+   },
    "image": {
     "credit": "Softeis / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -25157,6 +25540,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 169986,
+    "vitaminA": 0.0,
+    "kcal": 25.0,
+    "protein": 1.92,
+    "fiber": 2.0,
+    "iron": 0.42,
+    "vitaminC": 48.2,
+    "calcium": 22.0,
+    "potassium": 299.0
+   },
    "image": {
     "credit": "Coyau / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -25680,6 +26074,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 169975,
+    "kcal": 25.0,
+    "calcium": 40.0,
+    "potassium": 170.0,
+    "vitaminC": 36.6,
+    "vitaminA": 5.0,
+    "protein": 1.28,
+    "fiber": 2.5,
+    "iron": 0.47
+   },
    "image": {
     "credit": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Sigma 150mm f/2.8 / Wikimedia Commons",
     "license": "GFDL 1.2",
@@ -26261,6 +26666,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 170393,
+    "iron": 0.3,
+    "vitaminC": 5.9,
+    "protein": 0.93,
+    "calcium": 33.0,
+    "potassium": 320.0,
+    "kcal": 41.0,
+    "vitaminA": 835.0,
+    "fiber": 2.8
+   },
    "image": {
     "credit": "Evan-Amos / Wikimedia Commons",
     "license": "Public domain",
@@ -26727,6 +27143,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 169276,
+    "kcal": 16.0,
+    "vitaminA": 0.0,
+    "vitaminC": 14.8,
+    "protein": 0.68,
+    "fiber": 1.6,
+    "iron": 0.34,
+    "calcium": 25.0,
+    "potassium": 233.0
+   },
    "image": {
     "credit": "Self, en:User:Jengod / Wikimedia Commons",
     "license": "Public domain",
@@ -27240,6 +27667,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 169228,
+    "vitaminC": 2.2,
+    "vitaminA": 1.0,
+    "calcium": 9.0,
+    "potassium": 229.0,
+    "kcal": 25.0,
+    "fiber": 3.0,
+    "iron": 0.23,
+    "protein": 0.98
+   },
    "image": {
     "credit": "Joydeep / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -27772,6 +28210,17 @@
     "ZM",
     "ZW"
    ],
+   "nutrition": {
+    "fdc": 169260,
+    "fiber": 3.2,
+    "protein": 1.93,
+    "vitaminC": 23.0,
+    "vitaminA": 36.0,
+    "iron": 0.62,
+    "calcium": 82.0,
+    "potassium": 299.0,
+    "kcal": 33.0
+   },
    "image": {
     "credit": "Earth100 / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -28289,6 +28738,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 168448,
+    "fiber": 0.5,
+    "kcal": 26.0,
+    "vitaminA": 426.0,
+    "calcium": 21.0,
+    "potassium": 340.0,
+    "protein": 1.0,
+    "iron": 0.8,
+    "vitaminC": 9.0
+   },
    "image": {
     "credit": "Infrogmation of New Orleans / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -28657,6 +29117,16 @@
     "PK",
     "VN"
    ],
+   "nutrition": {
+    "fdc": 169232,
+    "protein": 0.62,
+    "iron": 0.2,
+    "vitaminC": 10.1,
+    "kcal": 14.0,
+    "calcium": 26.0,
+    "potassium": 150.0,
+    "fiber": 0.5
+   },
    "image": {
     "credit": "撮影者はカールおじさんです。 / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -29025,6 +29495,17 @@
     "TT",
     "VN"
    ],
+   "nutrition": {
+    "fdc": 168393,
+    "vitaminA": 24.0,
+    "kcal": 17.0,
+    "protein": 1.0,
+    "fiber": 2.8,
+    "iron": 0.43,
+    "vitaminC": 84.0,
+    "calcium": 19.0,
+    "potassium": 296.0
+   },
    "image": {
     "credit": "amantedarmanin / Wikimedia Commons",
     "license": "CC BY 4.0",
@@ -29252,6 +29733,16 @@
     "PK",
     "VN"
    ],
+   "nutrition": {
+    "fdc": 168414,
+    "protein": 1.2,
+    "iron": 0.36,
+    "vitaminC": 12.0,
+    "kcal": 20.0,
+    "calcium": 20.0,
+    "potassium": 139.0,
+    "fiber": 1.1
+   },
    "image": {
     "credit": "Uploaded by User:Tomas nevado (right photo), Jerry Crimson Mann (upper left phot / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -29952,6 +30443,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 168409,
+    "kcal": 15.0,
+    "vitaminA": 5.0,
+    "calcium": 16.0,
+    "potassium": 147.0,
+    "vitaminC": 2.8,
+    "fiber": 0.5,
+    "iron": 0.28,
+    "protein": 0.65
+   },
    "image": {
     "credit": "Stephen Ausmus, USDA ARS / Wikimedia Commons",
     "license": "Public domain",
@@ -30227,6 +30729,17 @@
     "PA",
     "SV"
    ],
+   "nutrition": {
+    "fdc": 170402,
+    "vitaminA": 0.0,
+    "kcal": 19.0,
+    "potassium": 125.0,
+    "calcium": 17.0,
+    "vitaminC": 7.7,
+    "protein": 0.82,
+    "fiber": 1.7,
+    "iron": 0.34
+   },
    "image": {
     "credit": "Prathyush Thomas / Wikimedia Commons",
     "license": "GFDL 1.2",
@@ -30544,6 +31057,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 169961,
+    "calcium": 37.0,
+    "potassium": 211.0,
+    "vitaminC": 12.2,
+    "protein": 1.83,
+    "fiber": 2.7,
+    "iron": 1.03,
+    "kcal": 31.0,
+    "vitaminA": 35.0
+   },
    "image": {
     "credit": "Unknown / Wikimedia Commons",
     "license": "GFDL 1.2",
@@ -31040,6 +31564,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 170419,
+    "vitaminA": 38.0,
+    "kcal": 81.0,
+    "protein": 5.42,
+    "iron": 1.47,
+    "vitaminC": 40.0,
+    "calcium": 25.0,
+    "potassium": 244.0,
+    "fiber": 5.7
+   },
    "image": {
     "credit": "Rasbak / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -31448,6 +31983,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 170427,
+    "calcium": 10.0,
+    "potassium": 175.0,
+    "protein": 0.86,
+    "fiber": 1.7,
+    "iron": 0.34,
+    "vitaminC": 80.4,
+    "vitaminA": 18.0,
+    "kcal": 20.0
+   },
    "image": {
     "credit": "Kham Tran - www.khamtran.com / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -31956,6 +32502,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 170497,
+    "vitaminA": 59.0,
+    "kcal": 40.0,
+    "calcium": 18.0,
+    "potassium": 340.0,
+    "fiber": 1.5,
+    "iron": 1.2,
+    "vitaminC": 242.5,
+    "protein": 2.0
+   },
    "image": {
     "credit": "Takeaway / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -32039,6 +32596,17 @@
     "IN",
     "NP"
    ],
+   "nutrition": {
+    "fdc": 170106,
+    "vitaminC": 143.7,
+    "fiber": 1.5,
+    "iron": 1.03,
+    "calcium": 14.0,
+    "potassium": 322.0,
+    "kcal": 40.0,
+    "protein": 1.87,
+    "vitaminA": 48.0
+   },
    "image": {
     "credit": "Gaurav Dhwaj Khadka / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -32486,6 +33054,17 @@
     "VU",
     "WS"
    ],
+   "nutrition": {
+    "fdc": 169308,
+    "vitaminA": 4.0,
+    "kcal": 112.0,
+    "vitaminC": 4.5,
+    "fiber": 4.1,
+    "iron": 0.55,
+    "protein": 1.5,
+    "calcium": 43.0,
+    "potassium": 591.0
+   },
    "image": {
     "credit": "amantedarmanin / Wikimedia Commons",
     "license": "CC BY 4.0",
@@ -32751,6 +33330,17 @@
     "ZM",
     "ZW"
    ],
+   "nutrition": {
+    "fdc": 170071,
+    "kcal": 118.0,
+    "vitaminA": 7.0,
+    "calcium": 17.0,
+    "potassium": 816.0,
+    "protein": 1.53,
+    "fiber": 4.1,
+    "iron": 0.54,
+    "vitaminC": 17.1
+   },
    "image": {
     "credit": "Remi Tournebize / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -33296,6 +33886,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 168482,
+    "fiber": 3.0,
+    "vitaminA": 709.0,
+    "kcal": 86.0,
+    "vitaminC": 2.4,
+    "calcium": 30.0,
+    "potassium": 337.0,
+    "iron": 0.61,
+    "protein": 1.57
+   },
    "image": {
     "credit": "Llez / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -33602,6 +34203,17 @@
     "NP",
     "TH"
    ],
+   "nutrition": {
+    "fdc": 169210,
+    "kcal": 27.0,
+    "vitaminA": 1.0,
+    "protein": 2.6,
+    "vitaminC": 4.0,
+    "fiber": 2.2,
+    "iron": 0.5,
+    "calcium": 13.0,
+    "potassium": 533.0
+   },
    "image": {
     "credit": "Haragayato / Wikimedia Commons",
     "license": "CC BY-SA 2.5",
@@ -33746,6 +34358,16 @@
     "KR",
     "NP"
    ],
+   "nutrition": {
+    "fdc": 169405,
+    "kcal": 34.0,
+    "vitaminA": 181.0,
+    "vitaminC": 26.6,
+    "iron": 1.31,
+    "protein": 4.55,
+    "calcium": 32.0,
+    "potassium": 370.0
+   },
    "image": {
     "credit": "Forest &amp; Kim Starr / Wikimedia Commons",
     "license": "CC BY 3.0",
@@ -34054,6 +34676,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 169251,
+    "fiber": 1.0,
+    "calcium": 3.0,
+    "potassium": 318.0,
+    "vitaminC": 2.1,
+    "iron": 0.5,
+    "protein": 3.09,
+    "vitaminA": 0.0,
+    "kcal": 22.0
+   },
    "image": {
     "credit": "Photograph by Aaron Sherman / Wikimedia Commons",
     "license": "CC BY 2.5",
@@ -34515,6 +35148,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 170379,
+    "kcal": 34.0,
+    "calcium": 47.0,
+    "potassium": 316.0,
+    "protein": 2.82,
+    "fiber": 2.6,
+    "iron": 0.73,
+    "vitaminC": 89.2,
+    "vitaminA": 31.0
+   },
    "image": {
     "credit": "Fir0002 / Wikimedia Commons",
     "license": "GFDL 1.2",
@@ -34961,6 +35605,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 169145,
+    "fiber": 2.8,
+    "vitaminA": 2.0,
+    "kcal": 43.0,
+    "calcium": 16.0,
+    "potassium": 325.0,
+    "vitaminC": 4.9,
+    "protein": 1.61,
+    "iron": 0.8
+   },
    "image": {
     "credit": "BriannaWalther / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -35366,6 +36021,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 170465,
+    "vitaminA": 0.0,
+    "kcal": 28.0,
+    "fiber": 1.8,
+    "iron": 0.3,
+    "protein": 0.9,
+    "vitaminC": 21.0,
+    "calcium": 30.0,
+    "potassium": 191.0
+   },
    "image": {
     "credit": "thebittenword.com / Wikimedia Commons",
     "license": "CC BY 2.0",
@@ -35951,6 +36617,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 169998,
+    "fiber": 2.0,
+    "iron": 0.52,
+    "protein": 3.27,
+    "calcium": 2.0,
+    "potassium": 270.0,
+    "vitaminA": 9.0,
+    "kcal": 86.0,
+    "vitaminC": 6.8
+   },
    "image": {
     "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen / Wikimedia Commons",
     "license": "Public domain",
@@ -36410,6 +37087,17 @@
     "PH",
     "PK"
    ],
+   "nutrition": {
+    "fdc": 170483,
+    "vitaminA": 4.0,
+    "kcal": 37.0,
+    "calcium": 30.0,
+    "potassium": 461.0,
+    "protein": 2.1,
+    "vitaminC": 141.0,
+    "fiber": 3.2,
+    "iron": 0.36
+   },
    "image": {
     "credit": "Venkatx5 / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -36701,6 +37389,17 @@
     "NP",
     "PK"
    ],
+   "nutrition": {
+    "fdc": 170069,
+    "vitaminA": 0.0,
+    "kcal": 13.0,
+    "calcium": 19.0,
+    "potassium": 6.0,
+    "protein": 0.4,
+    "vitaminC": 13.0,
+    "fiber": 2.9,
+    "iron": 0.4
+   },
    "image": {
     "credit": "Akshay.paramatmuni1987 (left photo), মৌচুমী (bottom right photo), Zhangzhugang ( / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -37204,6 +37903,17 @@
     "NP",
     "PK"
    ],
+   "nutrition": {
+    "fdc": 169256,
+    "vitaminC": 70.0,
+    "vitaminA": 151.0,
+    "protein": 2.86,
+    "fiber": 3.2,
+    "iron": 1.64,
+    "calcium": 115.0,
+    "potassium": 384.0,
+    "kcal": 27.0
+   },
    "image": {
     "credit": "Walther Otto Müller / Wikimedia Commons",
     "license": "Public domain",
@@ -37676,6 +38386,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 168462,
+    "calcium": 99.0,
+    "potassium": 558.0,
+    "protein": 2.86,
+    "iron": 2.71,
+    "vitaminC": 28.1,
+    "fiber": 2.2,
+    "kcal": 23.0,
+    "vitaminA": 469.0
+   },
    "image": {
     "credit": "Rasbak / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -38887,6 +39608,17 @@
     "IN",
     "NP"
    ],
+   "nutrition": {
+    "fdc": 168407,
+    "vitaminA": 346.0,
+    "kcal": 32.0,
+    "fiber": 1.1,
+    "iron": 1.3,
+    "protein": 2.6,
+    "vitaminC": 69.0,
+    "calcium": 81.0,
+    "potassium": 606.0
+   },
    "image": {
     "credit": "Salicyna / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -39344,6 +40076,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 169249,
+    "vitaminC": 9.2,
+    "fiber": 1.3,
+    "kcal": 15.0,
+    "protein": 1.36,
+    "iron": 0.86,
+    "calcium": 36.0,
+    "potassium": 194.0,
+    "vitaminA": 370.0
+   },
    "image": {
     "credit": "en:User:Geographer / Wikimedia Commons",
     "license": "CC BY 1.0",
@@ -39428,6 +40171,16 @@
     "ZM",
     "ZW"
    ],
+   "nutrition": {
+    "fdc": 169272,
+    "vitaminA": 97.0,
+    "kcal": 19.0,
+    "calcium": 39.0,
+    "potassium": 436.0,
+    "iron": 2.22,
+    "protein": 3.15,
+    "vitaminC": 11.0
+   },
    "image": null
   },
   {
@@ -39740,6 +40493,17 @@
     "NP",
     "PK"
    ],
+   "nutrition": {
+    "fdc": 169244,
+    "vitaminA": 580.0,
+    "kcal": 43.0,
+    "calcium": 309.0,
+    "potassium": 452.0,
+    "protein": 4.2,
+    "fiber": 4.0,
+    "iron": 1.2,
+    "vitaminC": 80.0
+   },
    "image": {
     "credit": "Rasbak / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -40181,6 +40945,16 @@
     "TT",
     "VC"
    ],
+   "nutrition": {
+    "fdc": 168385,
+    "kcal": 23.0,
+    "vitaminA": 146.0,
+    "calcium": 215.0,
+    "potassium": 611.0,
+    "iron": 2.32,
+    "vitaminC": 43.3,
+    "protein": 2.46
+   },
    "image": {
     "credit": "Kurt Stüber [1] / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -40659,6 +41433,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 172231,
+    "vitaminA": 0.0,
+    "kcal": 312.0,
+    "calcium": 168.0,
+    "potassium": 2080.0,
+    "protein": 9.68,
+    "fiber": 22.7,
+    "iron": 55.0,
+    "vitaminC": 0.7
+   },
    "image": {
     "credit": "SKsiddhartthan / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -41172,6 +41957,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 169231,
+    "calcium": 16.0,
+    "potassium": 415.0,
+    "vitaminC": 5.0,
+    "iron": 0.6,
+    "protein": 1.82,
+    "vitaminA": 0.0,
+    "kcal": 80.0,
+    "fiber": 2.0
+   },
    "image": {
     "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen / Wikimedia Commons",
     "license": "Public domain",
@@ -41730,6 +42526,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 169230,
+    "kcal": 149.0,
+    "vitaminA": 0.0,
+    "vitaminC": 31.2,
+    "fiber": 2.1,
+    "iron": 1.7,
+    "protein": 6.36,
+    "calcium": 181.0,
+    "potassium": 401.0
+   },
    "image": {
     "credit": "Unknown / Wikimedia Commons",
     "license": "Public domain",
@@ -42173,6 +42980,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 170923,
+    "protein": 17.81,
+    "fiber": 10.5,
+    "iron": 66.36,
+    "vitaminC": 7.7,
+    "kcal": 375.0,
+    "calcium": 931.0,
+    "potassium": 1788.0,
+    "vitaminA": 64.0
+   },
    "image": {
     "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen / Wikimedia Commons",
     "license": "Public domain",
@@ -42666,6 +43484,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 169997,
+    "protein": 2.13,
+    "vitaminA": 337.0,
+    "kcal": 23.0,
+    "calcium": 67.0,
+    "vitaminC": 27.0,
+    "fiber": 2.8,
+    "iron": 1.77,
+    "potassium": 521.0
+   },
    "image": {
     "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen / Wikimedia Commons",
     "license": "Public domain",
@@ -43352,6 +44181,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 170931,
+    "kcal": 251.0,
+    "calcium": 443.0,
+    "potassium": 1329.0,
+    "protein": 10.39,
+    "fiber": 25.3,
+    "iron": 9.71,
+    "vitaminC": 0.0,
+    "vitaminA": 27.0
+   },
    "image": {
     "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen / Wikimedia Commons",
     "license": "Public domain",
@@ -44080,6 +44920,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 171320,
+    "iron": 8.32,
+    "fiber": 53.1,
+    "protein": 3.99,
+    "vitaminA": 15.0,
+    "vitaminC": 3.8,
+    "calcium": 1002.0,
+    "kcal": 247.0,
+    "potassium": 431.0
+   },
    "image": {
     "credit": "Simon A. Eugster / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -44563,6 +45414,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 171321,
+    "kcal": 274.0,
+    "calcium": 632.0,
+    "potassium": 1020.0,
+    "fiber": 33.9,
+    "iron": 11.83,
+    "vitaminC": 0.2,
+    "vitaminA": 8.0,
+    "protein": 5.97
+   },
    "image": {
     "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen / Wikimedia Commons",
     "license": "Public domain",
@@ -45013,6 +45875,17 @@
     "SN",
     "TH"
    ],
+   "nutrition": {
+    "fdc": 167763,
+    "vitaminA": 2.0,
+    "fiber": 5.1,
+    "iron": 2.8,
+    "protein": 2.8,
+    "vitaminC": 3.5,
+    "calcium": 74.0,
+    "potassium": 628.0,
+    "kcal": 239.0
+   },
    "image": {
     "credit": "B.navez / Wikimedia Commons",
     "license": "CC BY 2.5",
@@ -45206,6 +46079,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 170567,
+    "protein": 21.15,
+    "fiber": 12.5,
+    "iron": 3.71,
+    "kcal": 579.0,
+    "calcium": 269.0,
+    "potassium": 733.0,
+    "vitaminC": 0.0,
+    "vitaminA": 0.0
+   },
    "image": {
     "credit": "Ivar Leidus / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -45674,6 +46558,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 170162,
+    "vitaminC": 0.5,
+    "protein": 18.22,
+    "iron": 6.68,
+    "calcium": 37.0,
+    "potassium": 660.0,
+    "kcal": 553.0,
+    "fiber": 3.3,
+    "vitaminA": 0.0
+   },
    "image": {
     "credit": "Abhishek Jacob / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -46078,6 +46973,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 170187,
+    "calcium": 98.0,
+    "kcal": 654.0,
+    "vitaminA": 1.0,
+    "protein": 15.23,
+    "fiber": 6.7,
+    "iron": 2.91,
+    "vitaminC": 1.3,
+    "potassium": 441.0
+   },
    "image": {
     "credit": "Ivar Leidus / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -46521,6 +47427,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 168166,
+    "vitaminA": 0.0,
+    "protein": 2.52,
+    "vitaminC": 5.4,
+    "fiber": 6.8,
+    "iron": 2.59,
+    "kcal": 296.0,
+    "calcium": 28.0,
+    "potassium": 825.0
+   },
    "image": {
     "credit": "Paweł Kuźniar (Jojo_1, Jojo) / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -46984,6 +47901,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 168191,
+    "calcium": 64.0,
+    "potassium": 696.0,
+    "protein": 1.81,
+    "fiber": 6.7,
+    "iron": 0.9,
+    "vitaminA": 7.0,
+    "vitaminC": 0.0,
+    "kcal": 277.0
+   },
    "image": {
     "credit": "Nepenthes / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -47487,6 +48415,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 173021,
+    "kcal": 74.0,
+    "calcium": 35.0,
+    "potassium": 232.0,
+    "protein": 0.75,
+    "iron": 0.37,
+    "vitaminC": 2.0,
+    "fiber": 2.9,
+    "vitaminA": 7.0
+   },
    "image": {
     "credit": "Trew, C.J / Wikimedia Commons",
     "license": "Public domain",
@@ -49391,6 +50330,16 @@
     "MY",
     "TH"
    ],
+   "nutrition": {
+    "fdc": 168171,
+    "vitaminA": 17.0,
+    "protein": 0.6,
+    "iron": 0.07,
+    "vitaminC": 22.3,
+    "kcal": 25.0,
+    "calcium": 29.0,
+    "potassium": 123.0
+   },
    "image": {
     "credit": "B.Navez / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -49673,6 +50622,16 @@
     "ZM",
     "ZW"
    ],
+   "nutrition": {
+    "fdc": 168215,
+    "kcal": 152.0,
+    "calcium": 2.0,
+    "potassium": 431.0,
+    "protein": 1.25,
+    "fiber": 2.2,
+    "iron": 0.75,
+    "vitaminC": 20.2
+   },
    "image": {
     "credit": "J &amp; E / Wikimedia Commons",
     "license": "CC BY 2.0",
@@ -51565,6 +52524,17 @@
     "IN",
     "NP"
    ],
+   "nutrition": {
+    "fdc": 170377,
+    "vitaminA": 18.0,
+    "kcal": 72.0,
+    "calcium": 22.0,
+    "potassium": 250.0,
+    "protein": 5.6,
+    "fiber": 4.2,
+    "iron": 1.9,
+    "vitaminC": 33.0
+   },
    "image": {
     "credit": "Unknown / Wikimedia Commons",
     "license": "Public domain",
@@ -51822,6 +52792,16 @@
     "TT",
     "VN"
    ],
+   "nutrition": {
+    "fdc": 169222,
+    "vitaminA": 43.0,
+    "protein": 2.8,
+    "vitaminC": 18.8,
+    "iron": 0.47,
+    "kcal": 47.0,
+    "calcium": 50.0,
+    "potassium": 240.0
+   },
    "image": {
     "credit": "Francisco Manuel Blanco (O.S.A.) / Wikimedia Commons",
     "license": "Public domain",
@@ -51895,6 +52875,17 @@
     "IN",
     "JP"
    ],
+   "nutrition": {
+    "fdc": 169250,
+    "calcium": 45.0,
+    "potassium": 556.0,
+    "protein": 2.6,
+    "fiber": 4.9,
+    "iron": 1.16,
+    "vitaminC": 44.0,
+    "kcal": 74.0,
+    "vitaminA": 0.0
+   },
    "image": {
     "credit": "T.Voekler / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -52268,6 +53259,17 @@
     "NP",
     "SK"
    ],
+   "nutrition": {
+    "fdc": 168424,
+    "vitaminA": 2.0,
+    "kcal": 27.0,
+    "calcium": 24.0,
+    "potassium": 350.0,
+    "protein": 1.7,
+    "fiber": 3.6,
+    "iron": 0.4,
+    "vitaminC": 62.0
+   },
    "image": {
     "credit": "Unknown / Wikimedia Commons",
     "license": "CC0",
@@ -52789,6 +53791,17 @@
     "ZM",
     "ZW"
    ],
+   "nutrition": {
+    "fdc": 169985,
+    "vitaminA": 1.0,
+    "kcal": 160.0,
+    "vitaminC": 20.6,
+    "protein": 1.36,
+    "fiber": 1.8,
+    "iron": 0.27,
+    "calcium": 16.0,
+    "potassium": 271.0
+   },
    "image": {
     "credit": "Franz Eugen Köhler, Köhlers Medizinal-Pflanzen / Wikimedia Commons",
     "license": "Public domain",
@@ -53062,6 +54075,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 170006,
+    "vitaminA": 200.0,
+    "vitaminC": 13.4,
+    "fiber": 1.8,
+    "iron": 0.51,
+    "protein": 0.97,
+    "calcium": 52.0,
+    "potassium": 159.0,
+    "kcal": 27.0
+   },
    "image": {
     "credit": "Evan-Amos / Wikimedia Commons",
     "license": "Public domain",
@@ -53140,6 +54164,17 @@
     "IN",
     "NP"
    ],
+   "nutrition": {
+    "fdc": 168487,
+    "vitaminA": 241.0,
+    "kcal": 42.0,
+    "fiber": 3.7,
+    "iron": 2.25,
+    "protein": 4.98,
+    "vitaminC": 52.0,
+    "calcium": 107.0,
+    "potassium": 648.0
+   },
    "image": {
     "credit": "amantedarmanin / Wikimedia Commons",
     "license": "CC BY 4.0",
@@ -53927,6 +54962,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 173475,
+    "kcal": 44.0,
+    "calcium": 199.0,
+    "potassium": 458.0,
+    "protein": 3.29,
+    "fiber": 6.8,
+    "iron": 11.87,
+    "vitaminC": 13.3,
+    "vitaminA": 203.0
+   },
    "image": {
     "credit": "C T Johansson / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -54283,6 +55329,17 @@
     "NP",
     "PK"
    ],
+   "nutrition": {
+    "fdc": 171324,
+    "kcal": 323.0,
+    "calcium": 176.0,
+    "potassium": 770.0,
+    "protein": 23.0,
+    "iron": 33.53,
+    "vitaminC": 3.0,
+    "vitaminA": 3.0,
+    "fiber": 24.6
+   },
    "image": {
     "credit": "Prof. Dr. Otto Wilhelm Thomé derivative work: Ninjatacoshell (talk) / Wikimedia Commons",
     "license": "Public domain",
@@ -54556,6 +55613,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 170929,
+    "protein": 26.08,
+    "fiber": 12.2,
+    "iron": 9.21,
+    "vitaminA": 2.0,
+    "vitaminC": 7.1,
+    "calcium": 266.0,
+    "potassium": 738.0,
+    "kcal": 508.0
+   },
    "image": {
     "credit": "Novalis at en.wikipedia / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -55014,6 +56082,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 171323,
+    "iron": 18.54,
+    "protein": 15.8,
+    "kcal": 345.0,
+    "calcium": 1196.0,
+    "potassium": 1694.0,
+    "fiber": 39.8,
+    "vitaminC": 21.0,
+    "vitaminA": 7.0
+   },
    "image": {
     "credit": "Alvesgaspar / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -55375,6 +56454,17 @@
     "IN",
     "LK"
    ],
+   "nutrition": {
+    "fdc": 170919,
+    "iron": 13.97,
+    "protein": 10.76,
+    "kcal": 311.0,
+    "calcium": 383.0,
+    "potassium": 1119.0,
+    "fiber": 28.0,
+    "vitaminC": 21.0,
+    "vitaminA": 0.0
+   },
    "image": {
     "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen / Wikimedia Commons",
     "license": "Public domain",
@@ -55732,6 +56822,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 170932,
+    "kcal": 318.0,
+    "calcium": 148.0,
+    "potassium": 2014.0,
+    "protein": 12.01,
+    "iron": 7.8,
+    "vitaminC": 76.4,
+    "fiber": 27.2,
+    "vitaminA": 2081.0
+   },
    "image": {
     "credit": "Msclrfl22 / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -56210,6 +57311,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 171326,
+    "protein": 5.84,
+    "iron": 3.04,
+    "kcal": 525.0,
+    "calcium": 184.0,
+    "potassium": 350.0,
+    "vitaminC": 3.0,
+    "vitaminA": 5.0,
+    "fiber": 20.8
+   },
    "image": {
     "credit": "Herusutimbul / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -56294,6 +57406,17 @@
     "IN",
     "NP"
    ],
+   "nutrition": {
+    "fdc": 170917,
+    "fiber": 26.3,
+    "iron": 43.0,
+    "vitaminC": 46.5,
+    "protein": 7.61,
+    "kcal": 313.0,
+    "calcium": 834.0,
+    "potassium": 529.0,
+    "vitaminA": 309.0
+   },
    "image": {
     "credit": "Sonja Pauen / Wikimedia Commons",
     "license": "Public domain",
@@ -56714,6 +57837,17 @@
     "IN",
     "IR"
    ],
+   "nutrition": {
+    "fdc": 170934,
+    "kcal": 310.0,
+    "calcium": 111.0,
+    "potassium": 1724.0,
+    "protein": 11.43,
+    "fiber": 3.9,
+    "iron": 11.1,
+    "vitaminC": 80.8,
+    "vitaminA": 27.0
+   },
    "image": {
     "credit": "Shaharbano / Wikimedia Commons",
     "license": "CC BY 4.0",
@@ -57678,6 +58812,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 170184,
+    "potassium": 1025.0,
+    "iron": 3.92,
+    "vitaminC": 5.6,
+    "calcium": 105.0,
+    "kcal": 560.0,
+    "fiber": 10.6,
+    "protein": 20.16,
+    "vitaminA": 26.0
+   },
    "image": {
     "credit": "THOR / Wikimedia Commons",
     "license": "CC BY 2.0",
@@ -58318,6 +59463,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 172430,
+    "vitaminA": 0.0,
+    "fiber": 8.5,
+    "vitaminC": 0.0,
+    "iron": 4.58,
+    "protein": 25.8,
+    "calcium": 92.0,
+    "potassium": 705.0,
+    "kcal": 567.0
+   },
    "image": {
     "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen / Wikimedia Commons",
     "license": "Public domain",
@@ -59194,6 +60350,16 @@
     "NP",
     "VN"
    ],
+   "nutrition": {
+    "fdc": 170474,
+    "vitaminA": 400.0,
+    "kcal": 19.0,
+    "calcium": 109.0,
+    "potassium": 510.0,
+    "protein": 1.8,
+    "iron": 1.2,
+    "vitaminC": 102.0
+   },
    "image": {
     "credit": "Unknown / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -59532,6 +60698,17 @@
     "IN",
     "PK"
    ],
+   "nutrition": {
+    "fdc": 169105,
+    "vitaminA": 34.0,
+    "kcal": 53.0,
+    "calcium": 37.0,
+    "potassium": 166.0,
+    "vitaminC": 26.7,
+    "protein": 0.81,
+    "fiber": 1.8,
+    "iron": 0.15
+   },
    "image": {
     "credit": "SirSadiq at en.wikipedia / Wikimedia Commons",
     "license": "CC BY 3.0",
@@ -59913,6 +61090,17 @@
     "PK",
     "TR"
    ],
+   "nutrition": {
+    "fdc": 169908,
+    "vitaminA": 76.0,
+    "vitaminC": 1.0,
+    "fiber": 1.7,
+    "iron": 0.28,
+    "protein": 0.43,
+    "kcal": 47.0,
+    "calcium": 16.0,
+    "potassium": 266.0
+   },
    "image": {
     "credit": "Aftabbanoori / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -59983,6 +61171,17 @@
     "IN",
     "PK"
    ],
+   "nutrition": {
+    "fdc": 170591,
+    "calcium": 16.0,
+    "potassium": 597.0,
+    "protein": 13.69,
+    "vitaminC": 0.8,
+    "fiber": 3.7,
+    "iron": 5.53,
+    "vitaminA": 1.0,
+    "kcal": 673.0
+   },
    "image": {
     "credit": "Unknown / Wikimedia Commons",
     "license": "Public domain",
@@ -60718,6 +61917,17 @@
     "VU",
     "WS"
    ],
+   "nutrition": {
+    "fdc": 171714,
+    "vitaminA": 0.0,
+    "calcium": 17.0,
+    "potassium": 490.0,
+    "kcal": 103.0,
+    "vitaminC": 29.0,
+    "fiber": 4.9,
+    "iron": 0.54,
+    "protein": 1.07
+   },
    "image": {
     "credit": "Hans Hillewaert / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -60835,6 +62045,17 @@
    "countries": [
     "LK"
    ],
+   "nutrition": {
+    "fdc": 170174,
+    "vitaminA": 0.0,
+    "protein": 0.72,
+    "fiber": 1.1,
+    "iron": 0.29,
+    "vitaminC": 2.4,
+    "kcal": 19.0,
+    "calcium": 24.0,
+    "potassium": 250.0
+   },
    "image": {
     "credit": "Singhalawap / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -61798,6 +63019,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 168389,
+    "vitaminC": 5.6,
+    "protein": 2.2,
+    "kcal": 20.0,
+    "vitaminA": 38.0,
+    "fiber": 2.1,
+    "iron": 2.14,
+    "calcium": 24.0,
+    "potassium": 202.0
+   },
    "image": null
   },
   {
@@ -62237,6 +63469,17 @@
     "RU",
     "SE"
    ],
+   "nutrition": {
+    "fdc": 167758,
+    "vitaminA": 5.0,
+    "protein": 0.9,
+    "fiber": 1.8,
+    "iron": 0.22,
+    "vitaminC": 8.0,
+    "kcal": 21.0,
+    "calcium": 86.0,
+    "potassium": 288.0
+   },
    "image": {
     "credit": "Dieter Weber (User:Uellue) / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -62675,6 +63918,17 @@
     "PL",
     "TR"
    ],
+   "nutrition": {
+    "fdc": 169246,
+    "vitaminA": 83.0,
+    "kcal": 61.0,
+    "calcium": 59.0,
+    "potassium": 180.0,
+    "vitaminC": 12.0,
+    "fiber": 1.8,
+    "iron": 2.1,
+    "protein": 1.5
+   },
    "image": {
     "credit": "Amada44 / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -63016,6 +64270,17 @@
     "TW",
     "VN"
    ],
+   "nutrition": {
+    "fdc": 170390,
+    "fiber": 1.0,
+    "iron": 0.8,
+    "protein": 1.5,
+    "vitaminC": 45.0,
+    "calcium": 105.0,
+    "potassium": 252.0,
+    "vitaminA": 223.0,
+    "kcal": 13.0
+   },
    "image": {
     "credit": "spurekar / Wikimedia Commons",
     "license": "CC BY 2.0",
@@ -63328,6 +64593,17 @@
     "NP",
     "TW"
    ],
+   "nutrition": {
+    "fdc": 169979,
+    "iron": 0.31,
+    "protein": 1.2,
+    "vitaminC": 27.0,
+    "calcium": 77.0,
+    "potassium": 238.0,
+    "fiber": 1.2,
+    "kcal": 16.0,
+    "vitaminA": 16.0
+   },
    "image": {
     "credit": "Bayartai / Wikimedia Commons",
     "license": "CC0",
@@ -63643,6 +64919,17 @@
     "KR",
     "TW"
    ],
+   "nutrition": {
+    "fdc": 168451,
+    "vitaminA": 0.0,
+    "kcal": 18.0,
+    "vitaminC": 22.0,
+    "protein": 0.6,
+    "fiber": 1.6,
+    "iron": 0.4,
+    "calcium": 27.0,
+    "potassium": 227.0
+   },
    "image": {
     "credit": "KimYunmi / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -63900,6 +65187,16 @@
     "TW",
     "VN"
    ],
+   "nutrition": {
+    "fdc": 169089,
+    "protein": 1.31,
+    "fiber": 1.1,
+    "iron": 0.13,
+    "vitaminC": 84.0,
+    "kcal": 60.0,
+    "calcium": 1.0,
+    "potassium": 266.0
+   },
    "image": {
     "credit": "Pouletic / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -64168,6 +65465,15 @@
     "CN",
     "MN"
    ],
+   "nutrition": {
+    "fdc": 173032,
+    "protein": 14.26,
+    "fiber": 13.0,
+    "iron": 6.8,
+    "vitaminC": 48.4,
+    "kcal": 349.0,
+    "calcium": 190.0
+   },
    "image": {
     "credit": "Paul Gross (paul144) and Richard Zhang / Wikimedia Commons",
     "license": "Public domain",
@@ -64458,6 +65764,15 @@
     "KR",
     "TW"
    ],
+   "nutrition": {
+    "fdc": 169242,
+    "potassium": 304.0,
+    "calcium": 2.0,
+    "protein": 2.24,
+    "fiber": 2.5,
+    "iron": 0.41,
+    "kcal": 34.0
+   },
    "image": {
     "credit": "frankenstoen from Portland, Oregon / Wikimedia Commons",
     "license": "CC BY 2.0",
@@ -64563,6 +65878,16 @@
     "KR",
     "TW"
    ],
+   "nutrition": {
+    "fdc": 169382,
+    "vitaminC": 0.0,
+    "kcal": 37.0,
+    "calcium": 0.0,
+    "potassium": 359.0,
+    "protein": 2.66,
+    "fiber": 2.7,
+    "iron": 1.15
+   },
    "image": {
     "credit": "frankenstoen / Wikimedia Commons",
     "license": "CC BY-SA 2.0",
@@ -65081,6 +66406,17 @@
     "NP",
     "TW"
    ],
+   "nutrition": {
+    "fdc": 168177,
+    "vitaminA": 0.0,
+    "protein": 0.5,
+    "vitaminC": 3.8,
+    "fiber": 3.6,
+    "iron": 0.0,
+    "kcal": 42.0,
+    "calcium": 4.0,
+    "potassium": 121.0
+   },
    "image": {
     "credit": "Unknown / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -65548,6 +66884,17 @@
    "countries": [
     "JP"
    ],
+   "nutrition": {
+    "fdc": 168583,
+    "kcal": 109.0,
+    "calcium": 128.0,
+    "potassium": 568.0,
+    "vitaminC": 41.9,
+    "vitaminA": 2.0,
+    "protein": 4.8,
+    "fiber": 7.8,
+    "iron": 1.03
+   },
    "image": {
     "credit": "Qwert1234 / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -65777,6 +67124,17 @@
     "NP",
     "TW"
    ],
+   "nutrition": {
+    "fdc": 169282,
+    "kcal": 147.0,
+    "vitaminA": 9.0,
+    "protein": 12.95,
+    "vitaminC": 29.0,
+    "fiber": 4.2,
+    "iron": 3.55,
+    "calcium": 197.0,
+    "potassium": 620.0
+   },
    "image": {
     "credit": "Tammy Green (aka Zesmerelda) from Chicago Upscale Dining + Lounge Republic Pan-A / Wikimedia Commons",
     "license": "CC BY-SA 2.0",
@@ -66066,6 +67424,17 @@
     "KR",
     "TW"
    ],
+   "nutrition": {
+    "fdc": 169974,
+    "vitaminA": 0.0,
+    "kcal": 72.0,
+    "protein": 1.53,
+    "fiber": 3.3,
+    "iron": 0.8,
+    "vitaminC": 3.0,
+    "calcium": 41.0,
+    "potassium": 308.0
+   },
    "image": {
     "credit": "Christian Fischer / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -66826,6 +68195,17 @@
     "TW",
     "VN"
    ],
+   "nutrition": {
+    "fdc": 169404,
+    "calcium": 105.0,
+    "potassium": 274.0,
+    "protein": 1.2,
+    "fiber": 2.6,
+    "iron": 0.59,
+    "vitaminA": 86.0,
+    "vitaminC": 29.6,
+    "kcal": 26.0
+   },
    "image": {
     "credit": "Kowloonese / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -66957,6 +68337,17 @@
     "KR",
     "NZ"
    ],
+   "nutrition": {
+    "fdc": 170489,
+    "calcium": 28.0,
+    "iron": 0.58,
+    "kcal": 34.0,
+    "vitaminA": 68.0,
+    "protein": 0.95,
+    "vitaminC": 12.3,
+    "fiber": 1.5,
+    "potassium": 350.0
+   },
    "image": {
     "credit": "Cota / Wikimedia Commons",
     "license": "Public domain",
@@ -67343,6 +68734,17 @@
     "TH",
     "VN"
    ],
+   "nutrition": {
+    "fdc": 168192,
+    "kcal": 147.0,
+    "calcium": 6.0,
+    "potassium": 436.0,
+    "vitaminA": 2.0,
+    "vitaminC": 19.7,
+    "protein": 1.47,
+    "fiber": 3.8,
+    "iron": 0.43
+   },
    "image": {
     "credit": "مانفی / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -68615,6 +70017,17 @@
     "PH",
     "SG"
    ],
+   "nutrition": {
+    "fdc": 168155,
+    "calcium": 33.0,
+    "potassium": 102.0,
+    "protein": 0.7,
+    "vitaminA": 2.0,
+    "iron": 0.6,
+    "vitaminC": 29.1,
+    "fiber": 2.8,
+    "kcal": 30.0
+   },
    "image": {
     "credit": "Krzysztof Ziarnek, Kenraiz / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -68921,6 +70334,16 @@
     "TH",
     "VN"
    ],
+   "nutrition": {
+    "fdc": 168573,
+    "vitaminA": 0.0,
+    "kcal": 99.0,
+    "iron": 8.17,
+    "protein": 1.82,
+    "vitaminC": 2.6,
+    "calcium": 65.0,
+    "potassium": 723.0
+   },
    "image": {
     "credit": "Raffi Kojian / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -69791,6 +71214,15 @@
     "PH",
     "TH"
    ],
+   "nutrition": {
+    "fdc": 170476,
+    "kcal": 49.0,
+    "calcium": 84.0,
+    "potassium": 223.0,
+    "vitaminC": 18.3,
+    "protein": 6.95,
+    "iron": 1.5
+   },
    "image": {
     "credit": "Francisco Manuel Blanco (O.S.A.) / Wikimedia Commons",
     "license": "Public domain",
@@ -69999,6 +71431,17 @@
     "TH",
     "VN"
    ],
+   "nutrition": {
+    "fdc": 170073,
+    "kcal": 38.0,
+    "vitaminA": 1.0,
+    "calcium": 12.0,
+    "potassium": 150.0,
+    "vitaminC": 20.2,
+    "protein": 0.72,
+    "fiber": 4.9,
+    "iron": 0.6
+   },
    "image": {
     "credit": "Francisco Manuel Blanco (O.S.A.) / Wikimedia Commons",
     "license": "Public domain",
@@ -71382,6 +72825,17 @@
     "UZ",
     "XK"
    ],
+   "nutrition": {
+    "fdc": 168163,
+    "vitaminA": 2.0,
+    "protein": 0.4,
+    "vitaminC": 15.0,
+    "fiber": 1.9,
+    "iron": 0.7,
+    "kcal": 57.0,
+    "calcium": 11.0,
+    "potassium": 197.0
+   },
    "image": {
     "credit": "Pancrace Bessa / Wikimedia Commons",
     "license": "Public domain",
@@ -72668,6 +74122,17 @@
     "TN",
     "ZA"
    ],
+   "nutrition": {
+    "fdc": 167750,
+    "vitaminA": 2.0,
+    "protein": 0.73,
+    "fiber": 3.6,
+    "iron": 0.3,
+    "vitaminC": 14.0,
+    "kcal": 41.0,
+    "calcium": 56.0,
+    "potassium": 220.0
+   },
    "image": {
     "credit": "YG01 / Wikimedia Commons",
     "license": "CC BY 4.0",
@@ -72843,6 +74308,16 @@
     "SY",
     "TN"
    ],
+   "nutrition": {
+    "fdc": 168419,
+    "vitaminA": 278.0,
+    "kcal": 34.0,
+    "calcium": 208.0,
+    "potassium": 559.0,
+    "protein": 4.65,
+    "vitaminC": 37.0,
+    "iron": 4.76
+   },
    "image": {
     "credit": "Prenn / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -73171,6 +74646,17 @@
     "TR",
     "US"
    ],
+   "nutrition": {
+    "fdc": 170581,
+    "kcal": 628.0,
+    "calcium": 114.0,
+    "potassium": 680.0,
+    "vitaminC": 6.3,
+    "fiber": 9.7,
+    "iron": 4.7,
+    "protein": 14.95,
+    "vitaminA": 1.0
+   },
    "image": {
     "credit": "Ivar Leidus / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -74870,6 +76356,16 @@
     "ZA",
     "ZW"
    ],
+   "nutrition": {
+    "fdc": 167791,
+    "protein": 1.78,
+    "iron": 1.13,
+    "vitaminA": 7.0,
+    "vitaminC": 5.3,
+    "calcium": 13.0,
+    "potassium": 123.0,
+    "kcal": 44.0
+   },
    "image": {
     "credit": "Ivar Leidus / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -75353,6 +76849,17 @@
     "SC",
     "UG"
    ],
+   "nutrition": {
+    "fdc": 173471,
+    "calcium": 11.0,
+    "potassium": 148.0,
+    "kcal": 288.0,
+    "protein": 0.06,
+    "fiber": 0.0,
+    "iron": 0.12,
+    "vitaminC": 0.0,
+    "vitaminA": 0.0
+   },
    "image": {
     "credit": "Malcolm Manners from Lakeland FL, USA / Wikimedia Commons",
     "license": "CC BY 2.0",
@@ -75636,6 +77143,17 @@
     "ZM",
     "ZW"
    ],
+   "nutrition": {
+    "fdc": 170406,
+    "kcal": 32.0,
+    "calcium": 232.0,
+    "potassium": 213.0,
+    "protein": 3.02,
+    "vitaminA": 251.0,
+    "fiber": 4.0,
+    "iron": 0.47,
+    "vitaminC": 35.3
+   },
    "image": {
     "credit": "Evan-Amos / Wikimedia Commons",
     "license": "Public domain",
@@ -75945,6 +77463,17 @@
     "TG",
     "VE"
    ],
+   "nutrition": {
+    "fdc": 169593,
+    "vitaminA": 0.0,
+    "kcal": 228.0,
+    "fiber": 37.0,
+    "iron": 13.86,
+    "protein": 19.6,
+    "vitaminC": 0.0,
+    "calcium": 128.0,
+    "potassium": 1524.0
+   },
    "image": {
     "credit": "Photo by Medicaster. / Wikimedia Commons",
     "license": "Public domain",
@@ -76266,6 +77795,17 @@
     "TR",
     "VA"
    ],
+   "nutrition": {
+    "fdc": 169094,
+    "calcium": 88.0,
+    "potassium": 8.0,
+    "protein": 0.84,
+    "vitaminC": 0.9,
+    "vitaminA": 17.0,
+    "fiber": 1.6,
+    "iron": 6.28,
+    "kcal": 116.0
+   },
    "image": {
     "credit": "en:User:Nickfraser / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -76633,6 +78173,17 @@
     "SE",
     "US"
    ],
+   "nutrition": {
+    "fdc": 171711,
+    "potassium": 77.0,
+    "vitaminC": 9.7,
+    "kcal": 57.0,
+    "calcium": 6.0,
+    "fiber": 2.4,
+    "iron": 0.28,
+    "vitaminA": 3.0,
+    "protein": 0.74
+   },
    "image": {
     "credit": "The original Uploader was Oven Fresh at English Wikipedia / Wikimedia Commons",
     "license": "Public domain",
@@ -77103,6 +78654,17 @@
     "UA",
     "US"
    ],
+   "nutrition": {
+    "fdc": 167755,
+    "kcal": 52.0,
+    "potassium": 151.0,
+    "vitaminC": 26.2,
+    "calcium": 25.0,
+    "vitaminA": 2.0,
+    "fiber": 6.5,
+    "iron": 0.69,
+    "protein": 1.2
+   },
    "image": {
     "credit": "Ivar Leidus / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -77458,6 +79020,16 @@
     "SE",
     "UA"
    ],
+   "nutrition": {
+    "fdc": 173963,
+    "vitaminA": 12.0,
+    "vitaminC": 181.0,
+    "protein": 1.4,
+    "iron": 1.54,
+    "kcal": 63.0,
+    "calcium": 55.0,
+    "potassium": 322.0
+   },
    "image": {
     "credit": "Jerzy Opioła / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -78400,6 +79972,17 @@
     "TN",
     "US"
    ],
+   "nutrition": {
+    "fdc": 169205,
+    "kcal": 47.0,
+    "vitaminA": 1.0,
+    "calcium": 44.0,
+    "potassium": 370.0,
+    "protein": 3.27,
+    "vitaminC": 11.7,
+    "fiber": 5.4,
+    "iron": 1.28
+   },
    "image": {
     "credit": "Jamain / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -78776,6 +80359,17 @@
     "PL",
     "US"
    ],
+   "nutrition": {
+    "fdc": 170383,
+    "fiber": 3.8,
+    "vitaminA": 38.0,
+    "kcal": 43.0,
+    "protein": 3.38,
+    "iron": 1.4,
+    "vitaminC": 85.0,
+    "calcium": 42.0,
+    "potassium": 389.0
+   },
    "image": {
     "credit": "Eric Hunt / Wikimedia Commons",
     "license": "CC BY 2.5",
@@ -79138,6 +80732,17 @@
     "PT",
     "US"
    ],
+   "nutrition": {
+    "fdc": 168421,
+    "vitaminA": 241.0,
+    "protein": 2.92,
+    "vitaminC": 93.4,
+    "fiber": 4.1,
+    "iron": 1.6,
+    "kcal": 35.0,
+    "calcium": 254.0,
+    "potassium": 348.0
+   },
    "image": {
     "credit": "Rasbak / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -79478,6 +81083,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 169291,
+    "calcium": 16.0,
+    "potassium": 261.0,
+    "kcal": 17.0,
+    "fiber": 1.0,
+    "iron": 0.37,
+    "protein": 1.21,
+    "vitaminC": 17.9,
+    "vitaminA": 10.0
+   },
    "image": {
     "credit": "Evan-Amos / Wikimedia Commons",
     "license": "Public domain",
@@ -79745,6 +81361,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 169988,
+    "kcal": 14.0,
+    "vitaminC": 3.1,
+    "calcium": 40.0,
+    "vitaminA": 22.0,
+    "fiber": 1.6,
+    "iron": 0.2,
+    "protein": 0.69,
+    "potassium": 260.0
+   },
    "image": {
     "credit": "Lombroso / Wikimedia Commons",
     "license": "Public domain",
@@ -80084,6 +81711,17 @@
     "NL",
     "PL"
    ],
+   "nutrition": {
+    "fdc": 170417,
+    "kcal": 75.0,
+    "vitaminA": 0.0,
+    "protein": 1.2,
+    "vitaminC": 17.0,
+    "fiber": 4.9,
+    "iron": 0.59,
+    "calcium": 36.0,
+    "potassium": 375.0
+   },
    "image": {
     "credit": "Didier Descouens / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -80463,6 +82101,17 @@
     "UA",
     "US"
    ],
+   "nutrition": {
+    "fdc": 173472,
+    "protein": 1.18,
+    "vitaminC": 24.9,
+    "kcal": 48.0,
+    "iron": 0.42,
+    "calcium": 56.0,
+    "potassium": 246.0,
+    "vitaminA": 0.0,
+    "fiber": 3.3
+   },
    "image": {
     "credit": "Pethan / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -80878,6 +82527,17 @@
     "MT",
     "PT"
    ],
+   "nutrition": {
+    "fdc": 173473,
+    "kcal": 131.0,
+    "calcium": 317.0,
+    "potassium": 668.0,
+    "protein": 3.31,
+    "fiber": 14.1,
+    "iron": 6.65,
+    "vitaminC": 21.8,
+    "vitaminA": 146.0
+   },
    "image": {
     "credit": "Margalob / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -81331,6 +82991,17 @@
     "NP",
     "US"
    ],
+   "nutrition": {
+    "fdc": 172232,
+    "iron": 3.17,
+    "vitaminC": 18.0,
+    "vitaminA": 264.0,
+    "kcal": 23.0,
+    "calcium": 177.0,
+    "potassium": 295.0,
+    "fiber": 1.6,
+    "protein": 3.15
+   },
    "image": {
     "credit": "Photo by David J. Stang / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -81707,6 +83378,17 @@
     "MX",
     "TR"
    ],
+   "nutrition": {
+    "fdc": 171328,
+    "kcal": 265.0,
+    "calcium": 1597.0,
+    "potassium": 1260.0,
+    "vitaminA": 85.0,
+    "fiber": 42.5,
+    "iron": 36.8,
+    "vitaminC": 2.3,
+    "protein": 9.0
+   },
    "image": {
     "credit": "Ivar Leidus / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -82013,6 +83695,17 @@
     "IT",
     "LB"
    ],
+   "nutrition": {
+    "fdc": 173470,
+    "protein": 5.56,
+    "fiber": 14.0,
+    "iron": 17.45,
+    "vitaminC": 160.1,
+    "kcal": 101.0,
+    "calcium": 405.0,
+    "potassium": 609.0,
+    "vitaminA": 238.0
+   },
    "image": {
     "credit": "Evan-Amos / Wikimedia Commons",
     "license": "CC0",
@@ -82394,6 +84087,16 @@
     "SM",
     "TR"
    ],
+   "nutrition": {
+    "fdc": 170575,
+    "vitaminA": 1.0,
+    "protein": 1.63,
+    "iron": 0.94,
+    "vitaminC": 40.2,
+    "kcal": 196.0,
+    "calcium": 19.0,
+    "potassium": 484.0
+   },
    "image": {
     "credit": "Vassil / Wikimedia Commons",
     "license": "Public domain",
@@ -82749,6 +84452,17 @@
     "TR",
     "UA"
    ],
+   "nutrition": {
+    "fdc": 170562,
+    "protein": 20.78,
+    "fiber": 8.6,
+    "iron": 5.25,
+    "calcium": 78.0,
+    "potassium": 645.0,
+    "vitaminC": 1.4,
+    "vitaminA": 3.0,
+    "kcal": 584.0
+   },
    "image": {
     "credit": "Kaldari / Wikimedia Commons",
     "license": "Public domain",
@@ -83109,6 +84823,17 @@
     "RU",
     "UA"
    ],
+   "nutrition": {
+    "fdc": 170076,
+    "vitaminA": 200.0,
+    "protein": 2.0,
+    "fiber": 2.9,
+    "iron": 2.4,
+    "vitaminC": 48.0,
+    "kcal": 22.0,
+    "calcium": 44.0,
+    "potassium": 390.0
+   },
    "image": {
     "credit": "Didier Descouens / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -83468,6 +85193,17 @@
     "NO",
     "SE"
    ],
+   "nutrition": {
+    "fdc": 168454,
+    "vitaminC": 25.0,
+    "vitaminA": 0.0,
+    "fiber": 2.3,
+    "iron": 0.44,
+    "protein": 1.08,
+    "kcal": 37.0,
+    "calcium": 43.0,
+    "potassium": 305.0
+   },
    "image": {
     "credit": "Picasa user Seedambassadors / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -83794,6 +85530,17 @@
     "TN",
     "TR"
    ],
+   "nutrition": {
+    "fdc": 173755,
+    "vitaminA": 1.0,
+    "calcium": 348.0,
+    "potassium": 827.0,
+    "protein": 4.62,
+    "fiber": 39.8,
+    "iron": 2.94,
+    "vitaminC": 0.2,
+    "kcal": 222.0
+   },
    "image": {
     "credit": "Nevit Dilmen (talk) / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -84132,6 +85879,17 @@
     "MY",
     "TH"
    ],
+   "nutrition": {
+    "fdc": 170499,
+    "kcal": 72.0,
+    "calcium": 37.0,
+    "potassium": 334.0,
+    "iron": 1.2,
+    "protein": 2.5,
+    "vitaminC": 8.0,
+    "vitaminA": 0.0,
+    "fiber": 3.2
+   },
    "image": {
     "credit": "No machine-readable author provided. Charles P. assumed (based on copyright clai / Wikimedia Commons",
     "license": "Public domain",
@@ -84324,6 +86082,17 @@
     "MX",
     "US"
    ],
+   "nutrition": {
+    "fdc": 168566,
+    "kcal": 32.0,
+    "vitaminA": 6.0,
+    "calcium": 7.0,
+    "potassium": 268.0,
+    "vitaminC": 11.7,
+    "fiber": 1.9,
+    "iron": 0.62,
+    "protein": 0.96
+   },
    "image": {
     "credit": "Unknown / Wikimedia Commons",
     "license": "Public domain",
@@ -84492,6 +86261,17 @@
     "MX",
     "US"
    ],
+   "nutrition": {
+    "fdc": 168571,
+    "fiber": 2.2,
+    "iron": 0.59,
+    "vitaminC": 9.3,
+    "calcium": 164.0,
+    "potassium": 257.0,
+    "protein": 1.32,
+    "vitaminA": 23.0,
+    "kcal": 16.0
+   },
    "image": {
     "credit": "ZooFari (talk) / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -84808,6 +86588,17 @@
     "MX",
     "US"
    ],
+   "nutrition": {
+    "fdc": 168576,
+    "vitaminA": 54.0,
+    "fiber": 2.8,
+    "iron": 0.25,
+    "protein": 0.91,
+    "vitaminC": 118.6,
+    "calcium": 12.0,
+    "potassium": 248.0,
+    "kcal": 29.0
+   },
    "image": {
     "credit": "Unknown / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -85164,6 +86955,17 @@
     "CL",
     "US"
    ],
+   "nutrition": {
+    "fdc": 171722,
+    "kcal": 46.0,
+    "fiber": 3.6,
+    "iron": 0.23,
+    "protein": 0.46,
+    "vitaminC": 14.0,
+    "potassium": 80.0,
+    "calcium": 8.0,
+    "vitaminA": 3.0
+   },
    "image": {
     "credit": "Photo by Keith Weller / Wikimedia Commons",
     "license": "Public domain",
@@ -85433,6 +87235,17 @@
     "MX",
     "US"
    ],
+   "nutrition": {
+    "fdc": 170182,
+    "calcium": 70.0,
+    "potassium": 410.0,
+    "protein": 9.17,
+    "fiber": 9.6,
+    "iron": 2.53,
+    "vitaminC": 1.1,
+    "vitaminA": 3.0,
+    "kcal": 691.0
+   },
    "image": {
     "credit": "Bruce Marlin / Wikimedia Commons",
     "license": "CC BY 3.0",
@@ -85948,6 +87761,17 @@
     "BR",
     "PE"
    ],
+   "nutrition": {
+    "fdc": 170569,
+    "vitaminA": 0.0,
+    "protein": 14.32,
+    "fiber": 7.5,
+    "iron": 2.43,
+    "vitaminC": 0.7,
+    "calcium": 160.0,
+    "potassium": 659.0,
+    "kcal": 659.0
+   },
    "image": {
     "credit": "Lior Golgher (upper left photo and upper middle photo), U.S. Department of Agric / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -86321,6 +88145,17 @@
     "ZA",
     "ZW"
    ],
+   "nutrition": {
+    "fdc": 169108,
+    "vitaminA": 64.0,
+    "kcal": 97.0,
+    "calcium": 12.0,
+    "potassium": 348.0,
+    "fiber": 10.4,
+    "iron": 1.6,
+    "vitaminC": 30.0,
+    "protein": 2.2
+   },
    "image": {
     "credit": "Unknown authorUnknown author / Wikimedia Commons",
     "license": "Public domain",
@@ -86759,6 +88594,17 @@
     "ES",
     "PE"
    ],
+   "nutrition": {
+    "fdc": 173953,
+    "calcium": 10.0,
+    "potassium": 287.0,
+    "protein": 1.57,
+    "vitaminC": 12.6,
+    "fiber": 3.0,
+    "iron": 0.27,
+    "vitaminA": 0.0,
+    "kcal": 75.0
+   },
    "image": {
     "credit": "Hannes Grobe 21:31, 5 November 2006 (UTC) / Wikimedia Commons",
     "license": "CC BY-SA 2.5",
@@ -87268,6 +89114,17 @@
     "PA",
     "SV"
    ],
+   "nutrition": {
+    "fdc": 167760,
+    "kcal": 124.0,
+    "calcium": 18.0,
+    "potassium": 454.0,
+    "vitaminA": 7.0,
+    "vitaminC": 23.0,
+    "protein": 1.45,
+    "fiber": 5.4,
+    "iron": 0.78
+   },
    "image": {
     "credit": "Unknown / Wikimedia Commons",
     "license": "Public domain",
@@ -87831,6 +89688,17 @@
     "VC",
     "VN"
    ],
+   "nutrition": {
+    "fdc": 167761,
+    "vitaminA": 0.0,
+    "protein": 1.0,
+    "fiber": 3.3,
+    "iron": 0.6,
+    "vitaminC": 20.6,
+    "calcium": 14.0,
+    "potassium": 278.0,
+    "kcal": 66.0
+   },
    "image": {
     "credit": "Damien Boilley from suburbs of Paris, France / Wikimedia Commons",
     "license": "CC BY 2.0",
@@ -88068,6 +89936,16 @@
     "MX",
     "PY"
    ],
+   "nutrition": {
+    "fdc": 170554,
+    "protein": 16.54,
+    "fiber": 34.4,
+    "iron": 7.72,
+    "vitaminC": 1.6,
+    "kcal": 486.0,
+    "potassium": 407.0,
+    "calcium": 631.0
+   },
    "image": {
     "credit": "Keegan Fields / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -89157,6 +91035,17 @@
     "NZ",
     "UY"
    ],
+   "nutrition": {
+    "fdc": 168176,
+    "protein": 0.71,
+    "kcal": 61.0,
+    "calcium": 17.0,
+    "potassium": 172.0,
+    "fiber": 6.4,
+    "iron": 0.14,
+    "vitaminA": 0.0,
+    "vitaminC": 32.9
+   },
    "image": {
     "credit": "Gabriel Collares / Wikimedia Commons",
     "license": "CC BY 4.0",
@@ -89492,6 +91381,17 @@
     "US",
     "ZA"
    ],
+   "nutrition": {
+    "fdc": 170178,
+    "kcal": 718.0,
+    "vitaminA": 0.0,
+    "protein": 7.91,
+    "vitaminC": 1.2,
+    "fiber": 8.6,
+    "iron": 3.69,
+    "calcium": 85.0,
+    "potassium": 368.0
+   },
    "image": {
     "credit": "MorePix / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -90468,6 +92368,17 @@
     "RU",
     "UA"
    ],
+   "nutrition": {
+    "fdc": 170937,
+    "protein": 22.77,
+    "fiber": 7.4,
+    "iron": 32.3,
+    "kcal": 295.0,
+    "calcium": 1139.0,
+    "potassium": 3020.0,
+    "vitaminA": 210.0,
+    "vitaminC": 50.0
+   },
    "image": {
     "credit": "No machine-readable author provided. Ies assumed (based on copyright claims). / Wikimedia Commons",
     "license": "Public domain",
@@ -90833,6 +92744,17 @@
     "SK",
     "XK"
    ],
+   "nutrition": {
+    "fdc": 171329,
+    "vitaminA": 2463.0,
+    "fiber": 34.9,
+    "iron": 21.14,
+    "vitaminC": 0.9,
+    "protein": 14.14,
+    "calcium": 229.0,
+    "potassium": 2280.0,
+    "kcal": 282.0
+   },
    "image": {
     "credit": "Marcosgarrido88 / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -91003,6 +92925,17 @@
     "EC",
     "PA"
    ],
+   "nutrition": {
+    "fdc": 167790,
+    "kcal": 25.0,
+    "calcium": 8.0,
+    "potassium": 200.0,
+    "protein": 0.44,
+    "fiber": 1.1,
+    "iron": 0.35,
+    "vitaminA": 28.0,
+    "vitaminC": 3.2
+   },
    "image": {
     "credit": "Picture taken by Fibonacci. / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -91523,6 +93456,17 @@
     "RO",
     "SI"
    ],
+   "nutrition": {
+    "fdc": 171727,
+    "vitaminA": 30.0,
+    "protein": 0.66,
+    "vitaminC": 36.0,
+    "fiber": 7.0,
+    "iron": 1.6,
+    "kcal": 73.0,
+    "calcium": 38.0,
+    "potassium": 280.0
+   },
    "image": {
     "credit": "Willow / Wikimedia Commons",
     "license": "CC BY 2.5",
@@ -92012,6 +93956,17 @@
     "UG",
     "VC"
    ],
+   "nutrition": {
+    "fdc": 170025,
+    "fiber": 5.1,
+    "vitaminA": 3.0,
+    "kcal": 136.0,
+    "vitaminC": 39.0,
+    "iron": 1.6,
+    "protein": 7.2,
+    "calcium": 42.0,
+    "potassium": 552.0
+   },
    "image": {
     "credit": "Francisco Manuel Blanco (O.S.A.) / Wikimedia Commons",
     "license": "Public domain",
@@ -92836,6 +94791,17 @@
     "LU",
     "NL"
    ],
+   "nutrition": {
+    "fdc": 170404,
+    "vitaminA": 1.0,
+    "kcal": 17.0,
+    "calcium": 19.0,
+    "potassium": 211.0,
+    "fiber": 3.1,
+    "iron": 0.24,
+    "protein": 0.9,
+    "vitaminC": 2.8
+   },
    "image": {
     "credit": "David Monniaux / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -93469,6 +95435,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 171265,
+    "vitaminA": 46.0,
+    "kcal": 61.0,
+    "fiber": 0.0,
+    "iron": 0.03,
+    "protein": 3.15,
+    "vitaminC": 0.0,
+    "calcium": 113.0,
+    "potassium": 132.0
+   },
    "image": {
     "credit": "NIAID / Wikimedia Commons",
     "license": "CC BY 2.0",
@@ -93557,6 +95534,17 @@
     "NP",
     "PK"
    ],
+   "nutrition": {
+    "fdc": 171280,
+    "vitaminA": 53.0,
+    "protein": 3.75,
+    "fiber": 0.0,
+    "iron": 0.12,
+    "vitaminC": 2.3,
+    "kcal": 97.0,
+    "calcium": 169.0,
+    "potassium": 178.0
+   },
    "image": {
     "credit": "Alexander Vasenin / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -93857,6 +95845,17 @@
     "NP",
     "SO"
    ],
+   "nutrition": {
+    "fdc": 171278,
+    "vitaminA": 57.0,
+    "kcal": 69.0,
+    "protein": 3.56,
+    "fiber": 0.0,
+    "iron": 0.05,
+    "vitaminC": 1.3,
+    "calcium": 134.0,
+    "potassium": 204.0
+   },
    "image": {
     "credit": "MOs810 / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -94060,6 +96059,17 @@
     "NP",
     "PK"
    ],
+   "nutrition": {
+    "fdc": 171284,
+    "kcal": 61.0,
+    "vitaminA": 27.0,
+    "protein": 3.47,
+    "fiber": 0.0,
+    "iron": 0.05,
+    "vitaminC": 0.5,
+    "calcium": 121.0,
+    "potassium": 155.0
+   },
    "image": {
     "credit": "Goumisao / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -94447,6 +96457,15 @@
     "PK",
     "SA"
    ],
+   "nutrition": {
+    "fdc": 171314,
+    "protein": 0.0,
+    "fiber": 0.0,
+    "iron": 0.0,
+    "vitaminC": 0.0,
+    "kcal": 900.0,
+    "calcium": 0.0
+   },
    "image": {
     "credit": "Gpkp / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -95015,6 +97034,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 173410,
+    "fiber": 0.0,
+    "iron": 0.02,
+    "potassium": 24.0,
+    "kcal": 717.0,
+    "vitaminA": 684.0,
+    "vitaminC": 0.0,
+    "protein": 0.85,
+    "calcium": 24.0
+   },
    "image": {
     "credit": "Matěj Baťha / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -95421,6 +97451,17 @@
     "NP",
     "PK"
    ],
+   "nutrition": {
+    "fdc": 170874,
+    "vitaminA": 14.0,
+    "kcal": 40.0,
+    "protein": 3.31,
+    "fiber": 0.0,
+    "iron": 0.05,
+    "vitaminC": 1.0,
+    "potassium": 151.0,
+    "calcium": 116.0
+   },
    "image": {
     "credit": "Ukko-wc / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -96307,6 +98348,17 @@
     "NP",
     "PK"
    ],
+   "nutrition": {
+    "fdc": 170859,
+    "kcal": 340.0,
+    "calcium": 66.0,
+    "potassium": 95.0,
+    "iron": 0.1,
+    "protein": 2.84,
+    "vitaminA": 411.0,
+    "fiber": 0.0,
+    "vitaminC": 0.6
+   },
    "image": {
     "credit": "E4024 / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -97537,6 +99589,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 170899,
+    "protein": 24.25,
+    "fiber": 0.0,
+    "iron": 0.16,
+    "vitaminA": 263.0,
+    "vitaminC": 0.0,
+    "kcal": 410.0,
+    "calcium": 711.0,
+    "potassium": 76.0
+   },
    "image": {
     "credit": "Tim Reckmann / Wikimedia Commons",
     "license": "CC BY 2.0",
@@ -98044,6 +100107,17 @@
    "countries": [
     "*"
    ],
+   "nutrition": {
+    "fdc": 171284,
+    "kcal": 61.0,
+    "vitaminA": 27.0,
+    "protein": 3.47,
+    "fiber": 0.0,
+    "iron": 0.05,
+    "vitaminC": 0.5,
+    "calcium": 121.0,
+    "potassium": 155.0
+   },
    "image": {
     "credit": "No machine-readable author provided. Rainer Zenz assumed (based on copyright cla / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -98473,6 +100547,17 @@
     "IT",
     "US"
    ],
+   "nutrition": {
+    "fdc": 170845,
+    "vitaminC": 0.0,
+    "vitaminA": 179.0,
+    "iron": 0.44,
+    "protein": 22.17,
+    "calcium": 505.0,
+    "potassium": 76.0,
+    "kcal": 299.0,
+    "fiber": 0.0
+   },
    "image": {
     "credit": "Popo le Chien / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -98810,6 +100895,17 @@
    "countries": [
     "IT"
    ],
+   "nutrition": {
+    "fdc": 170848,
+    "vitaminA": 207.0,
+    "vitaminC": 0.0,
+    "fiber": 0.0,
+    "iron": 0.82,
+    "protein": 35.75,
+    "kcal": 392.0,
+    "calcium": 1184.0,
+    "potassium": 92.0
+   },
    "image": {
     "credit": "Naturpuur / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -99133,6 +101229,17 @@
     "IT",
     "MT"
    ],
+   "nutrition": {
+    "fdc": 170851,
+    "protein": 7.54,
+    "iron": 0.13,
+    "calcium": 206.0,
+    "potassium": 219.0,
+    "kcal": 150.0,
+    "vitaminA": 120.0,
+    "fiber": 0.0,
+    "vitaminC": 0.0
+   },
    "image": {
     "credit": "8w9d / Wikimedia Commons",
     "license": "CC0",
@@ -99503,6 +101610,17 @@
     "GR",
     "TR"
    ],
+   "nutrition": {
+    "fdc": 173420,
+    "vitaminA": 125.0,
+    "kcal": 265.0,
+    "calcium": 493.0,
+    "potassium": 62.0,
+    "protein": 14.21,
+    "fiber": 0.0,
+    "iron": 0.65,
+    "vitaminC": 0.0
+   },
    "image": {
     "credit": "JJ Harrison (https://www.jjharrison.com.au/) / Wikimedia Commons",
     "license": "CC BY-SA 2.5",
@@ -100169,6 +102287,17 @@
     "NZ",
     "US"
    ],
+   "nutrition": {
+    "fdc": 170899,
+    "protein": 24.25,
+    "fiber": 0.0,
+    "iron": 0.16,
+    "vitaminA": 263.0,
+    "vitaminC": 0.0,
+    "kcal": 410.0,
+    "calcium": 711.0,
+    "potassium": 76.0
+   },
    "image": {
     "credit": "J.P.Lon / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -100506,6 +102635,17 @@
    "countries": [
     "FR"
    ],
+   "nutrition": {
+    "fdc": 172177,
+    "kcal": 334.0,
+    "vitaminA": 174.0,
+    "fiber": 0.0,
+    "iron": 0.5,
+    "protein": 20.75,
+    "vitaminC": 0.0,
+    "calcium": 184.0,
+    "potassium": 152.0
+   },
    "image": {
     "credit": "Coyau / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -100819,6 +102959,17 @@
     "BE",
     "NL"
    ],
+   "nutrition": {
+    "fdc": 171241,
+    "kcal": 356.0,
+    "vitaminA": 165.0,
+    "vitaminC": 0.0,
+    "fiber": 0.0,
+    "iron": 0.24,
+    "protein": 24.94,
+    "calcium": 700.0,
+    "potassium": 121.0
+   },
    "image": {
     "credit": "No machine-readable author provided. Alpha.prim~commonswiki assumed (based on co / Wikimedia Commons",
     "license": "Public domain",
@@ -101150,6 +103301,17 @@
     "FR",
     "LI"
    ],
+   "nutrition": {
+    "fdc": 171251,
+    "kcal": 393.0,
+    "calcium": 890.0,
+    "potassium": 72.0,
+    "iron": 0.13,
+    "vitaminA": 288.0,
+    "protein": 26.96,
+    "fiber": 0.0,
+    "vitaminC": 0.0
+   },
    "image": {
     "credit": "Manuel2 / Wikimedia Commons",
     "license": "CC BY-SA 2.0 de",
@@ -101743,6 +103905,17 @@
     "SK",
     "UA"
    ],
+   "nutrition": {
+    "fdc": 171257,
+    "iron": 0.07,
+    "vitaminA": 124.0,
+    "protein": 2.44,
+    "calcium": 101.0,
+    "potassium": 125.0,
+    "kcal": 198.0,
+    "fiber": 0.0,
+    "vitaminC": 0.9
+   },
    "image": {
     "credit": "Andy Melton from Lancing, TN, USA / Wikimedia Commons",
     "license": "CC BY-SA 2.0",
@@ -102094,6 +104267,17 @@
     "TR",
     "UA"
    ],
+   "nutrition": {
+    "fdc": 170904,
+    "protein": 3.79,
+    "fiber": 0.0,
+    "iron": 0.04,
+    "vitaminA": 171.0,
+    "vitaminC": 0.2,
+    "calcium": 130.0,
+    "potassium": 164.0,
+    "kcal": 43.0
+   },
    "image": {
     "credit": "Quijote at Russian Wikipedia / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -102710,6 +104894,17 @@
     "SA",
     "SY"
    ],
+   "nutrition": {
+    "fdc": 171304,
+    "protein": 9.0,
+    "fiber": 0.0,
+    "iron": 0.0,
+    "vitaminA": 2.0,
+    "vitaminC": 0.0,
+    "calcium": 100.0,
+    "potassium": 141.0,
+    "kcal": 97.0
+   },
    "image": {
     "credit": "No machine-readable author provided. Omernos~commonswiki assumed (based on copyr / Wikimedia Commons",
     "license": "Public domain",
@@ -104190,6 +106385,17 @@
     "GB",
     "IE"
    ],
+   "nutrition": {
+    "fdc": 170859,
+    "kcal": 340.0,
+    "calcium": 66.0,
+    "potassium": 95.0,
+    "iron": 0.1,
+    "protein": 2.84,
+    "vitaminA": 411.0,
+    "fiber": 0.0,
+    "vitaminC": 0.6
+   },
    "image": {
     "credit": "Biggishben / Wikimedia Commons",
     "license": "CC BY-SA 3.0",
@@ -104278,6 +106484,17 @@
     "SV",
     "VE"
    ],
+   "nutrition": {
+    "fdc": 172223,
+    "fiber": 0.0,
+    "vitaminC": 0.0,
+    "kcal": 299.0,
+    "calcium": 566.0,
+    "potassium": 129.0,
+    "protein": 18.09,
+    "iron": 0.2,
+    "vitaminA": 224.0
+   },
    "image": {
     "credit": "Pyb / Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -104592,6 +106809,17 @@
     "PY",
     "UY"
    ],
+   "nutrition": {
+    "fdc": 173461,
+    "vitaminC": 2.6,
+    "fiber": 0.0,
+    "vitaminA": 74.0,
+    "calcium": 251.0,
+    "potassium": 350.0,
+    "kcal": 315.0,
+    "protein": 6.84,
+    "iron": 0.17
+   },
    "image": {
     "credit": "audinou from Paris, France / Wikimedia Commons",
     "license": "CC BY 2.0",
