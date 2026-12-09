@@ -1,5 +1,5 @@
 {
- "version": "0.9.6",
- "apk": "https://github.com/45Harry/falful-releases/releases/download/v0.9.6/falful.apk",
- "notes": "Downloads of the scan and FalFul AI models now keep going when you switch apps or close FalFul, and continue where they stopped."
+ "version": "0.9.7",
+ "apk": "https://github.com/45Harry/falful-releases/releases/download/v0.9.7/falful.apk",
+ "notes": "Swipe the photo on any item to see up to 4 photos. New Text size setting (Small, Normal, Large). The scan button hides while you type. FalFul AI now answers hi, who are you and thanks properly."
 }
