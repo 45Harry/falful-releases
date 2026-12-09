@@ -1,5 +1,5 @@
 {
- "version": "0.9.5",
- "apk": "https://github.com/45Harry/falful-releases/releases/download/v0.9.5/falful.apk",
- "notes": "Top in filter: sort foods by protein, fiber, vitamin C, iron and more. New FalFul AI tab: day diet plans for your goal with real nutrition numbers, and questions answered from FalFul's data. Optional on-device AI for friendly answers."
+ "version": "0.9.6",
+ "apk": "https://github.com/45Harry/falful-releases/releases/download/v0.9.6/falful.apk",
+ "notes": "Downloads of the scan and FalFul AI models now keep going when you switch apps or close FalFul, and continue where they stopped."
 }
