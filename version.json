@@ -1,5 +1,5 @@
 {
- "version": "0.8.0",
- "apk": "https://github.com/45Harry/falful-releases/releases/download/v0.8.0/falful.apk",
- "notes": "Premium redesign with dark mode polish. Nutrition per 100 g and highlights like '9x the vitamin C of orange' for 200+ items. Search and filters hide while scrolling. Long country and language lists now show 8 first with Show all."
+ "version": "0.9.1",
+ "apk": "https://github.com/45Harry/falful-releases/releases/download/v0.9.1/falful.apk",
+ "notes": "New Scan button in the bottom middle: take or pick a photo and the app identifies the fruit or vegetable on your phone, offline."
 }
