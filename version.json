@@ -1,5 +1,5 @@
 {
- "version": "0.9.1",
- "apk": "https://github.com/45Harry/falful-releases/releases/download/v0.9.1/falful.apk",
- "notes": "New Scan button in the bottom middle: take or pick a photo and the app identifies the fruit or vegetable on your phone, offline."
+ "version": "0.9.2",
+ "apk": "https://github.com/45Harry/falful-releases/releases/download/v0.9.2/falful.apk",
+ "notes": "Much smaller download (48 MB, was 158 MB). Includes the Scan button: take or pick a photo and the app identifies the fruit or vegetable on your phone, offline."
 }
