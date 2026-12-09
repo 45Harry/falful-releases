@@ -1,0 +1,117 @@
+# Kalimati Market commodity name (English site) | FalFul item id
+# Several Kalimati varieties can map to one item; the app shows their combined
+# range. Names are matched ignoring case, spaces and punctuation. Lines for
+# seasonal produce stay here even on days Kalimati does not list them.
+Tomato Big(Indian)|tomato
+Tomato Small(Local)|tomato
+Tomato Small(Terai)|tomato
+Potato Red(Long)|potato
+Potato Red(Round)|potato
+Potato Red(Indian)|potato
+Potato White|potato
+Onion Dry (Indian)|onion
+Onion Dry (Chinese)|onion
+Carrot(Local)|carrot
+Carrot(Terai)|carrot
+Cabbage(Local)|cabbage
+Cabbage(Terai)|cabbage
+Cauli Local|cauliflower
+Cauli Local(Jyapu)|cauliflower
+Cauli Terai|cauliflower
+Raddish Red|radish
+Raddish White(Hybrid)|radish
+Raddish White(Local)|radish
+Brinjal Long|eggplant
+Brinjal Round|eggplant
+Cow pea(Long)|yardlong_bean
+Green Peas|peas
+French Bean(Local)|green_beans
+French Bean(Hybrid)|green_beans
+Bitter Gourd|bitter_gourd
+Bottle Gourd|bottle_gourd
+Pointed Gourd(Local)|pointed_gourd
+Pointed Gourd(Terai)|pointed_gourd
+Sponge Gourd|sponge_gourd
+Snake Gourd|snake_gourd
+Pumpkin|pumpkin
+Squash(Long)|zucchini
+Squash(Round)|zucchini
+Okra|okra
+Sweet Potato|sweet_potato
+Barela|teasel_gourd
+Arum|taro
+Christophine|chayote
+Brd Leaf Mustard|mustard_greens
+Mustard Leaf|mustard_greens
+Spinach Leaf|spinach
+Cress Leaf|garden_cress
+Fenugreek Leaf|fenugreek_leaves
+Onion Green|green_onion
+Bakula|broad_beans
+Yam|yam
+Mushroom(Kanya)|mushroom
+Mushroom(Button)|mushroom
+Lentinula Edodes|shiitake
+Broccoli|broccoli
+Sugarbeet|beetroot
+Drumstick|drumstick
+Lettuce|lettuce
+Celery|celery
+Mint|mint
+Turnip A|turnip
+Turnip|turnip
+Tamarind|tamarind
+Bamboo Shoot|bamboo_shoot
+Neuro|fiddlehead
+Asparagus|asparagus
+Gundruk|gundruk
+Tree Tomato|tamarillo
+Apple(Fuji)|apple
+Apple(Jumla)|apple
+Apple(Mustang)|apple
+Banana(Nepali)|banana
+Banana(Malbhog)|banana
+Lime|lemon
+Pomegranate|pomegranate
+Grapes(Green)|grapes
+Grapes(Black)|grapes
+Orange(Nepali)|orange
+Orange(Indian)|orange
+Sweet Orange|junar
+Water Melon(Green)|watermelon
+Water Melon(Dotted)|watermelon
+Musk Melon|muskmelon
+Pineapple|pineapple
+Cucumber(Local)|cucumber
+Cucumber(Hybrid)|cucumber
+Cucumber(LocalCross)|cucumber
+Pear(Chinese)|nashi_pear
+Pear(Local)|pear
+Papaya(Nepali)|papaya
+Papaya(Indian)|papaya
+Guava|guava
+Mombin|amra
+Strawberry|strawberry
+Kiwi|kiwi
+Sarifa|custard_apple
+Avocado|avocado
+Amla|amla
+Dragon Fruit(Nepali)|dragon_fruit
+Mango(Maldah)|mango
+Mango(Dushari)|mango
+Mango(Calcutte)|mango
+Mango(Chousa)|mango
+Litchi(Local)|litchi
+Litchi(Indian)|litchi
+Jack Fruit|jackfruit
+Peach|peach
+Plum|plum
+Ginger|ginger
+Chilli Dry|red_chili
+Chilli Green(Long)|green_chili
+Chilli Green(Bullet)|green_chili
+Chilli Green(Machhe)|green_chili
+Chilli Green(Akbare)|dalle_khursani
+Capsicum|capsicum
+Garlic Dry Chinese|garlic
+Garlic Dry Nepali|garlic

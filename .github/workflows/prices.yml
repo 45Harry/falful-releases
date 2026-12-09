@@ -1,0 +1,32 @@
+name: Daily market prices
+on:
+  schedule:
+    # Kalimati posts the day's prices in the Nepal morning (UTC+5:45).
+    - cron: "30 3 * * *"
+    - cron: "30 6 * * *"
+    - cron: "30 11 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: prices
+jobs:
+  kalimati:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: site
+          fetch-depth: 1
+      - name: Build prices.json from Kalimati
+        run: python3 prices/kalimati.py site/prices.json
+      - name: Publish if changed
+        working-directory: site
+        run: |
+          git add prices.json
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Prices for $(python3 -c 'import json;print(json.load(open("prices.json"))["date"])')"
+          git push

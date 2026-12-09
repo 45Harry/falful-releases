@@ -1,0 +1,107 @@
+#!/usr/bin/env python3
+"""Builds prices.json from today's Kalimati Market wholesale price table.
+
+Usage: python3 prices/kalimati.py OUT.json [saved_page.html]
+With no saved page it fetches https://kalimatimarket.gov.np/price in English.
+Exits non-zero when the page does not look right, so the workflow fails and
+GitHub emails the repo owner instead of publishing bad prices.
+"""
+import datetime
+import html
+import http.cookiejar
+import json
+import re
+import sys
+import urllib.request
+from pathlib import Path
+
+BASE = "https://kalimatimarket.gov.np"
+MAP = Path(__file__).with_name("kalimati_map.txt")
+UNITS = {"kg": "kg", "doz": "dozen", "dozen": "dozen", "perdozen": "dozen", "1pc": "piece", "pc": "piece", "piece": "piece"}
+
+
+def norm(s):
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+def fetch():
+    jar = http.cookiejar.CookieJar()
+    opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
+    opener.addheaders = [("User-Agent", "FalFul price bot (+https://github.com/45Harry/falful-releases)")]
+    opener.open(f"{BASE}/lang/en", timeout=60).read()  # the site keeps the language in the session
+    return opener.open(f"{BASE}/price", timeout=60).read().decode("utf-8")
+
+
+def rupees(cell):
+    m = re.fullmatch(r"Rs\s*([\d,]+(?:\.\d+)?)", cell)
+    if not m:
+        raise ValueError(f"not a price: {cell!r}")
+    return float(m.group(1).replace(",", ""))
+
+
+def parse(page):
+    date_m = re.search(r"-\s*([A-Z][a-z]+ \d{1,2}, \d{4}) A\.D\.", page)
+    if not date_m:
+        sys.exit("No A.D. date on the page: is it still in English?")
+    date = datetime.datetime.strptime(date_m.group(1), "%B %d, %Y").date()
+    rows = []
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", page, re.S):
+        cells = [html.unescape(re.sub(r"<[^>]+>", "", c)).strip() for c in re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)]
+        if len(cells) == 5:
+            rows.append(cells)
+    if len(rows) < 30:
+        sys.exit(f"Only {len(rows)} price rows: the page layout may have changed.")
+    return date, rows
+
+
+def main():
+    out = Path(sys.argv[1])
+    page = Path(sys.argv[2]).read_text(encoding="utf-8") if len(sys.argv) > 2 else fetch()
+    date, rows = parse(page)
+    mapping = {}
+    for line in MAP.read_text(encoding="utf-8").splitlines():
+        if line.strip() and not line.startswith("#"):
+            name, item = line.split("|")
+            mapping[norm(name)] = item.strip()
+
+    items, unmapped = {}, []
+    for name, unit, lo, hi, _avg in rows:
+        item = mapping.get(norm(name))
+        if not item:
+            unmapped.append(name)
+            continue
+        u = UNITS.get(norm(unit))
+        if not u:
+            print(f"Skipping {name}: unknown unit {unit!r}")
+            continue
+        lo, hi = rupees(lo), rupees(hi)
+        cur = items.get(item)
+        if cur and cur["unit"] != u:
+            print(f"Skipping {name}: unit {u} differs from {cur['unit']} for {item}")
+            continue
+        if cur:
+            cur["min"], cur["max"] = min(cur["min"], lo), max(cur["max"], hi)
+        else:
+            items[item] = {"min": lo, "max": hi, "unit": u}
+    for v in items.values():
+        v["min"], v["max"] = round(v["min"]), round(v["max"])
+
+    if len(items) < 20:
+        sys.exit(f"Only {len(items)} items matched: check kalimati_map.txt.")
+    data = {
+        "market": "Kalimati",
+        "city": "Kathmandu",
+        "country": "NP",
+        "kind": "wholesale",
+        "currency": "NPR",
+        "date": date.isoformat(),
+        "items": dict(sorted(items.items())),
+    }
+    out.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"{date}: {len(items)} items from {len(rows)} rows")
+    if unmapped:
+        print("Not in kalimati_map.txt (add them if FalFul has the item):", ", ".join(unmapped))
+
+
+if __name__ == "__main__":
+    main()
