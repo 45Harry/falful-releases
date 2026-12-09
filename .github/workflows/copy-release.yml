@@ -1,0 +1,21 @@
+name: Copy release from falful
+on:
+  workflow_dispatch:
+    inputs:
+      tag: { description: "Tag, e.g. v0.9.1", required: true }
+      notes: { description: "Release notes", required: true }
+permissions:
+  contents: write
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download APK from private repo
+        env: { GH_TOKEN: "${{ secrets.SRC_TOKEN }}", TAG: "${{ inputs.tag }}" }
+        run: |
+          gh release download "$TAG" -R 45Harry/falful -p "falful-$TAG.apk"
+          mv "falful-$TAG.apk" falful.apk
+          ls -la falful.apk
+      - name: Publish release here
+        env: { GH_TOKEN: "${{ github.token }}", TAG: "${{ inputs.tag }}", NOTES: "${{ inputs.notes }}" }
+        run: gh release create "$TAG" -R "$GITHUB_REPOSITORY" --title "FalFul $TAG" --notes "$NOTES" falful.apk
