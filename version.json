@@ -1,5 +1,5 @@
 {
- "version": "0.9.7",
- "apk": "https://github.com/45Harry/falful-releases/releases/download/v0.9.7/falful.apk",
- "notes": "Swipe the photo on any item to see up to 4 photos. New Text size setting (Small, Normal, Large). The scan button hides while you type. FalFul AI now answers hi, who are you and thanks properly."
+ "version": "0.9.8",
+ "apk": "https://github.com/45Harry/falful-releases/releases/download/v0.9.8/falful.apk",
+ "notes": "The Settings button at the top is now a Search button. The search box stays hidden until you tap it. Settings is still in the bottom bar."
 }
