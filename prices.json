@@ -1,0 +1,345 @@
+{
+ "market": "Kalimati",
+ "city": "Kathmandu",
+ "country": "NP",
+ "kind": "wholesale",
+ "currency": "NPR",
+ "date": "2026-12-09",
+ "items": {
+  "amla": {
+   "min": 70,
+   "max": 80,
+   "unit": "kg"
+  },
+  "amra": {
+   "min": 80,
+   "max": 100,
+   "unit": "kg"
+  },
+  "apple": {
+   "min": 200,
+   "max": 350,
+   "unit": "kg"
+  },
+  "avocado": {
+   "min": 250,
+   "max": 350,
+   "unit": "kg"
+  },
+  "bamboo_shoot": {
+   "min": 140,
+   "max": 160,
+   "unit": "kg"
+  },
+  "banana": {
+   "min": 100,
+   "max": 150,
+   "unit": "dozen"
+  },
+  "beetroot": {
+   "min": 80,
+   "max": 90,
+   "unit": "kg"
+  },
+  "bitter_gourd": {
+   "min": 90,
+   "max": 100,
+   "unit": "kg"
+  },
+  "bottle_gourd": {
+   "min": 70,
+   "max": 80,
+   "unit": "kg"
+  },
+  "broad_beans": {
+   "min": 100,
+   "max": 120,
+   "unit": "kg"
+  },
+  "broccoli": {
+   "min": 80,
+   "max": 100,
+   "unit": "kg"
+  },
+  "cabbage": {
+   "min": 20,
+   "max": 30,
+   "unit": "kg"
+  },
+  "capsicum": {
+   "min": 80,
+   "max": 100,
+   "unit": "kg"
+  },
+  "carrot": {
+   "min": 60,
+   "max": 90,
+   "unit": "kg"
+  },
+  "cauliflower": {
+   "min": 15,
+   "max": 50,
+   "unit": "kg"
+  },
+  "celery": {
+   "min": 400,
+   "max": 500,
+   "unit": "kg"
+  },
+  "chayote": {
+   "min": 15,
+   "max": 20,
+   "unit": "kg"
+  },
+  "cucumber": {
+   "min": 30,
+   "max": 90,
+   "unit": "kg"
+  },
+  "custard_apple": {
+   "min": 200,
+   "max": 250,
+   "unit": "kg"
+  },
+  "dalle_khursani": {
+   "min": 350,
+   "max": 400,
+   "unit": "kg"
+  },
+  "dragon_fruit": {
+   "min": 400,
+   "max": 500,
+   "unit": "kg"
+  },
+  "drumstick": {
+   "min": 250,
+   "max": 300,
+   "unit": "kg"
+  },
+  "eggplant": {
+   "min": 30,
+   "max": 50,
+   "unit": "kg"
+  },
+  "fenugreek_leaves": {
+   "min": 100,
+   "max": 130,
+   "unit": "kg"
+  },
+  "garden_cress": {
+   "min": 100,
+   "max": 150,
+   "unit": "kg"
+  },
+  "garlic": {
+   "min": 240,
+   "max": 260,
+   "unit": "kg"
+  },
+  "ginger": {
+   "min": 80,
+   "max": 100,
+   "unit": "kg"
+  },
+  "grapes": {
+   "min": 400,
+   "max": 600,
+   "unit": "kg"
+  },
+  "green_beans": {
+   "min": 70,
+   "max": 80,
+   "unit": "kg"
+  },
+  "green_chili": {
+   "min": 50,
+   "max": 120,
+   "unit": "kg"
+  },
+  "green_onion": {
+   "min": 100,
+   "max": 150,
+   "unit": "kg"
+  },
+  "guava": {
+   "min": 200,
+   "max": 250,
+   "unit": "kg"
+  },
+  "gundruk": {
+   "min": 300,
+   "max": 350,
+   "unit": "kg"
+  },
+  "junar": {
+   "min": 150,
+   "max": 200,
+   "unit": "kg"
+  },
+  "kiwi": {
+   "min": 250,
+   "max": 350,
+   "unit": "kg"
+  },
+  "lemon": {
+   "min": 150,
+   "max": 250,
+   "unit": "kg"
+  },
+  "lettuce": {
+   "min": 100,
+   "max": 150,
+   "unit": "kg"
+  },
+  "mint": {
+   "min": 600,
+   "max": 700,
+   "unit": "kg"
+  },
+  "mushroom": {
+   "min": 240,
+   "max": 400,
+   "unit": "kg"
+  },
+  "mustard_greens": {
+   "min": 50,
+   "max": 100,
+   "unit": "kg"
+  },
+  "nashi_pear": {
+   "min": 250,
+   "max": 300,
+   "unit": "kg"
+  },
+  "okra": {
+   "min": 90,
+   "max": 100,
+   "unit": "kg"
+  },
+  "onion": {
+   "min": 65,
+   "max": 70,
+   "unit": "kg"
+  },
+  "orange": {
+   "min": 100,
+   "max": 120,
+   "unit": "kg"
+  },
+  "papaya": {
+   "min": 50,
+   "max": 120,
+   "unit": "kg"
+  },
+  "peas": {
+   "min": 120,
+   "max": 130,
+   "unit": "kg"
+  },
+  "pineapple": {
+   "min": 150,
+   "max": 200,
+   "unit": "piece"
+  },
+  "pointed_gourd": {
+   "min": 90,
+   "max": 120,
+   "unit": "kg"
+  },
+  "pomegranate": {
+   "min": 350,
+   "max": 400,
+   "unit": "kg"
+  },
+  "potato": {
+   "min": 32,
+   "max": 55,
+   "unit": "kg"
+  },
+  "pumpkin": {
+   "min": 60,
+   "max": 70,
+   "unit": "kg"
+  },
+  "radish": {
+   "min": 20,
+   "max": 30,
+   "unit": "kg"
+  },
+  "red_chili": {
+   "min": 500,
+   "max": 550,
+   "unit": "kg"
+  },
+  "shiitake": {
+   "min": 800,
+   "max": 1000,
+   "unit": "kg"
+  },
+  "spinach": {
+   "min": 100,
+   "max": 130,
+   "unit": "kg"
+  },
+  "strawberry": {
+   "min": 400,
+   "max": 500,
+   "unit": "kg"
+  },
+  "sweet_potato": {
+   "min": 60,
+   "max": 70,
+   "unit": "kg"
+  },
+  "tamarillo": {
+   "min": 100,
+   "max": 150,
+   "unit": "kg"
+  },
+  "tamarind": {
+   "min": 160,
+   "max": 180,
+   "unit": "kg"
+  },
+  "taro": {
+   "min": 50,
+   "max": 70,
+   "unit": "kg"
+  },
+  "teasel_gourd": {
+   "min": 50,
+   "max": 60,
+   "unit": "kg"
+  },
+  "tomato": {
+   "min": 15,
+   "max": 70,
+   "unit": "kg"
+  },
+  "turnip": {
+   "min": 100,
+   "max": 130,
+   "unit": "kg"
+  },
+  "watermelon": {
+   "min": 60,
+   "max": 70,
+   "unit": "kg"
+  },
+  "yam": {
+   "min": 70,
+   "max": 80,
+   "unit": "kg"
+  },
+  "yardlong_bean": {
+   "min": 90,
+   "max": 100,
+   "unit": "kg"
+  },
+  "zucchini": {
+   "min": 25,
+   "max": 35,
+   "unit": "kg"
+  }
+ }
+}
