@@ -17,6 +17,7 @@ from pathlib import Path
 
 BASE = "https://kalimatimarket.gov.np"
 MAP = Path(__file__).with_name("kalimati_map.txt")
+HISTORY_DAYS = 30
 UNITS = {"kg": "kg", "doz": "dozen", "dozen": "dozen", "perdozen": "dozen", "1pc": "piece", "pc": "piece", "piece": "piece"}
 
 
@@ -52,6 +53,25 @@ def parse(page):
     if len(rows) < 30:
         sys.exit(f"Only {len(rows)} price rows: the page layout may have changed.")
     return date, rows
+
+
+def add_history(old, date, items):
+    """Rolls the last HISTORY_DAYS days of mid prices forward from the old file.
+
+    history is {"dates": [...], "items": {id: [mid or null per date]}}, oldest
+    first. The old file's own day is added first, so history starts with the
+    first run that has this code even when the old file had none.
+    """
+    days = {}  # date -> {item: mid}
+    h = old.get("history") or {}
+    for i, d in enumerate(h.get("dates", [])):
+        days[d] = {k: v[i] for k, v in h.get("items", {}).items() if i < len(v) and v[i] is not None}
+    if old.get("date") and old.get("items"):
+        days.setdefault(old["date"], {k: round((v["min"] + v["max"]) / 2) for k, v in old["items"].items()})
+    days[date.isoformat()] = {k: round((v["min"] + v["max"]) / 2) for k, v in items.items()}
+    keep = sorted(days)[-HISTORY_DAYS:]
+    ids = sorted({k for d in keep for k in days[d]})
+    return {"dates": keep, "items": {k: [days[d].get(k) for d in keep] for k in ids}}
 
 
 def main():
@@ -97,7 +117,22 @@ def main():
         "date": date.isoformat(),
         "items": dict(sorted(items.items())),
     }
-    out.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    try:
+        old = json.loads(out.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        old = {}
+    data["history"] = add_history(old, date, items)
+    text = json.dumps({k: v for k, v in data.items() if k != "history"}, ensure_ascii=False, indent=1)
+    # One line per item keeps the history small and readable.
+    hist = data["history"]
+    lines = [f' "dates": {json.dumps(hist["dates"])},', ' "items": {']
+    lines += [f'  {json.dumps(k)}: {json.dumps(v)},' for k, v in hist["items"].items()]
+    if hist["items"]:
+        lines[-1] = lines[-1].rstrip(",")
+    lines.append(" }")
+    text = text[:-2] + ',\n "history": {\n' + "\n".join(" " + l for l in lines) + "\n }\n}"
+    json.loads(text)  # never publish a broken file
+    out.write_text(text + "\n", encoding="utf-8")
     print(f"{date}: {len(items)} items from {len(rows)} rows")
     if unmapped:
         print("Not in kalimati_map.txt (add them if FalFul has the item):", ", ".join(unmapped))
