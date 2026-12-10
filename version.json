@@ -1,5 +1,5 @@
 {
- "version": "0.9.8",
- "apk": "https://github.com/45Harry/falful-releases/releases/download/v0.9.8/falful.apk",
- "notes": "The Settings button at the top is now a Search button. The search box stays hidden until you tap it. Settings is still in the bottom bar."
+ "version": "0.9.9",
+ "apk": "https://github.com/45Harry/falful-releases/releases/download/v0.9.9/falful.apk",
+ "notes": "FalFul AI is now a real chat: it says what it did, shows the plan in the chat, and never changes the plan unless you ask. New gain weight goal. Shopping list, name quiz, price history chart, In season chip, how to eat each food, compare foods, share as picture, foods I avoid, scan history and corrections, and the phone voice reads names."
 }
