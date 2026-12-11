@@ -4,7 +4,7 @@
  "country": "NP",
  "kind": "wholesale",
  "currency": "NPR",
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "items": {
   "amla": {
    "min": 70,
@@ -58,12 +58,12 @@
   },
   "broccoli": {
    "min": 90,
-   "max": 100,
+   "max": 110,
    "unit": "kg"
   },
   "cabbage": {
    "min": 15,
-   "max": 30,
+   "max": 25,
    "unit": "kg"
   },
   "capsicum": {
@@ -77,7 +77,7 @@
    "unit": "kg"
   },
   "cauliflower": {
-   "min": 15,
+   "min": 20,
    "max": 50,
    "unit": "kg"
   },
@@ -92,8 +92,8 @@
    "unit": "kg"
   },
   "cucumber": {
-   "min": 30,
-   "max": 90,
+   "min": 40,
+   "max": 100,
    "unit": "kg"
   },
   "custard_apple": {
@@ -117,13 +117,13 @@
    "unit": "kg"
   },
   "eggplant": {
-   "min": 25,
+   "min": 30,
    "max": 50,
    "unit": "kg"
   },
   "fenugreek_leaves": {
    "min": 100,
-   "max": 130,
+   "max": 150,
    "unit": "kg"
   },
   "garden_cress": {
@@ -183,7 +183,7 @@
   },
   "lemon": {
    "min": 150,
-   "max": 250,
+   "max": 200,
    "unit": "kg"
   },
   "lettuce": {
@@ -197,13 +197,13 @@
    "unit": "kg"
   },
   "mushroom": {
-   "min": 260,
+   "min": 280,
    "max": 400,
    "unit": "kg"
   },
   "mustard_greens": {
    "min": 50,
-   "max": 90,
+   "max": 80,
    "unit": "kg"
   },
   "nashi_pear": {
@@ -242,8 +242,8 @@
    "unit": "piece"
   },
   "pointed_gourd": {
-   "min": 80,
-   "max": 100,
+   "min": 100,
+   "max": 120,
    "unit": "kg"
   },
   "pomegranate": {
@@ -337,81 +337,81 @@
    "unit": "kg"
   },
   "zucchini": {
-   "min": 25,
-   "max": 35,
+   "min": 30,
+   "max": 40,
    "unit": "kg"
   }
  },
  "history": {
-  "dates": ["2026-12-09", "2026-12-10"],
+  "dates": ["2026-12-09", "2026-12-10", "2026-12-11"],
   "items": {
-   "amla": [75, 75],
-   "amra": [90, 90],
-   "apple": [275, 275],
-   "avocado": [300, 300],
-   "bamboo_shoot": [150, 150],
-   "banana": [125, 125],
-   "beetroot": [85, 85],
-   "bitter_gourd": [95, 95],
-   "bottle_gourd": [75, 75],
-   "broad_beans": [110, 110],
-   "broccoli": [90, 95],
-   "cabbage": [25, 22],
-   "capsicum": [90, 90],
-   "carrot": [75, 75],
-   "cauliflower": [32, 32],
-   "celery": [450, 450],
-   "chayote": [18, 18],
-   "cucumber": [60, 60],
-   "custard_apple": [225, 225],
-   "dalle_khursani": [375, 350],
-   "dragon_fruit": [450, 450],
-   "drumstick": [275, 275],
-   "eggplant": [40, 38],
-   "fenugreek_leaves": [115, 115],
-   "garden_cress": [125, 125],
-   "garlic": [250, 250],
-   "ginger": [90, 90],
-   "grapes": [500, 500],
-   "green_beans": [75, 80],
-   "green_chili": [85, 75],
-   "green_onion": [125, 125],
-   "guava": [225, 225],
-   "gundruk": [325, 325],
-   "junar": [175, 175],
-   "kiwi": [300, 300],
-   "lemon": [200, 200],
-   "lettuce": [125, 125],
-   "mint": [650, 650],
-   "mushroom": [320, 330],
-   "mustard_greens": [75, 70],
-   "nashi_pear": [275, 275],
-   "okra": [95, 95],
-   "onion": [68, 64],
-   "orange": [110, 115],
-   "papaya": [85, 85],
-   "peas": [125, 115],
-   "pineapple": [175, 175],
-   "pointed_gourd": [105, 90],
-   "pomegranate": [375, 375],
-   "potato": [44, 41],
-   "pumpkin": [65, 65],
-   "radish": [25, 25],
-   "red_chili": [525, 525],
-   "shiitake": [900, 900],
-   "spinach": [115, 115],
-   "strawberry": [450, 450],
-   "sweet_potato": [65, 55],
-   "tamarillo": [125, 125],
-   "tamarind": [170, 160],
-   "taro": [60, 55],
-   "teasel_gourd": [55, 55],
-   "tomato": [42, 42],
-   "turnip": [115, 115],
-   "watermelon": [65, 65],
-   "yam": [75, 75],
-   "yardlong_bean": [95, 95],
-   "zucchini": [30, 30]
+   "amla": [75, 75, 75],
+   "amra": [90, 90, 90],
+   "apple": [275, 275, 275],
+   "avocado": [300, 300, 300],
+   "bamboo_shoot": [150, 150, 150],
+   "banana": [125, 125, 125],
+   "beetroot": [85, 85, 85],
+   "bitter_gourd": [95, 95, 95],
+   "bottle_gourd": [75, 75, 75],
+   "broad_beans": [110, 110, 110],
+   "broccoli": [90, 95, 100],
+   "cabbage": [25, 22, 20],
+   "capsicum": [90, 90, 90],
+   "carrot": [75, 75, 75],
+   "cauliflower": [32, 32, 35],
+   "celery": [450, 450, 450],
+   "chayote": [18, 18, 18],
+   "cucumber": [60, 60, 70],
+   "custard_apple": [225, 225, 225],
+   "dalle_khursani": [375, 350, 350],
+   "dragon_fruit": [450, 450, 450],
+   "drumstick": [275, 275, 275],
+   "eggplant": [40, 38, 40],
+   "fenugreek_leaves": [115, 115, 125],
+   "garden_cress": [125, 125, 125],
+   "garlic": [250, 250, 250],
+   "ginger": [90, 90, 90],
+   "grapes": [500, 500, 500],
+   "green_beans": [75, 80, 80],
+   "green_chili": [85, 75, 75],
+   "green_onion": [125, 125, 125],
+   "guava": [225, 225, 225],
+   "gundruk": [325, 325, 325],
+   "junar": [175, 175, 175],
+   "kiwi": [300, 300, 300],
+   "lemon": [200, 200, 175],
+   "lettuce": [125, 125, 125],
+   "mint": [650, 650, 650],
+   "mushroom": [320, 330, 340],
+   "mustard_greens": [75, 70, 65],
+   "nashi_pear": [275, 275, 275],
+   "okra": [95, 95, 95],
+   "onion": [68, 64, 64],
+   "orange": [110, 115, 115],
+   "papaya": [85, 85, 85],
+   "peas": [125, 115, 115],
+   "pineapple": [175, 175, 175],
+   "pointed_gourd": [105, 90, 110],
+   "pomegranate": [375, 375, 375],
+   "potato": [44, 41, 41],
+   "pumpkin": [65, 65, 65],
+   "radish": [25, 25, 25],
+   "red_chili": [525, 525, 525],
+   "shiitake": [900, 900, 900],
+   "spinach": [115, 115, 115],
+   "strawberry": [450, 450, 450],
+   "sweet_potato": [65, 55, 55],
+   "tamarillo": [125, 125, 125],
+   "tamarind": [170, 160, 160],
+   "taro": [60, 55, 55],
+   "teasel_gourd": [55, 55, 55],
+   "tomato": [42, 42, 42],
+   "turnip": [115, 115, 115],
+   "watermelon": [65, 65, 65],
+   "yam": [75, 75, 75],
+   "yardlong_bean": [95, 95, 95],
+   "zucchini": [30, 30, 35]
   }
  }
 }
