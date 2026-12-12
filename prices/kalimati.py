@@ -3,8 +3,11 @@
 
 Usage: python3 prices/kalimati.py OUT.json [saved_page.html]
 With no saved page it fetches https://kalimatimarket.gov.np/price in English.
-Exits non-zero when the page does not look right, so the workflow fails and
-GitHub emails the repo owner instead of publishing bad prices.
+Overnight the page already shows the new date with an empty table, until the
+market posts that day's prices. That is normal: OUT.json is left as it is.
+Exits non-zero when the page does not look right, or when nothing new was
+posted for STALE_DAYS, so the workflow fails and GitHub emails the repo owner
+instead of publishing bad prices.
 """
 import datetime
 import html
@@ -18,6 +21,7 @@ from pathlib import Path
 BASE = "https://kalimatimarket.gov.np"
 MAP = Path(__file__).with_name("kalimati_map.txt")
 HISTORY_DAYS = 30
+STALE_DAYS = 4  # longer than a normal market holiday
 UNITS = {"kg": "kg", "doz": "dozen", "dozen": "dozen", "perdozen": "dozen", "1pc": "piece", "pc": "piece", "piece": "piece"}
 
 
@@ -50,6 +54,8 @@ def parse(page):
         cells = [html.unescape(re.sub(r"<[^>]+>", "", c)).strip() for c in re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)]
         if len(cells) == 5:
             rows.append(cells)
+    if not rows and re.search(r"<th>\s*Commodity\s*</th>.*?<tbody[^>]*>\s*</tbody>", page, re.S):
+        return date, []  # the usual table, not filled in yet
     if len(rows) < 30:
         sys.exit(f"Only {len(rows)} price rows: the page layout may have changed.")
     return date, rows
@@ -78,6 +84,16 @@ def main():
     out = Path(sys.argv[1])
     page = Path(sys.argv[2]).read_text(encoding="utf-8") if len(sys.argv) > 2 else fetch()
     date, rows = parse(page)
+    try:
+        old = json.loads(out.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        old = {}
+    if not rows:
+        last = old.get("date")
+        if not last or (date - datetime.date.fromisoformat(last)).days > STALE_DAYS:
+            sys.exit(f"No prices for {date} and the last published day is {last}.")
+        print(f"{date}: not posted yet, keeping the prices of {last}")
+        return
     mapping = {}
     for line in MAP.read_text(encoding="utf-8").splitlines():
         if line.strip() and not line.startswith("#"):
@@ -117,10 +133,6 @@ def main():
         "date": date.isoformat(),
         "items": dict(sorted(items.items())),
     }
-    try:
-        old = json.loads(out.read_text(encoding="utf-8"))
-    except (OSError, ValueError):
-        old = {}
     data["history"] = add_history(old, date, items)
     text = json.dumps({k: v for k, v in data.items() if k != "history"}, ensure_ascii=False, indent=1)
     # One line per item keeps the history small and readable.
