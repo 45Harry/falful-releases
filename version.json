@@ -1,5 +1,5 @@
 {
- "version": "0.9.11",
- "apk": "https://github.com/45Harry/falful-releases/releases/download/v0.9.11/falful.apk",
- "notes": "Price alerts: tap the bell on a food with a market price and FalFul tells you when it gets cheap, on the lock screen too, even with the app closed. Plans within a budget, like \"plan under Rs 200\". Health answers in Nepali. Hide any food you never want to see with the eye button. Newari is labelled clearly and copied names are not listed twice."
+ "version": "0.9.12",
+ "apk": "https://github.com/45Harry/falful-releases/releases/download/v0.9.12/falful.apk",
+ "notes": "Messages now float above the bottom bar, so the scan button stays where it is, and \"is hidden\" goes away by itself after a few seconds."
 }
