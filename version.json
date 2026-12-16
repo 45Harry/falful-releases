@@ -1,5 +1,5 @@
 {
- "version": "0.9.10",
- "apk": "https://github.com/45Harry/falful-releases/releases/download/v0.9.10/falful.apk",
- "notes": "FalFul AI now answers what to eat or avoid with diabetes, high blood pressure, pregnancy and other conditions, understands common misspellings, remembers your condition in the chat and keeps foods to limit out of its plans. General guidance only, not a replacement for a doctor. Small talk no longer repeats the same line."
+ "version": "0.9.11",
+ "apk": "https://github.com/45Harry/falful-releases/releases/download/v0.9.11/falful.apk",
+ "notes": "Price alerts: tap the bell on a food with a market price and FalFul tells you when it gets cheap, on the lock screen too, even with the app closed. Plans within a budget, like \"plan under Rs 200\". Health answers in Nepali. Hide any food you never want to see with the eye button. Newari is labelled clearly and copied names are not listed twice."
 }
