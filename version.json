@@ -1,5 +1,5 @@
 {
- "version": "0.9.14",
- "apk": "https://github.com/45Harry/falful-releases/releases/download/v0.9.14/falful.apk",
- "notes": "Fullscreen now reaches the very top of the screen, beside the camera."
+ "version": "0.9.15",
+ "apk": "https://github.com/45Harry/falful-releases/releases/download/v0.9.15/falful.apk",
+ "notes": "A new liquid glass look: a floating bottom bar, with the food photos bending behind the glass. Prefer plain bars, or have an older phone? Turn on Reduce transparency in Settings."
 }
